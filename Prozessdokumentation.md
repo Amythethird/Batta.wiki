@@ -1,6 +1,6 @@
 Sprints
 
-* Day 1 
+* [Sprint Tag 1](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-1)
 * Day 2
 * Day 3
 * Day 4
