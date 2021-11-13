@@ -1,3 +1,5 @@
+Alle Abbildungen in diesem Kapitel entstammen dem zum Projekt gehörenden [Miro Board](https://miro.com/app/board/o9J_lpU56hU=/?invite_link_id=689658572802).
+
 Agenda 
 * Longterm-Goal and Sprint-Questions
 * Mapping
