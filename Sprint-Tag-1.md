@@ -21,3 +21,31 @@ _Abbildung 2_
 ![Abbildung 2](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-2.jpg)
 
 Das Protokoll dieser Interviews finden Sie [hier](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Interviews).
+
+
+# Longterm-Goal and Sprint-Questions
+
+## Longterm-Goal 
+
+Anhand der vorangegangenen Interviews und dem groben Rahmen in dem Sich der Veedelsretter bewegt sollte nun das Team (der Entscheider ausgenommen)  innerhalb von drei bis fünf Minuten ein Longterm-Goal definieren und dies auf einen Zettel schreiben. Nach Ablauf der Frisst bekam jedes Teammitglied einen roten Punkt und der Entscheider einen Grünen Punkt. Jeder sollte seinen Punkt auf dem Goal platzieren, das am vielversprechendsten wirkte, in diesem Fall war die Wahl einstimmig (siehe Abbildung 3).
+
+_Abbildung 3_
+
+![Abbildung 3](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-3.jpg)
+
+## Sprint-Questions
+
+Nachdem das Longterm-Goal fest steht, sollten die Teammitglieder überlegen, was die Erreichung des Goals verhindern könnte und das wieder auf Zettel schreiben. Danach bekam jedes Teammitglied zwei rote Punkte um abzustimmen und der Entscheider wieder einen Grünen (siehe Abbildung 4). 
+
+_Abbildung 4_
+
+![Abbildung 4](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-4.jpg)
+
+## Challenges
+
+Schließlich sollten noch mögliche Herausforderungen erfasst und Zettel geschrieben werden. Danach wurde mit dem gleichen Punktesystem abgestimmt. In dieser letzten Abstimmung, gab es die Besonderheit, dass der Entscheider seinen Punkt auf einen Zettel geklebt hat, der vom restlichen Team nicht in die nähere Auswahl gekommen war, somit wird diese Herausforderung trotzdem als Priorität gehandelt (siehe Abbildung 5).
+
+_Abbildung 5_ 
+
+![Abbildung 5](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-5.jpg)
+
