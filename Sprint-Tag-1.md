@@ -12,7 +12,8 @@ Um den Sprint 2.0 durchzuführen unterscheidet sich der erste Schritt geringfüg
 
 Für die Interviews wurden insgesamt neun Anfragen versendet, von denen zwei Kandidaten zu einem Interview bereit waren (siehe Abbildung 1). 
 
-[Hier Abbildung 1]
+![Abbildung 1](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-1.jpg)
+_Abbildung 1_
 
 Damit die Interviews strukturiert ablaufen, wurde vorab ein Leitfaden entwickelt, in dem wichtige Fragen fett markiert wurden (siehe Abbildung 2).
 
