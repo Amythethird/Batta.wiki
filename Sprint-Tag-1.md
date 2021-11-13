@@ -18,4 +18,4 @@ Damit die Interviews strukturiert ablaufen, wurde vorab ein Leitfaden entwickelt
 
 [Hier Abbildung 2]
 
-Das Protokoll dieser Interviews finden Sie hier.
+Das Protokoll dieser Interviews finden Sie [hier](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Interviews).
