@@ -1,13 +1,5 @@
 Alle Abbildungen in diesem Kapitel entstammen dem zum Projekt gehörenden [Miro Board](https://miro.com/app/board/o9J_lpU56hU=/?invite_link_id=689658572802).
 
-Agenda 
-* Longterm-Goal and Sprint-Questions
-* Mapping
-* Sketching
-  * Notes
-  * Ideas
-  * Crazy 8
-
 # Vorbereitung
 
 Um den Sprint 2.0 durchzuführen unterscheidet sich der erste Schritt geringfügig vom originalen Sprint. Anstatt die Experten Interviews am ersten Tag  zu führen, werden diese schon im Vorhinein erarbeitet. 
@@ -60,3 +52,41 @@ Im nächsten Schritt sollte anhand der getroffenen Entscheidungen und dem erlang
 _Abbildung 6_
 
 ![Abbildung 6](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-6.jpg)
+
+
+
+# Sketching
+
+Im letzten Abschnitt des Tages geht es um erste Visualisierungen des Produkts, dazu werden in den folgenden drei Unterkapiteln Methoden durchlaufen, die diesen Prozess unterstützen sollen. Nach jedem Schritt werden die Ergebnisse im Team Diskutiert.
+
+## Notes
+
+Damit die Teilnehmer des Sprints nochmal einen Tagesüberblick erhalten, werden alle dazu aufgefordert, die die bisherigen Artefakte zu betrachten und für sich selbst zu Kopieren, was ihnen wichtig erscheint (siehe Abbildung 7).
+
+_Abbildung 7_
+
+![Abbildung 7](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-7.jpg)
+
+## Ideas
+
+In diesem Schritt sollen Sprint Teilnehmer*innen anfangen Probleme zu lösen. Dazu können sie Aufschreiben und Zeichnen was ihnen einfällt (siehe Abbildung 8)
+
+_Abbildung 8_
+
+![Abbildung 8](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-8.jpg)
+
+## Crazy 8
+
+Bei den Crazy 8 geht es darum innerhalb von acht Minuten acht Skizzen für das gleiche Problem anzufertigen, um Varianz zu erzeugen (siehe Abbildung 9).
+
+_Abbildung 9_
+
+![Abbildung 9](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-9.jpg)
+
+## Skizzen
+
+Im letzten Schritt werden anhand der vorangegangenen Ergebnisse detailliertere Skizzen angefertigt, die später bei der Erstellung, eines Prototyps helfen sollen. In diesem Fall, hat sich das Team aufgeteilt, um sowohl Desktop als auch mobile Ansätze zu verfolgen (siehe Abbildung 10).
+
+_Abbildung 10_
+
+![Abbildung 10](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-10.jpg)
