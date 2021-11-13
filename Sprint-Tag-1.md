@@ -49,3 +49,12 @@ _Abbildung 5_
 
 ![Abbildung 5](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-5.jpg)
 
+
+
+# Mapping
+
+Im nächsten Schritt sollte anhand der getroffenen Entscheidungen und dem erlangten Domänenwissen eine Visualisierung der Prozesse angefertigt werden, die zum Longterm-Goal führen (siehe Abbildung 6). Nach Beendigung dieser User Journey Map, die jederzeit angepasst werden kann, sollten Zettel, die zuvor geschrieben worden sind und zu einem der Zweige passen auf der Map angebracht werden. Am Ende soll einer dieser Zettel eingekreist werden, um das Sprintziel festzulegen.
+
+_Abbildung 6_
+
+![Abbildung 6](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-6.jpg)
