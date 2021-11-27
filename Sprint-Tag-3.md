@@ -18,19 +18,19 @@ Das Team einigte sich auf die folgende grundsätzliche Aufgabenverteilung in Anl
 
     Team-Mitglieder: Denise-Adriana Büning, Jan Koll
 
-    Aufgaben: 
+    Aufgaben: Konzeption und Erzeugung des Design und der Screens
 
 * **Requisiteur*innen**
 
-    Team-Mitglieder: 
+    Team-Mitglieder: Daniel Heuser, Aljosha Cedric Merz
 
-    Aufgaben: 
+    Aufgaben: Heraussuche passender Assets zur realistischen Präsentation der App-Inhalte, insbesondere Icons und Shop-Ressourcen
 
 * **Schreiber*innen**
 
-    Team-Mitglieder: 
+    Team-Mitglieder: Melvin Weiershäuser
 
-    Aufgaben: 
+    Aufgaben: Konzeption und Erzeugung von Anwendungstexten, insbesondere Shop-Daten und -Beschreibungen
 
 Da Sprint Tag 3 (ebenso wie die vorherigen Sprint Tage) als Remote-Session stattfand, war eine besonders enge Abstimmung und ständige Kommunikation nötig, um die produktive Arbeit des Teams zu gewährleisten. Daher arbeiteten die Team-Mitglieder teils auch interdisziplinär, also Rollen-übergreifend, auch wenn die grundsätzliche Aufteilung in die verschiedenen Aufgabengebiete erhalten blieb. Aus diesem Grund ernannte das Team keine*n explizite*n Zusammensetzer*in und konnte so Kapazitäten stärker auf die anderen Aufgabengebiete verteilen.
 
