@@ -38,7 +38,7 @@ Da das Team nicht über eine ausreichende Anzahl an Mitgliedern zu diesem Zweck 
 
 # Prototyping
 
-Der erzeugte Prototyp kann [hier](https://www.figma.com/proto/5uKz3IBCZSgRSplCXkrT1s/Sketching?page-id=10%3A113&node-id=20%3A95&viewport=241%2C48%2C0.12&scaling=scale-down&starting-point-node-id=20%3A95) eingesehen und erkundet werden. Das Figma Projekt ist [hier](https://www.figma.com) verfügbar.
+Der erzeugte Prototyp kann [hier](https://www.figma.com/proto/5uKz3IBCZSgRSplCXkrT1s/Sketching?node-id=68%3A6448&scaling=scale-down&page-id=10%3A113&starting-point-node-id=20%3A95) eingesehen und erkundet werden. Das Figma Projekt ist [hier](https://www.figma.com) verfügbar.
 
 ## Startseite
 
