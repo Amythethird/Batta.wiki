@@ -6,7 +6,7 @@ Sprint Tag 3 umfasste das Erstellen eines Prototypen auf Grundlage des an [Sprin
 
 Zur Erstellung des Prototypen legte sich das Team auf Figma als Prototyping-Tool fest.
 Dabei fiel die Entscheidung bewusst gegen eine Code-basierte prototypische Entwicklung, da bei dieser Option zu wenig Zeit für Design und Inhalt des Prototypen zur Verfügung stünde. Diese Zeit wurde jedoch benötigt, damit die User Experience bei Verwendung des Prototyps möglichst echt wirkt.
-Figma setzte sich gegen andere Prototyping-Tools der engeren Auswahl wie Adobe XD und Sketch durch, da es den meisten Mitgliedern des Teams mindestens vage bekannt war und sich einer breiten und kostengünstigen beziehungsweise -freien Verfügbarkeit erfreut.
+Figma setzte sich gegen andere Prototyping-Tools der engeren Auswahl wie Adobe XD und Sketch durch, da es den meisten Mitgliedern des Teams mindestens vage bekannt war und sich einer breiten und kostengünstigen beziehungsweise -freien Verfügbarkeit erfreut. Zudem wird es als empfohlenes Tool auf der Webseite des offiziellen [Design Sprint Buchs](https://www.thesprintbook.com/the-design-sprint) geführt.
 
 Neben Figma kam zudem das bereits an den Sprint Tagen 1 und 2 verwendete [Miro-Board](https://miro.com/app/board/o9J_lpU56hU=/?invite_link_id=381000759356) zum Einsatz, um insbesondere Texte und Strukturen zu erarbeiten und festzuhalten.
 
