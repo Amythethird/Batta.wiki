@@ -68,4 +68,4 @@ Der erzeugte Prototyp kann [hier](https://www.figma.com/proto/5uKz3IBCZSgRSplCXk
 | 11:00h - 11:45h   |                     |              |
 | 13:00h - 13:45h   |                     |              |
 | 14:00h - 14:45h   |                     |              |
-| 15:00h - 16:45h   | Melvin Weiershäuser |              |
+| 15:00h - 15:45h   | Melvin Weiershäuser |              |
