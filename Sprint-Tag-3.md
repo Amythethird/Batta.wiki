@@ -66,6 +66,6 @@ Der erzeugte Prototyp kann [hier](https://www.figma.com/proto/5uKz3IBCZSgRSplCXk
 | ----------------- | --------------------- | ---------------------- |
 | 10:00h - 10:45h   |                       |                        |
 | 11:00h - 11:45h   |                       |                        |
-| 13:00h - 13:45h   | Aljosha Cedric Merz   |                        |
+| 13:00h - 13:45h   | Aljosha Cedric Merz   | Frederik Spitra        |
 | 14:00h - 14:45h   |                       |                        |
-| 15:00h - 15:45h   | Melvin Weiershäuser   |                        |
+| 15:00h - 15:45h   | Melvin Weiershäuser   | Jonathan Michel        |
