@@ -64,5 +64,9 @@ Der erzeugte Prototyp kann [hier](https://www.figma.com) eingesehen und erkundet
 
 | **Slot** | **Interviewer\*in** | **User\*in** |
 | -------- | ------------------- | ------------ |
-| 00:00h   |                     |              |
+| 09:00h   |                     |              |
+| 10:00h   |                     |              |
+| 11:00h   |                     |              |
+| 12:00h   |                     |              |
+| 14:00h   |                     |              |
 | 15:00h   | Melvin Weiershäuser |              |
