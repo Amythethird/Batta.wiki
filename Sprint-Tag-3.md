@@ -58,3 +58,11 @@ Der erzeugte Prototyp kann [hier](https://www.figma.com) eingesehen und erkundet
 
 # Konzeption User Interviews
 
+
+
+## Zeitslots
+
+| **Slot** | **Interviewer\*in** | **User\*in** |
+| -------- | ------------------- | ------------ |
+| 00:00h   |                     |              |
+| 15:00h   | Melvin Weiershäuser |              |
