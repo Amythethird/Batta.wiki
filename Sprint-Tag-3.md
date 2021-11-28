@@ -62,10 +62,10 @@ Der erzeugte Prototyp kann [hier](https://www.figma.com/proto/5uKz3IBCZSgRSplCXk
 
 ## Zeitslots
 
-| **Slot**          | **Interviewer\*in** | **User\*in** |
-| ----------------- | ------------------- | ------------ |
-| 10:00h - 10:45h   |                     |              |
-| 11:00h - 11:45h   |                     |              |
-| 13:00h - 13:45h   |                     |              |
-| 14:00h - 14:45h   |                     |              |
-| 15:00h - 15:45h   | Melvin Weiershäuser |              |
+| **Slot**          | **Interviewer\*in**   | **User\*in**           |
+| ----------------- | --------------------- | ---------------------- |
+| 10:00h - 10:45h   |                       |                        |
+| 11:00h - 11:45h   |                       |                        |
+| 13:00h - 13:45h   | Aljosha Cedric Merz   |                        |
+| 14:00h - 14:45h   |                       |                        |
+| 15:00h - 15:45h   | Melvin Weiershäuser   |                        |
