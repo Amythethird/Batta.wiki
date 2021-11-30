@@ -64,7 +64,7 @@ Der erzeugte Prototyp kann [hier](https://www.figma.com/proto/5uKz3IBCZSgRSplCXk
 
 | **Slot**          | **Interviewer\*in**   | **User\*in**           |
 | ----------------- | --------------------- | ---------------------- |
-| 10:00h - 10:45h   |                       |                        |
+| 10:00h - 10:45h   | Daniel Heuser         | Nico Kaiser            |
 | 11:00h - 11:45h   | Jan Koll              | Aileen Jurkosek        |
 | 13:00h - 13:45h   | Aljosha Cedric Merz   | Frederik Spitra        |
 | 14:00h - 14:45h   |                       |                        |
