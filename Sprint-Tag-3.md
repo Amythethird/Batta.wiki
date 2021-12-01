@@ -32,7 +32,7 @@ Das Team einigte sich auf die folgende grundsätzliche Aufgabenverteilung in Anl
 
     Aufgaben: Konzeption und Erzeugung von Anwendungstexten, insbesondere Shop-Daten und -Beschreibungen
 
-Da Sprint Tag 3 (ebenso wie die vorherigen Sprint Tage) als Remote-Session stattfand, war eine besonders enge Abstimmung und ständige Kommunikation nötig, um die produktive Arbeit des Teams zu gewährleisten. Daher arbeiteten die Team-Mitglieder teils auch interdisziplinär, also Rollen-übergreifend, auch wenn die grundsätzliche Aufteilung in die verschiedenen Aufgabengebiete erhalten blieb. Aus diesem Grund ernannte das Team keine\*n explizite\*n Zusammensetzer\*in und konnte so Kapazitäten stärker auf die anderen Aufgabengebiete verteilen.
+Da Sprint Tag 3 (ebenso wie die vorherigen Sprint Tage) als Remote-Session stattfand, war eine besonders enge Abstimmung und ständige Kommunikation nötig, um die produktive Arbeit des Teams zu gewährleisten. Daher arbeiteten die Team-Mitglieder teils auch interdisziplinär, also Rollen-übergreifend, auch wenn die grundsätzliche Aufteilung in die verschiedenen Aufgabengebiete erhalten blieb. Aus diesem Grund ernannte das Team vorab keine\*n explizite\*n Zusammensetzer\*in und konnte so Kapazitäten stärker auf die anderen Aufgabengebiete verteilen. Jedoch übernahm Denise-Adriana Büning die Aufgaben der Zusammensetzung federführend.
 
 Da das Team nicht über eine ausreichende Anzahl an Mitgliedern zu diesem Zweck verfügte, ernannte es zudem keine\*n alleinige\*n Interviewer\*in, sodass alle Team-Mitglieder an der Erstellung des Prototyps beteiligt waren. Daher wurde auch die Durchführung der User Interviews unter den Team-Mitgliedern aufgeteilt.
 
