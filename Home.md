@@ -1,4 +1,4 @@
-# Welcome to the WTW_Veedelsretter wiki!
+Welcome to the WTW_Veedelsretter wiki!
 <img align="left" src="https://github.com/Amythethird/WTW_Veedelsretter/blob/main/wiki_images/globalritter.png" width="30%">
 
 <!-- TABLE OF CONTENTS -->
