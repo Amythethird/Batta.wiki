@@ -1,10 +1,10 @@
 # Welcome to the WTW_Veedelsretter wiki!
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/main/wiki_images/globalritter.png" width="30%">
+<img align="left" src="https://github.com/Amythethird/WTW_Veedelsretter/blob/main/wiki_images/globalritter.png" width="30%">
 
 <!-- TABLE OF CONTENTS -->
 <details>
   <summary>Übersicht</summary>
-  <ol>
+   <ol>
     <li>
       <a href="#about-the-project">Prozessdokumentation</a>
         <ul>
@@ -29,5 +29,8 @@
     <li><a href="#">Backlog</a></li>
     <li><a href="#">Abschlusspräsentation</a></li>
 
-  </ol>
+ </ol>
 </details>
+
+Hier muss noch mehr Text hin über das Projekt!
+
