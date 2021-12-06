@@ -1,1 +1,33 @@
-Welcome to the WTW_Veedelsretter wiki!
+# Welcome to the WTW_Veedelsretter wiki!
+<img src="wiki_images/globalritter.png" alt="Logo" width="80" height="80">
+
+<!-- TABLE OF CONTENTS -->
+<details>
+  <summary>Übersicht</summary>
+  <ol>
+    <li>
+      <a href="#about-the-project">Prozessdokumentation</a>
+        <ul>
+        <li><a href="#">Nutzerinterviews</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">Sprint Tag 1</a></li>
+      </ul>
+        <ul>
+        <li><a href="#">Sprint Tag 2</a></li>
+      </ul>
+        <ul>
+        <li><a href="#">Sprint Tag 3</a></li>
+      </ul>
+        <ul>
+        <li><a href="#">Sprint Tag 4</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#">Konzept</a>
+    </li>
+    <li><a href="#">Backlog</a></li>
+    <li><a href="#">Abschlusspräsentation</a></li>
+
+  </ol>
+</details>
