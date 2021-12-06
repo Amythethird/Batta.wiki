@@ -1,5 +1,5 @@
 # Welcome to the WTW_Veedelsretter wiki!
-<img src="wiki_images/globalritter.png" alt="Logo" width="80" height="80">
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/main/wiki_images/globalritter.png" width="30%">
 
 <!-- TABLE OF CONTENTS -->
 <details>
