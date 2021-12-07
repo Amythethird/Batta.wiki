@@ -5,7 +5,7 @@ Rollenverteilung
 * Melvin Weiershäuser -> Tech
 * Aljosha Cedric Merz -> Tech
 * Daniel Heuser -> Protokollant
-* Denise-Adriana Büning -> Moderator, Design
+* Denise-Adriana Büning -> Moderation, Design
 
 ##### Inhaltsverzeichnis 
 * [Startseite](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Startseite)
