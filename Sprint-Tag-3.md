@@ -40,13 +40,20 @@ Da das Team nicht über eine ausreichende Anzahl an Mitgliedern zu diesem Zweck 
 
 Der erzeugte Prototyp kann [hier](https://www.figma.com/proto/5uKz3IBCZSgRSplCXkrT1s/Sketching?page-id=10%3A113&node-id=20%3A95&viewport=241%2C48%2C0.18&scaling=scale-down&starting-point-node-id=20%3A95) eingesehen und erkundet werden.
 
+Im folgenden werden einige Screenshots des Prototypen ihren Gegenstücken aus dem Storyboard gegenüber gestellt. Um weitere Zwischenscreens zu sehen empfiehlt sich die interaktive Ansicht über den Link zur Figma-Preview.
+
 ## Startseite
 
-
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Startseite.jpg" width="33%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Startseite.png" width="33%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Blog.png" width="33%" height="auto" />
 
 ## User-Bereich
 
-
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Profil.jpg" width="25%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Gutscheine.jpg" width="25%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Profil.png" width="25%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Gutscheine.png" width="25%" height="auto" />
 
 ## Shop-Suche/-Karte
 
