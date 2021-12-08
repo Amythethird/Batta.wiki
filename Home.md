@@ -24,7 +24,7 @@ Welcome to the WTW_Veedelsretter wiki!
       </ul>
     </li>
     <li>
-      <a href="#">Konzept</a>
+      <a href="https://github.com/Amythethird/WTW_Veedelsretter/wiki/Konzept">Konzept</a>
     </li>
     <li><a href="#">Backlog</a></li>
     <li><a href="#">Abschlusspräsentation</a></li>
