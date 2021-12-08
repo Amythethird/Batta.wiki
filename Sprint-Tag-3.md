@@ -77,3 +77,5 @@ Es wurde ein Zeitplan für [Sprint Tag 4](https://github.com/Amythethird/WTW_Vee
 Zur Durchführung der Interviews wurde ein Leitfaden erstellt, an dem sich die Interviewer\*innen während des Interviews orientieren können. Das Team einigte sich dabei auf einen eher groben Detailgrad, um die Interviewer\*innen und Gesprächspartner\*innen nicht zu stark einzuschränken. Dennoch sollte der Leitfaden eine Struktur geben und verhindern, dass wichtige Fragen oder Aspekte ausgelassen werden.
 
 Dabei orientierte sich das Team am Interview in fünf Akten aus dem Sprint-Buch. Nach einer Begrüßung sollte zunächst auf den\*die Gesprächspartner\*in eingegangen werden, wobei das Thema Nachhaltigkeit besonders aufgegriffen wird. Daraufhin folgt eine Vorstellung des Prototypen und seiner Hintergründe sowie die Möglichkeit, sich diesen zunächst frei anzuschauen. Im Anschluss sollen dann konkrete Aufgaben bewältigt werden, woraufhin die gesammelten Eindrücke in einem Nachgespräch erfasst werden können.
+
+![User Interviews Leitfaden](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/UserInterviews_Leitfaden.jpg)
