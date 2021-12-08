@@ -106,3 +106,7 @@ Zur Durchführung der Interviews wurde ein Leitfaden erstellt, an dem sich die I
 Dabei orientierte sich das Team am Interview in fünf Akten aus dem Sprint-Buch. Nach einer Begrüßung sollte zunächst auf den\*die Gesprächspartner\*in eingegangen werden, wobei das Thema Nachhaltigkeit besonders aufgegriffen wird. Daraufhin folgt eine Vorstellung des Prototypen und seiner Hintergründe sowie die Möglichkeit, sich diesen zunächst frei anzuschauen. Im Anschluss sollen dann konkrete Aufgaben bewältigt werden, woraufhin die gesammelten Eindrücke in einem Nachgespräch erfasst werden können.
 
 ![User Interviews Leitfaden](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/UserInterviews_Leitfaden.jpg)
+
+## Tools
+
+Aufgrund der zum Zeitpunkt der Durchführung bestehenden Corona-Pandemie sah sich das Team gezwungen, die User Interviews - wie auch den übrigen Design Sprint - remote durchzuführen. Dazu einigten sich die Team Mitglieder auf die Verwendung von Zoom, da dieses bereits durch den Hochschulalltag erprobt und allseits bekannt war. Zudem bot es einfache Möglichkeiten zur Einladung verschiedener Personenen zu einem virtuellen Zusammentreffen sowie zum Screen Sharing, damit die Team Mitglieder das Ausprobieren des Prototypen durch die Proband\*innen visuell mitverfolgen können.
