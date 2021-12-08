@@ -1,4 +1,10 @@
 # Konzept
 
 
+## Persona
+
+## Problemdomäne
+
+## Implementierungsansätze
+
 
