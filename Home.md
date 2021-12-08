@@ -8,19 +8,19 @@ Welcome to the WTW_Veedelsretter wiki!
     <li>
       <a href="#about-the-project">Prozessdokumentation</a>
         <ul>
-        <li><a href="#">Nutzerinterviews</a></li>
+        <li><a href="https://github.com/Amythethird/WTW_Veedelsretter/wiki/Interviews">Nutzerinterviews</a></li>
       </ul>
       <ul>
-        <li><a href="#">Sprint Tag 1</a></li>
+        <li><a href="https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-1">Sprint Tag 1</a></li>
       </ul>
         <ul>
-        <li><a href="#">Sprint Tag 2</a></li>
+        <li><a href="https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-2">Sprint Tag 2</a></li>
       </ul>
         <ul>
-        <li><a href="#">Sprint Tag 3</a></li>
+        <li><a href="https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-3">Sprint Tag 3</a></li>
       </ul>
         <ul>
-        <li><a href="#">Sprint Tag 4</a></li>
+        <li><a href="https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-4">Sprint Tag 4</a></li>
       </ul>
     </li>
     <li>
