@@ -1,0 +1,1 @@
+[Prototyp](https://www.figma.com/proto/5uKz3IBCZSgRSplCXkrT1s/Sketching?page-id=10%3A113&node-id=20%3A95&viewport=241%2C48%2C0.11&scaling=scale-down&starting-point-node-id=20%3A95)
