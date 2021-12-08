@@ -58,9 +58,11 @@ Der erzeugte Prototyp kann [hier](https://www.figma.com/proto/5uKz3IBCZSgRSplCXk
 
 # Konzeption User Interviews
 
-
+Um an [Sprint Tag 4](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-4) reibungslos die User Interviews durchzuführen mussten diese ausreichend vorbereitet werden.
 
 ## Zeitslots
+
+Es wurde ein Zeitplan für [Sprint Tag 4](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-4) erstellt, in dem alle User Interviews sowie ausreichende Pausen- und Besprechungszeiträume eingeplant wurden.
 
 | **Slot**          | **Interviewer\*in**   | **User\*in**           |
 | ----------------- | --------------------- | ---------------------- |
@@ -69,3 +71,9 @@ Der erzeugte Prototyp kann [hier](https://www.figma.com/proto/5uKz3IBCZSgRSplCXk
 | 13:00h - 13:45h   | Denise-Adriana Büning | Stephan Baatz          |
 | 14:00h - 14:45h   | Aljosha Cedric Merz   | Frederik Spitra        |
 | 15:00h - 15:45h   | Melvin Weiershäuser   | Jonathan Michel        |
+
+## Leitfaden
+
+Zur Durchführung der Interviews wurde ein Leitfaden erstellt, an dem sich die Interviewer\*innen während des Interviews orientieren können. Das Team einigte sich dabei auf einen eher groben Detailgrad, um die Interviewer\*innen und Gesprächspartner\*innen nicht zu stark einzuschränken. Dennoch sollte der Leitfaden eine Struktur geben und verhindern, dass wichtige Fragen oder Aspekte ausgelassen werden.
+
+Dabei orientierte sich das Team am Interview in fünf Akten aus dem Sprint-Buch. Nach einer Begrüßung sollte zunächst auf den\*die Gesprächspartner\*in eingegangen werden, wobei das Thema Nachhaltigkeit besonders aufgegriffen wird. Daraufhin folgt eine Vorstellung des Prototypen und seiner Hintergründe sowie die Möglichkeit, sich diesen zunächst frei anzuschauen. Im Anschluss sollen dann konkrete Aufgaben bewältigt werden, woraufhin die gesammelten Eindrücke in einem Nachgespräch erfasst werden können.
