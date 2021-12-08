@@ -1,6 +1,7 @@
 - [Home](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
 - [Backlog](https://github.com/Amythethird/WTW_Veedelsretter/projects/1)
 - [Konzept](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Konzept)
+- [Prototyp](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Prototyp)
 - [Prozessdokumentation](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Prozessdokumentation)
   - [Experteninterviews](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Interviews)
   - [Sprint Tag 1](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-1)
