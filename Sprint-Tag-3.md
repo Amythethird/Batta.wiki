@@ -50,10 +50,10 @@ Im folgenden werden einige Screenshots des Prototypen ihren Gegenstücken aus de
 
 ## User-Bereich
 
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Profil.jpg" width="25%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Gutscheine.jpg" width="25%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Profil.png" width="25%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Gutscheine.png" width="25%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Profil.jpg" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Gutscheine.jpg" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Profil.png" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Gutscheine.png" width="24%" height="auto" />
 
 ## Shop-Suche/-Karte
 
