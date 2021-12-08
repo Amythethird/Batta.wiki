@@ -44,7 +44,7 @@ Im folgenden werden einige Screenshots des Prototypen ihren Gegenstücken aus de
 
 ## Startseite
 
-
+Um das Gefühl zu erwecken, dass auf der Startseite tatsächliche Informationsangebote präsentiert werden wurde ein bestehender Magazin-Artikel eines Team-Mitglieds in den Prototypen integriert, um einen Anwendungs-eigenenen Blog zu simulieren. Das Original des Artikels ist [hier](https://reflekt-magazin.eu/2019/08/18/wann-keine-neuware-der-beste-neuanfang-waere/) abrufbar.
 
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Startseite.jpg" width="32%" height="auto" />
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Startseite.png" width="32%" height="auto" />
@@ -68,12 +68,20 @@ Im folgenden werden einige Screenshots des Prototypen ihren Gegenstücken aus de
 
 ## Shop-Ansicht und Gutscheinkauf
 
-
+Um den Prototypen möglichst realistisch wirken zu lassen sollte er den Anschein erwecken, als gäbe es bereits ein Auswahl verschiedene Geschäfte, die auf der Seite vertreten sind. Daher wurden fiktive Shops konzipiert, sodass eine möglichst überzeugende Illusion einer tatsächlichen Shop-Suche, -Information und -Selektion stattfinden konnte.
 
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Stores_Mustershop.jpg" width="24%" height="auto" />
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Gutscheinkauf.jpg" width="24%" height="auto" />
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_LisasKlamotten.png" width="24%" height="auto" />
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Gutscheinkauf.png" width="24%" height="auto" />
+
+**Weitere Shops**
+
+* [Cuisine végane](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_CuisineVegane.png)
+* [Verpacknix](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_Verpacknix.png)
+* [Möbel Müller](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_MoebelMueller.png)
+* [Live Twice](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_LiveTwice.png)
+* [Happy Fashion](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_HappyFashion.png)
 
 # Konzeption User Interviews
 
