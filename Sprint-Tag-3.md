@@ -44,9 +44,11 @@ Im folgenden werden einige Screenshots des Prototypen ihren Gegenstücken aus de
 
 ## Startseite
 
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Startseite.jpg" width="33%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Startseite.png" width="33%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Blog.png" width="33%" height="auto" />
+
+
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Startseite.jpg" width="32%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Startseite.png" width="32%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Blog.png" width="32%" height="auto" />
 
 ## User-Bereich
 
@@ -59,9 +61,19 @@ Im folgenden werden einige Screenshots des Prototypen ihren Gegenstücken aus de
 
 
 
-## Shop-Ansicht
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Map.jpg" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Stores.jpg" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Map.png" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores.png" width="24%" height="auto" />
+
+## Shop-Ansicht und Gutscheinkauf
 
 
+
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Stores_Mustershop.jpg" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Gutscheinkauf.jpg" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_LisasKlamotten.png" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Gutscheinkauf.png" width="24%" height="auto" />
 
 # Konzeption User Interviews
 
