@@ -54,7 +54,7 @@ Um das Gefühl zu erwecken, dass auf der Startseite tatsächliche Informationsan
 
 ## User-Bereich
 
-Im User-Bereich wurden die Profil-Informationen sowie die Errungenschaften recht äquivalent zu den Vorstellungen des Storyboards umgesetzt. Zur Einsicht der Gutscheine wurden diese unter den Shops, bei denen sie erworben wurden, eingegliedert. Auf einer gesonderten Seite können die Gutscheine dann als Karten durch swipen gesichtet werden und bei Bedarf verschenkt oder durch Anzeige des zum Gutschein gehörenden QR-Codes im Shop eingelöst werden. Da während der User Interviews an [Sprint Tag 4](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-4#feedback-3) auffiel, dass die Ansicht über Karten bei vielen Gutscheinen recht unübersichtlich werden kann, wurde der Prototyp um eine Listenform der Gutscheinansicht ergänzt.
+Im User-Bereich wurden die Profil-Informationen sowie die Errungenschaften recht äquivalent zu den Vorstellungen des Storyboards umgesetzt. Zur Einsicht der Gutscheine wurden diese unter den Shops, bei denen sie erworben wurden, eingegliedert. Auf einer gesonderten Seite können die Gutscheine dann als Karten durch Swipen gesichtet werden und bei Bedarf verschenkt oder durch Anzeige des zum Gutschein gehörenden QR-Codes im Shop eingelöst werden. Da während der User Interviews an [Sprint Tag 4](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-4#feedback-3) auffiel, dass die Ansicht über Karten bei vielen Gutscheinen recht unübersichtlich werden kann, wurde der Prototyp um eine Listenform der Gutscheinansicht ergänzt.
 
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Profil.jpg" width="24%" height="auto" />
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Gutscheine.jpg" width="24%" height="auto" />
@@ -63,7 +63,7 @@ Im User-Bereich wurden die Profil-Informationen sowie die Errungenschaften recht
 
 ## Shop-Suche/-Karte
 
-Die Shop-Suche wurde einerseits über eine Liste dargestellt. Weiterhin wurde eine statische Karte mit festen Marken erstellt, um die Standort-Suche zu simulieren. Aspekte wie die Einsicht von Bewertungen, Text-basierte Suche oder Filter und Kategorien wurden bei der Darstellung berücksichtigt, auch wenn diese teils noch ohne interaktive Funktion blieben, wenn sie im Prototypen nicht oder nur schwer umsetzbar waren.
+Die Shop-Suche wurde einerseits über eine Liste dargestellt. Weiterhin wurde eine statische Karte mit festen Markern erstellt, um die Standort-Suche zu simulieren. Aspekte wie die Einsicht von Bewertungen, Text-basierte Suche oder Filter und Kategorien wurden bei der Darstellung berücksichtigt, auch wenn diese teils noch ohne interaktive Funktion blieben, wenn sie im Prototypen nicht oder nur schwer umsetzbar waren.
 
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Map.jpg" width="24%" height="auto" />
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Stores.jpg" width="24%" height="auto" />
@@ -72,7 +72,7 @@ Die Shop-Suche wurde einerseits über eine Liste dargestellt. Weiterhin wurde ei
 
 ## Shop-Ansicht und Gutscheinkauf
 
-Um den Prototypen möglichst realistisch wirken zu lassen sollte er den Anschein erwecken, als gäbe es bereits ein Auswahl verschiedene Geschäfte, die auf der Seite vertreten sind. Daher wurden fiktive Shops konzipiert, sodass eine möglichst überzeugende Illusion einer tatsächlichen Shop-Suche, -Information und -Selektion stattfinden konnte. Der Kauf von Gutscheinen wurde mit einem Formular dargestellt, welches übliche Informationen abfragt, die im Bereich Online-Shopping für einen Produktkauf benötigt werden, sowie über nachhaltige Nebenaspekte (wie das Pflanzen eines Baumes) beim Gutscheinkauf informiert. Da die Eingabe im Figma-Prototypen nur begrenzt umsetzbar war, wurde das Formular ausgelöst durch den Klick der Nutzenden automatisch ausgefüllt.
+Um den Prototypen möglichst realistisch wirken zu lassen sollte er den Anschein erwecken, als gäbe es bereits eine Auswahl verschiedener Geschäfte, die auf der Seite vertreten sind. Daher wurden fiktive Shops konzipiert, sodass eine möglichst überzeugende Illusion einer tatsächlichen Shop-Suche, -Information und -Selektion stattfinden konnte. Der Kauf von Gutscheinen wurde mit einem Formular dargestellt, welches übliche Informationen abfragt, die im Bereich Online-Shopping für einen Produktkauf benötigt werden (z. B. Personen- und Adressdaten, Zahlungsarten, etc.), sowie über nachhaltige Nebenaspekte (wie das Pflanzen eines Baumes) beim Gutscheinkauf informiert. Da die Eingabe im Figma-Prototypen nur begrenzt umsetzbar war, wurde das Formular ausgelöst durch den Klick der Nutzenden automatisch ausgefüllt.
 
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Stores_Mustershop.jpg" width="24%" height="auto" />
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Gutscheinkauf.jpg" width="24%" height="auto" />
@@ -113,4 +113,4 @@ Dabei orientierte sich das Team am Interview in fünf Akten aus dem Sprint-Buch.
 
 ## Tools
 
-Aufgrund der zum Zeitpunkt der Durchführung bestehenden Corona-Pandemie sah sich das Team gezwungen, die User Interviews - wie auch den übrigen Design Sprint - remote durchzuführen. Dazu einigten sich die Team Mitglieder auf die Verwendung von Zoom, da dieses bereits durch den Hochschulalltag erprobt und allseits bekannt war. Zudem bot es einfache Möglichkeiten zur Einladung verschiedener Personenen zu einem virtuellen Zusammentreffen sowie zum Screen Sharing, damit die Team Mitglieder das Ausprobieren des Prototypen durch die Proband\*innen visuell mitverfolgen können.
+Aufgrund der zum Zeitpunkt der Durchführung bestehenden Corona-Pandemie sah sich das Team gezwungen, die User Interviews - wie auch den übrigen Design Sprint - remote durchzuführen. Dazu einigten sich die Team-Mitglieder auf die Verwendung von Zoom, da dieses bereits durch den Hochschulalltag erprobt und allseits bekannt war. Zudem bot es einfache Möglichkeiten zur Einladung verschiedener Personen zu einem virtuellen Zusammentreffen sowie zum Screen Sharing, damit die Team-Mitglieder das Ausprobieren des Prototypen durch die Proband\*innen visuell mitverfolgen können.
