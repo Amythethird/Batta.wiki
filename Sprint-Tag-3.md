@@ -40,7 +40,7 @@ Da das Team nicht über eine ausreichende Anzahl an Mitgliedern zu diesem Zweck 
 
 Der erzeugte Prototyp kann [hier](https://www.figma.com/proto/5uKz3IBCZSgRSplCXkrT1s/Sketching?page-id=10%3A113&node-id=20%3A95&viewport=241%2C48%2C0.18&scaling=scale-down&starting-point-node-id=20%3A95) eingesehen und erkundet werden.
 
-Im folgenden werden einige Screenshots des Prototypen ihren Gegenstücken aus dem Storyboard gegenüber gestellt. Um weitere Zwischenscreens zu sehen empfiehlt sich die interaktive Ansicht über den Link zur Figma-Preview.
+Im Folgenden werden einige Screenshots des Prototypen ihren Gegenstücken aus dem Storyboard gegenüber gestellt. Um weitere Zwischenscreens zu sehen empfiehlt sich die interaktive Ansicht über den Link zur Figma-Preview.
 
 ## Startseite
 
@@ -51,6 +51,8 @@ Um das Gefühl zu erwecken, dass auf der Startseite tatsächliche Informationsan
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Blog.png" width="32%" height="auto" />
 
 ## User-Bereich
+
+Im User-Bereich wurden die Profil-Informationen sowie die Errungenschaften recht äquivalent zu den Vorstellungen des Storyboards umgesetzt. Zur Einsicht der Gutscheine wurden diese unter den Shops, bei denen sie erworben wurden, eingegliedert. Auf einer gesonderten Seite können die Gutscheine dann als Karten durch swipen gesichtet werden und bei Bedarf verschenkt oder durch Anzeige des zum Gutschein gehörenden QR-Codes im Shop eingelöst werden. Da während der User Interviews an [Sprint Tag 4](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-4) auffiel, dass die Ansicht über Karten bei vielen Gutscheinen recht unübersichtlich werden kann, wurde der Prototyp um eine Listenform der Gutscheinansicht ergänzt.
 
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Profil.jpg" width="24%" height="auto" />
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Gutscheine.jpg" width="24%" height="auto" />
