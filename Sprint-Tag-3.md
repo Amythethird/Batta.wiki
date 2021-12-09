@@ -52,7 +52,7 @@ Um das Gefühl zu erwecken, dass auf der Startseite tatsächliche Informationsan
 
 ## User-Bereich
 
-Im User-Bereich wurden die Profil-Informationen sowie die Errungenschaften recht äquivalent zu den Vorstellungen des Storyboards umgesetzt. Zur Einsicht der Gutscheine wurden diese unter den Shops, bei denen sie erworben wurden, eingegliedert. Auf einer gesonderten Seite können die Gutscheine dann als Karten durch swipen gesichtet werden und bei Bedarf verschenkt oder durch Anzeige des zum Gutschein gehörenden QR-Codes im Shop eingelöst werden. Da während der User Interviews an [Sprint Tag 4](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-4) auffiel, dass die Ansicht über Karten bei vielen Gutscheinen recht unübersichtlich werden kann, wurde der Prototyp um eine Listenform der Gutscheinansicht ergänzt.
+Im User-Bereich wurden die Profil-Informationen sowie die Errungenschaften recht äquivalent zu den Vorstellungen des Storyboards umgesetzt. Zur Einsicht der Gutscheine wurden diese unter den Shops, bei denen sie erworben wurden, eingegliedert. Auf einer gesonderten Seite können die Gutscheine dann als Karten durch swipen gesichtet werden und bei Bedarf verschenkt oder durch Anzeige des zum Gutschein gehörenden QR-Codes im Shop eingelöst werden. Da während der User Interviews an [Sprint Tag 4](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-4#feedback-3) auffiel, dass die Ansicht über Karten bei vielen Gutscheinen recht unübersichtlich werden kann, wurde der Prototyp um eine Listenform der Gutscheinansicht ergänzt.
 
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Profil.jpg" width="24%" height="auto" />
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Gutscheine.jpg" width="24%" height="auto" />
@@ -70,7 +70,7 @@ Im User-Bereich wurden die Profil-Informationen sowie die Errungenschaften recht
 
 ## Shop-Ansicht und Gutscheinkauf
 
-Um den Prototypen möglichst realistisch wirken zu lassen sollte er den Anschein erwecken, als gäbe es bereits ein Auswahl verschiedene Geschäfte, die auf der Seite vertreten sind. Daher wurden fiktive Shops konzipiert, sodass eine möglichst überzeugende Illusion einer tatsächlichen Shop-Suche, -Information und -Selektion stattfinden konnte.
+Um den Prototypen möglichst realistisch wirken zu lassen sollte er den Anschein erwecken, als gäbe es bereits ein Auswahl verschiedene Geschäfte, die auf der Seite vertreten sind. Daher wurden fiktive Shops konzipiert, sodass eine möglichst überzeugende Illusion einer tatsächlichen Shop-Suche, -Information und -Selektion stattfinden konnte. Der Kauf von Gutscheinen wurde mit einem Formular dargestellt, welches übliche Informationen abfragt, die im Bereich Online-Shopping für einen Produktkauf benötigt werden, sowie über nachhaltige Nebenaspekte (wie das Pflanzen eines Baumes) beim Gutscheinkauf informiert. Da die Eingabe im Figma-Prototypen nur begrenzt umsetzbar war, wurde das Formular ausgelöst durch den Klick der Nutzenden automatisch ausgefüllt.
 
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Stores_Mustershop.jpg" width="24%" height="auto" />
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Gutscheinkauf.jpg" width="24%" height="auto" />
