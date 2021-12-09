@@ -1,6 +1,6 @@
 # Vorbereitung
 
-Sprint Tag 3 umfasste das Erstellen eines Prototypen auf Grundlage des an [Sprint Tag 2](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-2) erzeugten [Storyboards](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-2#storyboard) sowie die Konzeption der User Interviews, sodass diese an Sprint Tag 4 erfolgreich durchgeführt werden können.
+Sprint Tag 3 umfasste das Erstellen eines Prototypen auf Grundlage des an [Sprint Tag 2](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-2) erzeugten [Storyboards](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-2#storyboard) sowie die Konzeption der User Interviews, sodass diese an [Sprint Tag 4](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-4) erfolgreich durchgeführt werden können.
 
 ## Werkzeuge
 
@@ -44,6 +44,8 @@ Im Folgenden werden einige Screenshots des Prototypen ihren Gegenstücken aus de
 
 ## Startseite
 
+Die Startseite soll als Einstiegspunkt in die Anwendung zum einen zu den Kernfunktionen (Erkunden der Shops über Karte und Listenansicht) leiten. Zudem sollen Neuigkeiten und Informationen zum Themenkontext Nachhaltigkeit auf der Startseite angeboten werden.
+
 Um das Gefühl zu erwecken, dass auf der Startseite tatsächliche Informationsangebote präsentiert werden wurde ein bestehender Magazin-Artikel eines Team-Mitglieds in den Prototypen integriert, um einen Anwendungs-eigenenen Blog zu simulieren. Das Original des Artikels ist [hier](https://reflekt-magazin.eu/2019/08/18/wann-keine-neuware-der-beste-neuanfang-waere/) abrufbar.
 
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Startseite.jpg" width="32%" height="auto" />
@@ -61,7 +63,7 @@ Im User-Bereich wurden die Profil-Informationen sowie die Errungenschaften recht
 
 ## Shop-Suche/-Karte
 
-
+Die Shop-Suche wurde einerseits über eine Liste dargestellt. Weiterhin wurde eine statische Karte mit festen Marken erstellt, um die Standort-Suche zu simulieren. Aspekte wie die Einsicht von Bewertungen, Text-basierte Suche oder Filter und Kategorien wurden bei der Darstellung berücksichtigt, auch wenn diese teils noch ohne interaktive Funktion blieben, wenn sie im Prototypen nicht oder nur schwer umsetzbar waren.
 
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Map.jpg" width="24%" height="auto" />
 <img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Stores.jpg" width="24%" height="auto" />
