@@ -20,7 +20,7 @@ Eine häufige Kritik war die Navigation im Prototypen. Diese ist durch das einge
 
 # Interviews
 
-Im Folgenden werden die einzelnen Interviews in ihren Kernaussagen wiedergegeben. Zu jedem Interview wird benannt, wer moderiert hat und wer protokolliert, sowohl schriftlich als auch mit Audio/Video mitschnitten.
+Im Folgenden werden die einzelnen Interviews in ihren Kernaussagen wiedergegeben. Zu jedem Interview wird benannt, wer moderiert hat und wer protokolliert, sowohl schriftlich als auch mit Audio/Video mitschnitten. Diese sind [hier](https://th-koeln.sciebo.de/s/HT8j8kdqeSlnjjg?path=%2FNutzerinterview)
 
 ## 9.59- 10.15 Uhr: Nico Kaiser
 | **Moderator**   | **Protokollanten**                                                |
