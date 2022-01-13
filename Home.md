@@ -1,5 +1,6 @@
 Welcome to the WTW_Veedelsretter wiki!
 <img align="left" src="https://github.com/Amythethird/WTW_Veedelsretter/blob/main/wiki_images/1.png" width="30%">
+Hier finden Sie alle Informationen zu Projekt und Vision der Weaving the Web Vertiefung des Medieninformatik Master.
 
 <!-- TABLE OF CONTENTS -->
 <details>
@@ -31,6 +32,6 @@ Welcome to the WTW_Veedelsretter wiki!
 
  </ol>
 </details>
+Das Projekt mit dem Arbeitstitel GlobalRitter entstand im Rahmen des Master Projektes in Zusammenarbeit mit Jan Kus der Platform Veedelsretter. 
 
-Hier muss noch mehr Text hin über das Projekt!
 
