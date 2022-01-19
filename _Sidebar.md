@@ -1,7 +1,7 @@
 - [Home](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
 - [Backlog](https://github.com/Amythethird/WTW_Veedelsretter/projects/1)
 - [Konzept](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Konzept)
-  - [User-Storys](https://github.com/Amythethird/WTW_Veedelsretter/wiki/User-Storys)
+  - [User-Storys](https://github.com/Amythethird/WTW_Veedelsretter/issues?q=label%3AUser-Story)
   - [Persona](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Persona)
 - [Prototyp](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Prototyp)
 - [Prozessdokumentation](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Prozessdokumentation)
