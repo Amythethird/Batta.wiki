@@ -1,1 +1,8 @@
-ToDo
+# Marktanalyse
+
+
+
+# Business Model Canvas
+
+
+
