@@ -7,6 +7,8 @@
   - [Sprint Tag 4](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-4)
 - [Prototyp](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Prototyp)
 - [Konzept](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Konzept)
+  - [Business Konzept](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Business-Konzept)
+  - [Technisches Konzept](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Technisches-Konzept)
   - [User-Storys](https://github.com/Amythethird/WTW_Veedelsretter/issues?q=label%3AUser-Story)
   - [Persona](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Persona)
 - [Backlog](https://github.com/Amythethird/WTW_Veedelsretter/projects/1)
