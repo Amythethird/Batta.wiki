@@ -1,5 +1,3 @@
-# Konzept
-
 ## Marktanalyse
 Es gibt mehrere Gutscheinplattformen die sich auf Großkonzerne und dessen Gutscheinverkauf spezialisiert haben. 
 Als Beispiel für Gutscheinplattformen seien hier 
