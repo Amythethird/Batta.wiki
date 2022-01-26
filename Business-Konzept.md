@@ -18,4 +18,38 @@ Als Beispiel für Gutscheinplattformen seien hier
 
 
 
+## Key partners
+
+
+
+## Key activities
+
+
+
+## Key resources
+
+
+
+## Key propositions
+
+
+## Customer relationships
+
+
+
+## Customer Segments
+
+
+
+## Channels
+
+
+## Cost Structure
+
+
+
+## Revenue Streams
+
+
+
 # Alleinstellungsmerkmale
