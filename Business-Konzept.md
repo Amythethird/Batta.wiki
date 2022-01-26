@@ -52,4 +52,7 @@ Als Beispiel für Gutscheinplattformen seien hier
 
 
 
-# Alleinstellungsmerkmale
+# SWOT-Analyse
+
+
+
