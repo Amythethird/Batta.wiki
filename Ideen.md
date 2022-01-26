@@ -1,3 +1,6 @@
+## Nice to know
+* https://railslove.notion.site/Sustainable-B2B-B2C-Gifting-Plattform-formerly-known-as-Veedelsretter-7fbe96aebcbd401482979d66405dae6b
+
 ## Business Model Canvas und mehr
 * https://www.de-hub.de/academy/video/mit-dem-business-model-canvas-von-der-idee-zum-funktionierenden-geschaeftsmodell
 
