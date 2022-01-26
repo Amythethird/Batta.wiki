@@ -55,4 +55,16 @@ Als Beispiel für Gutscheinplattformen seien hier
 # SWOT-Analyse
 
 
+## Strengths
+
+
+
+## Weaknesses
+
+
+
+## Opportunities
+
+
+## Threats
 
