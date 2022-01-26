@@ -68,3 +68,6 @@ Als Beispiel für Gutscheinplattformen seien hier
 
 ## Threats
 
+
+
+# B2B
