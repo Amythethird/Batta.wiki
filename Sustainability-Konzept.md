@@ -26,13 +26,43 @@
 
 
 # Überlegungen zu Green-Washing und Pseudo-Nachhaltigkeit
-Vor allem große Unternehmen und Onlineversandhändler suggerieren dem Kunden, durch Pseudo-Nachhaltige Werbekampagnen, Nachhaltige und Ressourcen schonende bezüge von Produkten. Jeder Zeit und an jedem Ort bestellen und ganz einfach Nachhause liefern lassen und dabei die Umweltschonen. Letztlich sollte man sich fragen ob diese Art der Produktbeschaffung wirklich Nachhaltig ist. 
+Vor allem große Unternehmen und Onlineversandhändler suggerieren dem Kunden, durch Pseudo-Nachhaltige Werbekampagnen, Nachhaltige und Ressourcen schonende bezüge von Produkten. 
+
+## Das Große A-Z
+Jeder Zeit und an jedem Ort bestellen und ganz einfach Nachhause liefern lassen und dabei die Umweltschonen. Letztlich sollte man sich fragen ob diese Art der Produktbeschaffung wirklich Nachhaltig ist. 
 Liefer- und Packdienste machen bereits Werbung für Co2-Neutrale Lieferungen und Unterstützden Klimafreundliche transporte. 
-"Bereits seit 2011 transportieren wir alle nationalen Päckchen und Pakete unserer DHL Privatkunden CO2-neutral durch Investitionen in weltweite Klimaschutzprojekte und tragen damit zum Schutz der Umwelt bei. Unsere Mission ist, bis 2050 alle logistikbezogenen Emissionen auf null zu reduzieren [DHL_GOGREEN](https://www.dhl.de/de/privatkunden/kampagnenseiten/gogreen.html)." 
+"Bereits seit 2011 transportieren wir alle nationalen Päckchen und Pakete unserer DHL Privatkunden CO2-neutral durch Investitionen in weltweite Klimaschutzprojekte und tragen damit zum Schutz der Umwelt bei. Unsere Mission ist, bis 2050 alle logistikbezogenen Emissionen auf null zu reduzieren [[DHL_GOGREEN](https://www.dhl.de/de/privatkunden/kampagnenseiten/gogreen.html)]." 
 Desto schneller Pakete verschickt werden desto weniger greifen große Versandhäuser aber auf Nachhaltige transporte zurück. 
 Aber auch anders herum nutzen Kunden gerne das in Deutschland gesetzlich geregelte 14-Tägige Rückgaberecht, und so nimmt ein Produkt nicht nur einmal den Weg zum Kunden, sondern auch wieder zurück zum Logistikpartner.
 
-In die Produktion Nachhaltiger Produkte fließen viele der durch die UN festgelegten Ziele mit ein. Dies kann aber für durchaus dazu führen das Produkte deutlich teurer sind als das gleichwertige nicht nachhaltige Produkt. 
+## Regionalität und Preishammer
+In die Produktion wirklich Nachhaltiger Produkte fließen viele der durch die UN festgelegten Ziele mit ein. Dies kann aber durchaus dazu führen das Produkte deutlich teurer sind als das gleichwertige nicht nachhaltige Produkt. Kunden die also mehr auf das entgeltliche Achten, würden eher das nicht Nachhaltige Produkt kaufen.
+"Rund die Hälfte der Befragten würde einen Preisanstieg von 20 Prozent oder weniger in Kauf nehmen, wenn die Produkte dafür nachhaltig und umweltschonend produziert wurden (Stand: 2020). 2,9 Prozent würden sogar bis zu 100 Prozent mehr für ein nachhaltiges Produkt zahlen. An der Umfrage der IUBH nahmen über 2.000 Personen in Deutschland teil. Die Studie beschäftigt sich mit den Einstellungen zu Klimaschutz und Nachhaltigkeit in Deutschland [[Statista2020](https://de.statista.com/statistik/daten/studie/1154639/umfrage/umfrage-zur-preisbereitschaft-bei-nachhaltigen-produkten/)]."
+Dies bedeutet im Umkehrschluss das 77% der in Deutschland lebenden Menschen, abzüglich 11% (13 Millionen [[Statista2020Unter18](https://de.statista.com/statistik/daten/studie/1174053/umfrage/minderjaehrige-in-deutschland-nach-altersgruppen/))] < 18, also 66% der Menschen nicht zu nachhaltigen Produkten greifen. Dies kann allerdings viele Gründe haben:
+<ol>
+  <li>Unsicherheit beim kauf!
+ <ol>
+     <li>Sind diese Produkte wirklich Nachhaltig?
+ </ol></li>
+  <li>Wie wird der mehrwert gerechtfertigt?</li>
+<ol>
+     <li>Wo geht das Geld hin?</li>
+<li>Bekommen die Anbauer wirklich mehr Geld?</li>
+ </ol></li>
+  <li>Nachhaltiges Leben bringt der Umwelt nichts wenn nur ich das mache!
+    <ol>
+      <li>Indented item</li>
+      <li>Indented item</li>
+    </ol>
+  </li>
+
+</ol> 
+
+Typische Green-Washing Begriffe die jeder kennt, wie Regionalität und Nachaltige und Ressourcen schonende Bezüge von Produkten, sind gesetzlich nicht geregelt und lassen Händlern und Produzenten interpretations Spielraum. 
+
+Möglichkeiten die Regionalität einzugrenzen gibt es für den Kunden meistens auf der Verpackung oder durch ein Regionfenster. Meistens finden wir dort aber lediglich den Namen eines Dorfes oder Ortsteil der uns in der Umgebung nicht bekannt vorkommt. Meistens liegen die Betriebe im nächsten Bundesland was das Verständnis von Regionalität für jeden beeinträchtigt und in Bezug auf Nachhaltigkeit verunsichert [[Verbraucherzentrale_Regionalität](https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/regionale-lebensmittel-nicht-immer-aus-der-region-11403)]. 
+
+
 
 
 # Definition Nachhaltigkeit
