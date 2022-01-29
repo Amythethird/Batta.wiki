@@ -38,7 +38,7 @@ Aber auch anders herum nutzen Kunden gerne das in Deutschland gesetzlich geregel
 ## Regionalität und Preishammer
 In die Produktion wirklich Nachhaltiger Produkte fließen viele der durch die UN festgelegten Ziele mit ein. Dies kann aber durchaus dazu führen das Produkte deutlich teurer sind als das gleichwertige nicht nachhaltige Produkt. Kunden die also mehr auf das entgeltliche Achten, würden eher das nicht Nachhaltige Produkt kaufen.
 "Rund die Hälfte der Befragten würde einen Preisanstieg von 20 Prozent oder weniger in Kauf nehmen, wenn die Produkte dafür nachhaltig und umweltschonend produziert wurden (Stand: 2020). 2,9 Prozent würden sogar bis zu 100 Prozent mehr für ein nachhaltiges Produkt zahlen. An der Umfrage der IUBH nahmen über 2.000 Personen in Deutschland teil. Die Studie beschäftigt sich mit den Einstellungen zu Klimaschutz und Nachhaltigkeit in Deutschland [[Statista2020](https://de.statista.com/statistik/daten/studie/1154639/umfrage/umfrage-zur-preisbereitschaft-bei-nachhaltigen-produkten/)]." <br>
-**TODO**: Dies bedeutet im Umkehrschluss das 47,1% der Befragten nicht zu nachhaltigen Produkten greifen. Dies kann allerdings viele Gründe haben:
+Dies bedeutet im Umkehrschluss das 47,1% der Befragten nicht zu nachhaltigen Produkten greifen. Dies kann allerdings viele Gründe haben:
 <ol>
   <li>Unsicherheit beim kauf!
  <ol>
