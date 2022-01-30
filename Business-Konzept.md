@@ -14,12 +14,13 @@ Als Beispiel für Gutscheinplattformen seien hier
     </ol>
 </ol> 
 
-## [FairFox](https://www.fairfox.shop/)
+## FairFox
 
-[FairFox](https://www.fairfox.shop/) versteht sich als Online-Marktplatz für nachhaltige Produkte. Dabei sollen sowohl die Produkte selbst, sowie Verpackung und Versand nachhaltig gestaltet werden.
+Die Plattform FairFox ([https://www.fairfox.shop/](https://www.fairfox.shop/)) versteht sich als Online-Marktplatz für nachhaltige Produkte. Dabei sollen sowohl die Produkte selbst als auch Verpackung und Versand nachhaltig gestaltet werden.
 
 ### Nachhaltigkeit
-Die Plattform kommuniziert Nachhaltigkeit recht übersichtlich. Sie listet zwölf Kriterien (auch Gebote genannt), welche Produkte erfüllen können, um ein bestimmtes Nachhaltigkeitsziel zu erreichen (z. B. plastikfrei, regional, langlebig, klimaneutral, ...). Alle Produkte im SHop müssen mindestens zwei dieser Kriterien erfüllen. Die Kriterien sind im Shop in Form von Labels einsehbar. Eine genauere Erklärung der Labels ist jederzeit schnell einsehbar. Darüber hinaus gibt 
+Die Plattform kommuniziert Nachhaltigkeit recht übersichtlich. Sie listet zwölf Kriterien (auch Gebote genannt), welche Produkte erfüllen können, um ein bestimmtes Nachhaltigkeitsziel zu erreichen (z. B. plastikfrei, regional, langlebig, klimaneutral, ...). Alle Produkte im Shop müssen mindestens zwei dieser Kriterien erfüllen. Die Kriterien sind im Shop in Form von Labels einsehbar. Eine genauere Erklärung der Labels ist jederzeit schnell einsehbar. Darüber hinaus gibt es ein eigenes Magazin, welches versucht einen nachhaltigen Lifestyle zu vermitteln.
+Neben der Vermittlung von Nachhaltigkeit an die Kund/*innen gibt FairFox an, auf faire Lieferketten zu achten und die eigene Klimabilanz zu erfassen, auszugleichen und darüber hinaus nachhaltige Projekte und Produkte zu fördern.
 
 ### Regionalität
 
@@ -31,7 +32,7 @@ Die Plattform kommuniziert Nachhaltigkeit recht übersichtlich. Sie listet zwöl
 
 
 ### Produktplatzierung und Marketing-Strategien
-FairFox ist auf Social Media Plattformen aktiv und betreibt ein eigenes Online-Magazin. Da auf den Social Media Plattformen unter anderem gezielt Produkte vorgestellt werden, ist von Produktplatzierung auszugehen. Dazu wird versucht, den Community-Gedanken anzuregen (z. B. durch Fragestunden). Die Beiträge scheinen jedoch nicht allzu häufig zu erscheinen und gemessen an Likes hält sich der Erfolg in Grenzen.
+FairFox ist auf Social Media Plattformen aktiv und betreibt ein eigenes Online-Magazin. Da auf den Social Media Plattformen unter anderem gezielt Produkte vorgestellt werden, ist von Produktplatzierung auszugehen. Dazu wird versucht, den Community-Gedanken anzuregen (z. B. durch Fragestunden). Die Beiträge scheinen jedoch nicht allzu häufig zu erscheinen und gemessen an Likes hält sich der Erfolg in Grenzen. Das Magazin umfasst bisher nur wenige Artikel.
 
 ### Zielgruppe
 
