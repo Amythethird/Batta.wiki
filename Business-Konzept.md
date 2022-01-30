@@ -14,6 +14,31 @@ Als Beispiel für Gutscheinplattformen seien hier
     </ol>
 </ol> 
 
+## [FairFox](https://www.fairfox.shop/)
+
+[FairFox](https://www.fairfox.shop/) versteht sich als Online-Marktplatz für nachhaltige Produkte. Dabei sollen sowohl die Produkte selbst, sowie Verpackung und Versand nachhaltig gestaltet werden.
+
+### Nachhaltigkeit
+Die Plattform kommuniziert Nachhaltigkeit recht übersichtlich. Sie listet zwölf Kriterien (auch Gebote genannt), welche Produkte erfüllen können, um ein bestimmtes Nachhaltigkeitsziel zu erreichen (z. B. plastikfrei, regional, langlebig, klimaneutral, ...). Alle Produkte im SHop müssen mindestens zwei dieser Kriterien erfüllen. Die Kriterien sind im Shop in Form von Labels einsehbar. Eine genauere Erklärung der Labels ist jederzeit schnell einsehbar. Darüber hinaus gibt 
+
+### Regionalität
+
+
+### Gutschein Business
+
+
+### Preise
+
+
+### Produktplatzierung und Marketing-Strategien
+FairFox ist auf Social Media Plattformen aktiv und betreibt ein eigenes Online-Magazin. Da auf den Social Media Plattformen unter anderem gezielt Produkte vorgestellt werden, ist von Produktplatzierung auszugehen. Dazu wird versucht, den Community-Gedanken anzuregen (z. B. durch Fragestunden). Die Beiträge scheinen jedoch nicht allzu häufig zu erscheinen und gemessen an Likes hält sich der Erfolg in Grenzen.
+
+### Zielgruppe
+
+
+### Geschäftsmodell
+FairFo scheint ein Profit-orientiertes Geschäftsmodell zu betreiben. Sie unterstützt jedoch laut eigenen ANgaben Hilfsorganisationen (WWF & Ärzte ohne Grenzen) mit monatlichen Spendenbeträgen.
+
 # Business Model Canvas
 
 
