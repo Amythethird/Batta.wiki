@@ -22,11 +22,12 @@
 | 17 | PARTNERSHIP FOR THE GOALS        | Strengthen the means of implementation  and revitalize the global partnership  for sustainable development.                                                                                       |
 
 # Unsere Sustainability Goals
-* Nachhaltig und Regional: Regionality meets Sustainability <br>
-Soziale und Kommerzielle Ziele verbinden, für eine übergreifende Partnerschaft.
+* Nachhaltig und Regional: Regionality meets Sustainability
+> Soziale und Kommerzielle Ziele verbinden, für eine übergreifende Partnerschaft.
 * Verantwortungsbewusster Konsum und Verwantwortungsvolle Produktionen
-Unverpackt und nach Maß sowie möglichst Transparent bei Produktionen für jeden.
-* 
+> Unverpackt und nach Maß sowie möglichst Transparent bei Produktionen für jeden.
+* Der Gutschein für Unabhängigkeit und Freude
+> Der Nachhaltige Gutschein vereint Liquidität für Händler und Freude schenken miteinander.
 
 # Überlegungen zu Green-Washing und Pseudo-Nachhaltigkeit
 Vor allem große Unternehmen und Onlineversandhändler suggerieren dem Kunden, durch Pseudo-Nachhaltige Werbekampagnen, Nachhaltige und Ressourcen schonende bezüge und herstellung von Produkten. Für Kunden sind diese Produktionsketten (Supply Chain Management) weder ersichtlich noch transparent genug falls eine Informationsquelle existiert. Viel lieber brüsten sich Firmen mit Signalstarken Kampagnen dritter und spenden Millionen für Klimaprojekte, als selber in Nachhaltigkeit zu investieren.  
