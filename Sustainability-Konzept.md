@@ -22,11 +22,14 @@
 | 17 | PARTNERSHIP FOR THE GOALS        | Strengthen the means of implementation  and revitalize the global partnership  for sustainable development.                                                                                       |
 
 # Unsere Sustainability Goals
-
-
+* Nachhaltig und Regional: Regionality meets Sustainability <br>
+Soziale und Kommerzielle Ziele verbinden, für eine übergreifende Partnerschaft.
+* Verantwortungsbewusster Konsum und Verwantwortungsvolle Produktionen
+Unverpackt und nach Maß sowie möglichst Transparent bei Produktionen für jeden.
+* 
 
 # Überlegungen zu Green-Washing und Pseudo-Nachhaltigkeit
-Vor allem große Unternehmen und Onlineversandhändler suggerieren dem Kunden, durch Pseudo-Nachhaltige Werbekampagnen, Nachhaltige und Ressourcen schonende bezüge von Produkten. 
+Vor allem große Unternehmen und Onlineversandhändler suggerieren dem Kunden, durch Pseudo-Nachhaltige Werbekampagnen, Nachhaltige und Ressourcen schonende bezüge und herstellung von Produkten. Für Kunden sind diese Produktionsketten (Supply Chain Management) weder ersichtlich noch transparent genug falls eine Informationsquelle existiert. Viel lieber brüsten sich Firmen mit Signalstarken Kampagnen dritter und spenden Millionen für Klimaprojekte, als selber in Nachhaltigkeit zu investieren.  
 
 ## Das Große A-Z
 Jeder Zeit und an jedem Ort bestellen und ganz einfach Nachhause liefern lassen und dabei die Umwelt schonen. Letztlich sollte man sich fragen ob diese Art der Produktbeschaffung wirklich Nachhaltig ist. 
@@ -60,9 +63,7 @@ Dies bedeutet im Umkehrschluss das 47,1% der Befragten nicht zu nachhaltigen Pro
 
 Typische Green-Washing Begriffe die jeder kennt, wie Regionalität und Nachaltige und Ressourcen schonende Bezüge von Produkten, sind gesetzlich nicht geregelt und lassen Händlern und Produzenten interpretations Spielraum. 
 
-Möglichkeiten die Regionalität einzugrenzen gibt es für den Kunden meistens auf der Verpackung oder durch ein Regionfenster. Meistens finden wir dort aber lediglich den Namen eines Dorfes oder Ortsteil der uns in der Umgebung nicht bekannt vorkommt. Meistens liegen die Betriebe im nächsten Bundesland was das Verständnis von Regionalität für jeden beeinträchtigt und in Bezug auf Nachhaltigkeit verunsichert [[Verbraucherzentrale_Regionalität](https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/regionale-lebensmittel-nicht-immer-aus-der-region-11403)]. 
-
-
+Möglichkeiten die Regionalität und damit Green-Washing vorzubeugen und/oder einzugrenzen gibt es für den Kunden meistens auf der Verpackung oder durch ein Regionfenster. Meistens finden wir dort aber lediglich den Namen eines Dorfes oder Ortsteil der uns in der Umgebung nicht bekannt vorkommt. Meistens liegen die Betriebe im nächsten Bundesland was das Verständnis von Regionalität für jeden beeinträchtigt und in Bezug auf Nachhaltigkeit verunsichert [[Verbraucherzentrale_Regionalität](https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/regionale-lebensmittel-nicht-immer-aus-der-region-11403)]. 
 
 
 # Definition Nachhaltigkeit
