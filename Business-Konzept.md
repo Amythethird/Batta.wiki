@@ -40,6 +40,53 @@ FairFox ist auf Social Media Plattformen aktiv und betreibt ein eigenes Online-M
 ### Geschäftsmodell
 FairFox scheint ein Profit-orientiertes Geschäftsmodell zu betreiben. Sie unterstützt jedoch laut eigenen ANgaben Hilfsorganisationen (WWF & Ärzte ohne Grenzen) mit monatlichen Spendenbeträgen. FairFox setzt ein Abo-Modell für kostenlosen Versand ein (Konkurrenz zu Amazon Prime) und verknüpft dies mit klimaneutralem und verpackungsärmeren Versand, wodurch der Nachhaltigkeitsgedanke mit einfließt.
 
+##Zusammenhalt.gl
+Die Zusammenhalt.gl schafft eine Plattform um Verbindungen zwischen Händlern, Gastronomen und Kunden aufrecht zuerhalten.
+
+### Nachhaltigkeit
+Diese Plattform ist indirekt Nachhaltig und schafft vielmehr einen Platz für Unternehmer und Kunden. Der stationäre Handel und Betrieb soll damit aufrecht erhalten bleiben.
+
+### Regionalität
+Die Regionen Bergisch Gladbach sowie der Rheinisch Bergische Kreis sind auf der Plattform mit angemeldeten Betrieben vertreten.
+
+### Gutschein-Business
+
+
+### Preise
+
+
+### Produktplatzierung und Marketing-Strategien
+
+
+### Zielgruppe
+
+
+### Geschäftsmodell
+
+##Zusammenhalt.gl
+
+### Nachhaltigkeit
+
+
+### Regionalität
+
+
+### Gutschein-Business
+
+
+### Preise
+
+
+### Produktplatzierung und Marketing-Strategien
+
+
+### Zielgruppe
+
+
+### Geschäftsmodell
+
+
+
 # Business Model Canvas
 
 
