@@ -120,11 +120,6 @@ Erhalten pro verkauften Gutschein Provison. Wie hoch diese ist kann zum jetzigen
 
 
 ## Cost Structure
-
-
-
-## Revenue Streams
-Die kosten für die technische Infrastruktur sowie das Arbeitsentgeld für Mitarbeiter in Support und Marketing müssen durch Einnahmequellen abgesichert werden. Dabei wird zwischen Kostendeckenden und Gewinnbringenden Einnahmequellen unterschieden. 
 Technische Infrastruktur:
 | # | Hosting  | Kriterien                                                                                                                                                                                                                                                                                                                                                                       |
 |---|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -137,7 +132,17 @@ Entwicklung der Applikation: Investoren finanziert?
 
 Kosten Monatlich Grob: 14€ mtl. (im Durchschnitt für Server) + Kosten 7 Mitarbeiter inkl. aller Abgaben 4137 = 4151€ mtl.
 
+Einnahmequellen werden im nächsten Teil erläutert.
+
+## Revenue Streams
+Die kosten für die technische Infrastruktur sowie das Arbeitsentgeld für Mitarbeiter in Support und Marketing müssen durch Einnahmequellen abgesichert werden. Dabei wird zwischen Kostendeckenden und Gewinnbringenden Einnahmequellen unterschieden. 
+
 Kostendeckende Einnahmequellen
+Partnerschaften ()
+Veröffentlichungen (Artikel etc.)
+Förderungen
+Spenden
+
 > Werbeanzeigen die von Händlern geschaltet werden können eine Einnahmequelle darstellen. Dabei ist die Frage ob ein pauschaler Betrag (pro Tag 0,80€) genutzt wird oder erst wenn die Rentabilität der Werbemaßnahmen (z.B kauf von Gutscheinen) gemessen werden kann. 
 > Pauschale Abgabe von Umsatz an Gutschein 2%-5% des Gutscheinwertes am Ende des Monats durch Rechnung
 
@@ -158,9 +163,7 @@ Bei 5% : 170€
 Macht bei 14 Händlern eine Einnahme von 2308€ mtl. bzw. 2410 bei 5% Abgaben.
 
 Gewinnbringende Einnahmequellen
-Partnerschaften ()
-Veröffentlichungen (Artikel etc.)
-Förderungen
+Es ist noch nicht geklärt ob die App nur Kostendeckend oder Profitabel Wirtschaftet.
 
 Quellen: <br>
 [My Green Choice- Grünes Hosting](https://my-green-choice.de/magazin/gruenes-hosting-vergleich/)
