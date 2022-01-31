@@ -118,7 +118,16 @@ Erhalten pro verkauften Gutschein Provison. Wie hoch diese ist kann zum jetzigen
 
 
 ## Channels
+Eine Übersicht möglicher Mechanismen, um Aufmerksamkeit für die Platform zu generieren. 
 
+| # | Anbieter                         | Details                                                                                                                                                                     |
+|---|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1 | Ströer                           | Typ: Print<br>Preis: zB Bus (9m²) in Köln 12 Monate für 834€/Monat (kleinere Städte günstiger)<br>Anmerkung: Plakatwerbung an gezielten Orten möglich (auch Online möglich) |
+| 2 | Google Ads                       | Typ: Online<br>Preis: Je nach Anfrage (vgl. für Fertiggaragen in NRW Umkreis ca. 2500€/Monat)<br>Anmerkung: Zielgruppen gerichtete Werbung Plattformübergreifend            |
+| 3 | Meta (Facebook/Instagram)        | Typ: Online<br>Preis: Je nach Anfrage<br>Anmerkung: Zielgruppen gerichtete Werbung (Facebook/Instagram)                                                                     |
+| 4 | Influencer                       | Typ: Online<br>Preis: Reichweitenabhängig/Verhandelbar<br>Anmerkung: Effizienz schwer messbar; in einer "Bubble"                                                            |
+| 5 | Empfehlung/<br>Geschenkgutschein | Typ: Online/Analog<br>Preis: -<br>Anmerkung: Wachsender Kundenstamm, durch zufriedene Kunden                                                                                |
+| 6 | Aktionen                         | Typ: Online/Analog<br>Preis: It depends<br>Anmerkung: Aktionen die für Kunden Boni bringen (zB Freunde Werben, Geschenk bei einlösen eines Gutscheins, etc.)                |
 
 ## Cost Structure
 Technische Infrastruktur:
