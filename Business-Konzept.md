@@ -64,8 +64,8 @@ Keine direkte Eingrenzung.
 ### Geschäftsmodell
 Non-Profit
 
-## Wunschgutschein
-Wunschgutschein liefert Geschenkgutscheine von 500 Shops im Wert von 15€ - 150€ Online oder im stationären Handel.  
+## Wunschgutschein/Lokal
+Wunschgutschein liefert Geschenkgutscheine von 500 Shops im Wert von 15€ - 150€ Online oder im stationären Handel. Aktuell gibt es zusätzlich noch den Gutschein für Lokale Restaurants. Dies ist jedoch nur auf Bayern begrenzt.
 
 ### Nachhaltigkeit
 Keine direkte Nachhaltigkeits Strategie.
@@ -75,6 +75,7 @@ Keine direkte Nachhaltigkeits Strategie.
 
 ### Gutschein-Business
 Ja für 500 Shops.
+Ja für Restaurants in Bayern
 
 ### Preise
 15-150€
