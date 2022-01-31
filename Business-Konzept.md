@@ -90,7 +90,7 @@ Kosten Monatlich Grob: 14€ mtl. (im Durchschnitt für Server) + Kosten 7 Mitar
 
 Kostendeckende Einnahmequellen
 > Werbeanzeigen die von Händlern geschaltet werden können eine Einnahmequelle darstellen. Dabei ist die Frage ob ein pauschaler Betrag (pro Tag 0,80€) genutzt wird oder erst wenn die Rentabilität der Werbemaßnahmen (z.B kauf von Gutscheinen) gemessen werden kann. 
-> Pauschale Abgabe von Umsatz an Gutschein 2% des Gutscheinwertes am Ende des Monats durch Rechnung
+> Pauschale Abgabe von Umsatz an Gutschein 2%-5% des Gutscheinwertes am Ende des Monats durch Rechnung
 
 Beispiel: 
 14 Händler schalten Werbung für Angebotene Produkte. 7 Dieser Händler wollen 1 Monat 10 Produkte vorstellen, der Rest 10 Tage.<br>
@@ -104,10 +104,14 @@ Hochrechnung: 200€ pro Händler
 Hochrechnung: 300€ pro Händler
 
 Einnahmen bei 2% von jedem Händler: 68€ 
+Bei 5% : 170€
 
-Macht bei 14 Händlern eine Einnahme von 2308€ mtl. 
+Macht bei 14 Händlern eine Einnahme von 2308€ mtl. bzw. 2410 bei 5% Abgaben.
 
 Gewinnbringende Einnahmequellen
+Partnerschaften ()
+Veröffentlichungen (Artikel etc.)
+Förderungen
 
 Quellen: <br>
 [My Green Choice- Grünes Hosting](https://my-green-choice.de/magazin/gruenes-hosting-vergleich/)
