@@ -138,10 +138,10 @@ Einnahmequellen werden im nächsten Teil erläutert.
 Die kosten für die technische Infrastruktur sowie das Arbeitsentgeld für Mitarbeiter in Support und Marketing müssen durch Einnahmequellen abgesichert werden. Dabei wird zwischen Kostendeckenden und Gewinnbringenden Einnahmequellen unterschieden. 
 
 Kostendeckende Einnahmequellen
-Partnerschaften ()
-Veröffentlichungen (Artikel etc.)
-Förderungen
-Spenden
+* Partnerschaften ()
+* Veröffentlichungen (Artikel etc.)
+* Förderungen
+* Spenden
 
 > Werbeanzeigen die von Händlern geschaltet werden können eine Einnahmequelle darstellen. Dabei ist die Frage ob ein pauschaler Betrag (pro Tag 0,80€) genutzt wird oder erst wenn die Rentabilität der Werbemaßnahmen (z.B kauf von Gutscheinen) gemessen werden kann. 
 > Pauschale Abgabe von Umsatz an Gutschein 2%-5% des Gutscheinwertes am Ende des Monats durch Rechnung
