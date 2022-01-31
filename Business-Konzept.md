@@ -41,7 +41,7 @@ FairFox ist auf Social Media Plattformen aktiv und betreibt ein eigenes Online-M
 FairFox scheint ein Profit-orientiertes Geschäftsmodell zu betreiben. Sie unterstützt jedoch laut eigenen ANgaben Hilfsorganisationen (WWF & Ärzte ohne Grenzen) mit monatlichen Spendenbeträgen. FairFox setzt ein Abo-Modell für kostenlosen Versand ein (Konkurrenz zu Amazon Prime) und verknüpft dies mit klimaneutralem und verpackungsärmeren Versand, wodurch der Nachhaltigkeitsgedanke mit einfließt.
 
 ## Zusammenhalt.gl
-Die Zusammenhalt.gl schafft eine Plattform um Verbindungen zwischen Händlern, Gastronomen und Kunden aufrecht zuerhalten.
+Die Zusammenhalt.gl schafft eine Plattform um Verbindungen zwischen Händlern, Gastronomen und Kunden aufrecht zuerhalten. Entstanden ist die Plattform im laufe des Jahres 2020 während der Corona-Pandemie. Geschäfte des täglichen Bedarfs, Gastronomie Betriebe und Handwerker sind mithilfe einer Suchfunktion schnell gefunden. Neben Informationen zu diesen Betrieben gibt es die möglichkeit der Kontaktaufnahme und Informationsbeschaffung zu Corona-Regelungen.
 
 ### Nachhaltigkeit
 Diese Plattform ist indirekt Nachhaltig und schafft vielmehr einen Platz für Unternehmer und Kunden. Der stationäre Handel und Betrieb soll damit aufrecht erhalten bleiben.
@@ -50,41 +50,43 @@ Diese Plattform ist indirekt Nachhaltig und schafft vielmehr einen Platz für Un
 Die Regionen Bergisch Gladbach sowie der Rheinisch Bergische Kreis sind auf der Plattform mit angemeldeten Betrieben vertreten.
 
 ### Gutschein-Business
-
+-
 
 ### Preise
-
+Nur wenn diese durch den Betrieb freigegeben wurden.
 
 ### Produktplatzierung und Marketing-Strategien
-
+-
 
 ### Zielgruppe
-
+Keine direkte Eingrenzung.
 
 ### Geschäftsmodell
+Non-Profit
 
 ## Wunschgutschein
+Wunschgutschein liefert Geschenkgutscheine von 500 Shops im Wert von 15€ - 150€ Online oder im stationären Handel.  
 
 ### Nachhaltigkeit
-
+Keine direkte Nachhaltigkeits Strategie.
 
 ### Regionalität
 
 
 ### Gutschein-Business
-
+Ja für 500 Shops.
 
 ### Preise
-
+15-150€
 
 ### Produktplatzierung und Marketing-Strategien
-
+Gutscheine sind auch im Stationären Handel erhältlich. Produktwerbung mit Newslettern und kostenlosen Motiven für Bestandskunden jedes Jahr.
 
 ### Zielgruppe
-
+Jung bis Alt
 
 ### Geschäftsmodell
-
+Erhalten pro verkauften Gutschein Provison. Wie hoch diese ist kann zum jetzigen Zeitpunkt nicht gesagt werden.
 
 
 # Business Model Canvas
