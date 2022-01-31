@@ -75,8 +75,42 @@ FairFox scheint ein Profit-orientiertes Geschäftsmodell zu betreiben. Sie unter
 
 
 ## Revenue Streams
+Die kosten für die technische Infrastruktur sowie das Arbeitsentgeld für Mitarbeiter in Support und Marketing müssen durch Einnahmequellen abgesichert werden. Dabei wird zwischen Kostendeckenden und Gewinnbringenden Einnahmequellen unterschieden. 
+Technische Infrastruktur:
+| # | Hosting  | Kriterien                                                                                                                                                                                                                                                                                                                                                                       |
+|---|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1 | Manitu   | Kosten:2,50€ - 9,99€<br>CO2-Neutralität: ja regenerative Energiequellen<br>Traffic: unbegrenzt<br>Standort: Deutschland DSGVO Konform<br>Speicher: 100GB - 150GB Speicher<br>Manitu betreibt seit 2008 alle Server <br>ausschließlich mit Ökostrom.<br>Weitere Features: <br>SSD-Festplatten<br>DDoS Schutz<br>unbegrenzter Traffic<br>tägliche Daten-Sicherung (letzte 7 Tage) |
+| 2 | Greensta | Kosten:1,99€ - 16,99€<br>CO2-Neutralität: ja regenerative Energiequellen<br>Traffic: Unbegrenzt<br>Standort: Deutschland DSGVO Konform<br>Speicher: 100GB<br>Weitere Features:<br>SSD-Festplatten<br>DDoS Schutz<br>unbegrenzter Traffic<br>tägliche Daten-Sicherung (letzte 7 Tage)                                                                                            |
+| 3 | BIOHOST  | Kosten:4,99€ - 14,99€<br>CO2-Neutralität: ja regenerative Energiequellen<br>Traffic: Unbegrenzt<br><br>Standort: Deutschland DSGVO Konform<br>Speicher: ab 10GB<br>Weitere Features: <br>SSD-Festplatten<br>unbegrenzter Traffic     <br>tägliche Datensicherung <br>(Wiederherstellung kostenpflichtig)                                                                        |
 
+Support Mitarbeiter: Anfangs min. 5-10 Mitarbeiter je 450€ Arbeitsentgeld. 
+Entwicklung der Applikation: Investoren finanziert?
 
+Kosten Monatlich Grob: 14€ mtl. (im Durchschnitt für Server) + Kosten 7 Mitarbeiter inkl. aller Abgaben 4137 = 4151€ mtl.
+
+Kostendeckende Einnahmequellen
+> Werbeanzeigen die von Händlern geschaltet werden können eine Einnahmequelle darstellen. Dabei ist die Frage ob ein pauschaler Betrag (pro Tag 0,80€) genutzt wird oder erst wenn die Rentabilität der Werbemaßnahmen (z.B kauf von Gutscheinen) gemessen werden kann. 
+> Pauschale Abgabe von Umsatz an Gutschein 2% des Gutscheinwertes am Ende des Monats durch Rechnung
+
+Beispiel: 
+14 Händler schalten Werbung für Angebotene Produkte. 7 Dieser Händler wollen 1 Monat 10 Produkte vorstellen, der Rest 10 Tage.<br>
+7* (30x 0,80€) = 168€ * 10 Produkte<br>
+7* (10* 0,80€) =  56€ * 10 Produkte
+
+8 dieser Händler können Ihren Umsatz auf 100€ in den ersten 14 Tagen steigern: 
+Hochrechnung: 200€ pro Händler
+
+6 dieser Händler können Ihren Umsatz auf 150€ in den ersten 14 Tagen steigern:
+Hochrechnung: 300€ pro Händler
+
+Einnahmen bei 2% von jedem Händler: 68€ 
+
+Macht bei 14 Händlern eine Einnahme von 2308€ mtl. 
+
+Gewinnbringende Einnahmequellen
+
+Quellen: <br>
+[My Green Choice- Grünes Hosting](https://my-green-choice.de/magazin/gruenes-hosting-vergleich/)
 
 # SWOT-Analyse
 
