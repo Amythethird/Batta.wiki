@@ -89,6 +89,32 @@ Jung bis Alt
 ### Geschäftsmodell
 Erhalten pro verkauften Gutschein Provison. Wie hoch diese ist kann zum jetzigen Zeitpunkt nicht gesagt werden.
 
+## DAS B-Card
+Die Plattform [DAS B-Card] (https://das-b-card.de/) vertreibt Gutscheine für Berlin und Brandenburg. Diese Gutscheine sind in einem der teilnehmnden Geschäfte einlösbar:
+>[...] ob du damit direkt in dein Kiezcafé, Lieblingsrestaurant, Lieblingsladen, Sportstudio, zum Friseur oder zum Wellness gehen möchtest.
+über eine App sind alle an der B-Card teilnehmenden Geschäfte aufzufinden.
+
+### Nachhaltigkeit
+Die Plattform kommuniziert nichts zur Nachhaltigkeit und es ist auch nicht ersichtlich, ob die Teilnehmenden Geschäfte nach bestimmten Kriterien ausgewählt werden. Einzig ein Fokus auf Inhabergeführte Unternehmen konnte auf der [Registrierungsseite] (https://das-b-card.de/registrierung/) gefunden werden. <br>
+Ressourcensparend ist die B-Card dahingehend, dass diese wiederverwendbar. Bei Kauf einer B-Card  kann diese solange in verschiedenen Geschäften verwendet werden bis das Guthaben aufgebraucht ist. Danach kann das Guthaben wieder aufgeladen werden. Ein Abfrage des Guthabens ist ebenfalls möglich.
+
+### Regionalität
+Durch die Eingrenzung des Geltungsbreichs der B-Card auf Berlin und Brandenburg ist dieser Gutschein regionaler als bei konkurrenten. Hinzu kommt, dass die B-Card auch für Dienstleistungen wie Friseure und Nagelstudios verwendet werden kann. Teilnehmende Gschäfte sind nicht vepflichtet überhaupt regionale Angebote zu führen.
+
+### Gutschein-Business
+Eine B-Card kann sowohl Online als auch bei offiziellen Verkaufsstellen erworben werden. Beim Onlinekauf wird lediglich die Zustellart des Gutschein abgefragt und der Betrag mit optionalem Grußtext. Zustellarten der Onlinegutscheine sind per PDF als Email und per Post als Karte.
+
+### Preise
+B-Card ist bis auf 6% Transaktionsgebühren kostenlos.
+
+### Produktplatzierung und Marketing-Strategien
+B-Card hat wenig überregionale Werbung. Vorallem in Berliner Zeitschriften und auch auf Berliner Webseiten, wie der des RBB. Lokale Werbung für die B-Card wird aquch von den teilnehmenden Geschäften übernommen. Denn zu jeder Registrierung sendet die Regional Hero GmbH ein kostenloses Starterset unter anderem mit Werbematerial.
+
+### Zielgruppe
+Die B-Card scheint keine spezielle Zielgruppe zu haben. Sie richtet sich zum einen an Privatpersonen und zum anderen an Arbeitgeben, die ihren Mitarbeitern B-Cards Lohnsteuer- und Sozialversicherungsfrei schenken können. Hierzu hat die B-Card einige Kennzahlen auf der Plattform [zusammengefasst](https://das-b-card.de/arbeitgeber/).
+
+### Geschäftsmodell
+Die Regional Hero GmbH scheint mit der B-Card nicht Gewinnorientiert zu sein. Die B-Card ist zunächst kostenlos. Bie jeder Transaktion wird eine Bearbeitungsgebühr von 6% berechnet um System- und Transaktionskosten zu decken. Am Ende einer Wocher erhalten die teilnehmenden Geschäfte das über die B-Card eingenommene Geld per überweisung.
 
 # Business Model Canvas
 
