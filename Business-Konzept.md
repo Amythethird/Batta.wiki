@@ -141,7 +141,13 @@ Die Regional Hero GmbH scheint mit der B-Card nicht Gewinnorientiert zu sein. Di
 
 ## Customer Segments
 
+**Nutzende**
 
+Grundsätzlich sorgt das Konzept Gutschein dafür, dass alle zu pozentiellen Nutzenden werden (jede\*r kann Gutscheine zum Verschenken gebrauchen). Die Plattform spricht somit die breite Masse an. Insbesondere dürfte jedoch Interesse bei jüngeren Menschen bestehen, da diese in der Regel eine höhere Affinität zu digitalen Produkten aufweisen. Doch auch Nutzende mittleren Alters könnten die Anwendung für sich entdecken (z. B. coole Geschenke für Nichten/Neffen ;)). Davon ausgehend, dass das Angebot an Einzelhändler\*innen in den Städten wesentlich breiter aufgestellt ist, lässt sich für die Zielgruppe zudem die Tendenz zur urbanen Bevölkerung festhalten.
+
+**Shop-Betreibende**
+
+Die Plattform dürfte vor allem kleine und lokale Einzelhändler\*innen ansprechen. Sie könnten die Plattform nutzen, um in der digitalen Welt Präsenz zu zeigen und neue Kund\*innen zu gewinnen. Gleichzeitig sollte sich dabei der Eigenaufwand in Grenzen halten. Da Betreibende kleiner, regionaler Shops häufig selbstbewusst hinter ihrem Konzept und dem damit verbundenen Thema stehen, kann und sollte die Plattform außerdem die Reichweite bieten, um inhaltlich beizutragen (z. B. Blog-Artikel). Der für die Betreibenden oftmals sehr wichtige persönliche Kontakt bleibt trotz digitalem Gutschein erhalten, da die Kund\*innen nach wie vor den Shop besuchen.
 
 ## Channels
 Eine Übersicht möglicher Mechanismen, um Aufmerksamkeit für die Platform zu generieren. 
