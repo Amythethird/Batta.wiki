@@ -206,7 +206,9 @@ Quellen: <br>
 
 # SWOT-Analyse
 
-## Strengths
+## Recherche
+
+### Strengths
 
 * Bestehende Plattform mit Bekanntheitsgrad (Veedelsretter)
 * Motivierte Stakeholder*innen mit Know-How (Railslove, TH Köln, ...)
@@ -214,13 +216,13 @@ Quellen: <br>
 * Potenziell relativ geringe Kosten für den Betrieb der Plattform.
 
 
-## Weaknesses
+### Weaknesses
 
 * Zukunftvorstellungen und Verantwortlichkeiten teils unklar (z. B. in Bezug auf Profitabilität des Produkts)
 * Marketing, Content-Pflege und Networking ggf. sehr aufwendig und kostenintensiv
 
 
-## Opportunities
+### Opportunities
 
 * Nachhaltigkeits-Trend
     * Themen-Schwerpunkt kommt derzeit gut an und wird potenziell noch relevanter (Klima-Krise, ...)
@@ -229,7 +231,7 @@ Quellen: <br>
 * Kooperationen mit Partner\*innen und Influencer\*innen
 * Nutzung von Förderungen denkbar.
 
-## Threats
+### Threats
 
 * Green-Washing und Pseudo-Nachhaltigkeit
     * Einzelhändler\*innen täuschen Nachhaltigkeit vor.
@@ -238,6 +240,24 @@ Quellen: <br>
 * Abhängigkeit von Unterstützung/Begesiterung der Einzelhändler\*innen
 * Großkonzerne könnten zu wenig Platz auf dem Markt lassen (Amazon!, ...)
 * Konzept kopierbar
+
+## Auswertung
+
+### Ausbauen (Strengths-Opportunities)
+
+* 
+
+### Absichern (Strengths-Threats)
+
+* 
+
+### Aufholen (Weaknesses-Opportunities)
+
+* 
+
+### Vermeiden (Weaknesses-Threats)
+
+* 
 
 # B2B
 Um Global Ritter als nachhaltige Plattform zu etablieren müssen auch teilnehmende Händler Nachhaltigkeit groß schreiben. 
