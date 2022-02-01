@@ -137,7 +137,14 @@ Die Regional Hero GmbH scheint mit der B-Card nicht Gewinnorientiert zu sein. Di
 
 ## Customer relationships
 
+**Nutzende**
 
+
+
+**Shop-Betreibende**
+
+Obgleich die Plattform für Shop-Betreibende voraussichtlich großes Potenzial bei geringem Einsatz aufweist, ist davon auszugehen, dass die Begeisterung der Betreibenden hart erkämpft werden muss. Betreibende kleiner, lokaler Geschäfte mit nachhaltiger Thematik sind häufig auf ihr Geschäftsmodell fokussiert. Sie lieben und brennen für den Kundenkontakt und das Persönliche arbeiten vermutlich eher für die Sache und nicht für das Geld. Da Plattformen unterschiedlichster Art bereits existieren ist zudem davon auszugehen, dass bereits andere Kooperationsanfragen bestehen und möglicherweise bereits Kooperationen mit digitalen Partnerplattformen bestehen.
+Daher ist es besonders wichtig, dass die Shop-Betreibenden bei der Akquise persönlich und mit Feingefühl angesprochen und beraten werden. Es sollte persönlicher Kontakt aufgenommen werden (zumindest telefonisch, wenn nicht gar vor Ort), sodass die Shop-Betreibenden das Gefühl haben, dass hinter der Plattform reale Personen stecken, die ebenfalls für ihre Sache brennen und ihre Arbeit wertschätzen. Zudem sollte klar sein, dass auch zukünftig stets ein\*e Ansprechpartner\*in zur Hand ist, zu dem\*der die Shop-Betreibenden persönlichen Kontakt aufnehmen können.
 
 ## Customer Segments
 
