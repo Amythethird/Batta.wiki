@@ -29,13 +29,13 @@ Die Produkte scheinen bislang nur in vier deutschen Städten lieferbar zu sein. 
 Es wurden keine Möglichkeit gefunden, einen Gutschein für FairFox zu erwerben. Jedoch bedient die Plattform das Problem der Geschenkidee, indem sie eine gesonderte Kategorie für Geschenke anbietet.
 
 ### Preise
-
+Das Abo-Modell (siehe (Geschäftsmodell)[#geschaeftsmodell] kostet jährlich 49€ (heruntergesetzt von 99€). Das ist vom rabattierten Preis ausgehend günstiger als Amazon Prime (69€ pro Jahr). Jedoch ist der Leistungsumfang natürlich deutlich reduzierter. Die Preise der Produkte variieren, da sie durch die Händler\*innen bestimmt werden.
 
 ### Produktplatzierung und Marketing-Strategien
 FairFox ist auf Social Media Plattformen aktiv und betreibt ein eigenes Online-Magazin. Da auf den Social Media Plattformen unter anderem gezielt Produkte vorgestellt werden, ist von Produktplatzierung auszugehen. Dazu wird versucht, den Community-Gedanken anzuregen (z. B. durch Fragestunden). Die Beiträge scheinen jedoch nicht allzu häufig zu erscheinen und gemessen an Likes hält sich der Erfolg in Grenzen. Das Magazin umfasst bisher nur wenige Artikel. FairFox betreibt einen Newsletter.
 
 ### Zielgruppe
-
+Da FairFox auf seiner Shop-Seite die direkte Konkurrenz zu Amazon anspricht ("Vergiss Prime!"), scheint es sich an die gesamte Breite der Gesellschaft zu richten. Ggf. ließe sich ergänzen, dass vor allem Personen angesprochen sind, die durch Online-Shopping Zeit sparen und dies mit einem ausgeprägten Nachhaltigkeitsbewusstsein vereinen möchten.
 
 ### Geschäftsmodell
 FairFox scheint ein Profit-orientiertes Geschäftsmodell zu betreiben. Sie unterstützt jedoch laut eigenen ANgaben Hilfsorganisationen (WWF & Ärzte ohne Grenzen) mit monatlichen Spendenbeträgen. FairFox setzt ein Abo-Modell für kostenlosen Versand ein (Konkurrenz zu Amazon Prime) und verknüpft dies mit klimaneutralem und verpackungsärmeren Versand, wodurch der Nachhaltigkeitsgedanke mit einfließt.
