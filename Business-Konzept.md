@@ -139,7 +139,7 @@ Die Regional Hero GmbH scheint mit der B-Card nicht Gewinnorientiert zu sein. Di
 
 **Nutzende**
 
-Die Nutzenden sollten über die Web-App reaktiviert werden können. So ist es sinnvoll, regelmäßig Inhalte einzupflegen (Blog-Artikel, ...), welche den Nutzenden einen tatsächlichen Mehrwert bietet und diese dazu verleitet, die App zu nutzen. Dabei könnte es hilfreich sein, mit Benachrichtigungen oder einem Newsletter zu arbeiten. Auch Sonderangebote wären denkbar (wie Rabattaktionen, Plastikfreie Woche, etc.). Eine weitere Möglichkeit ist es, den Community-Gedanken zu entfachen, z. B. durch die Möglichkeit der Kontaktaufnahme zu den Shop-Betreibenden oder anderen Nutzenden. Das könnte die Nutzenden langfristig und nachhaltig binden.
+Die Nutzenden sollten über die Web-App reaktiviert werden können. So ist es sinnvoll, regelmäßig Inhalte einzupflegen (Blog-Artikel, ...), welche den Nutzenden einen tatsächlichen Mehrwert bieten und diese dazu verleitet, die App zu nutzen. Dabei könnte es hilfreich sein, mit Benachrichtigungen oder einem Newsletter zu arbeiten. Auch Sonderangebote wären denkbar (wie Rabattaktionen, Plastikfreie Woche, etc.). Eine weitere Möglichkeit ist es, den Community-Gedanken zu entfachen, z. B. durch die Möglichkeit der Kontaktaufnahme zu den Shop-Betreibenden oder anderen Nutzenden. Das könnte die Nutzenden langfristig und nachhaltig binden.
 
 **Shop-Betreibende**
 
