@@ -206,19 +206,38 @@ Quellen: <br>
 
 # SWOT-Analyse
 
-
 ## Strengths
 
+* Bestehende Plattform mit Bekanntheitsgrad (Veedelsretter)
+* Motivierte Stakeholder*innen mit Know-How (Railslove, TH Köln, ...)
+* Mögliche Partner\*innen bereits vorhanden (Eko Fresh, ...)
+* Potenziell relativ geringe Kosten für den Betrieb der Plattform.
 
 
 ## Weaknesses
 
+* Zukunftvorstellungen und Verantwortlichkeiten teils unklar (z. B. in Bezug auf Profitabilität des Produkts)
+* Marketing, Content-Pflege und Networking ggf. sehr aufwendig und kostenintensiv
 
 
 ## Opportunities
 
+* Nachhaltigkeits-Trend
+    * Themen-Schwerpunkt kommt derzeit gut an und wird potenziell noch relevanter (Klima-Krise, ...)
+* Gutscheine bieten Stabilität
+    * Etabliertes Konzept --> Irgendjemand braucht immer einen Gutschein (für Notfallgeschenke, etc.)
+* Kooperationen mit Partner\*innen und Influencer\*innen
+* Nutzung von Förderungen denkbar.
 
 ## Threats
+
+* Green-Washing und Pseudo-Nachhaltigkeit
+    * Einzelhändler\*innen täuschen Nachhaltigkeit vor.
+    * Wir verlaufen uns in die Pseudo-Nachhaltigkeit (oder unser Bild von Nachhaltigkeit verschwimmt).
+* Kampf gegen Reizüberflutung im Nachhaltigkeitstrend ("Noch so eine nachhaltige Plattform...")
+* Abhängigkeit von Unterstützung/Begesiterung der Einzelhändler\*innen
+* Großkonzerne könnten zu wenig Platz auf dem Markt lassen (Amazon!, ...)
+* Konzept kopierbar
 
 # B2B
 Um Global Ritter als nachhaltige Plattform zu etablieren müssen auch teilnehmende Händler Nachhaltigkeit groß schreiben. 
