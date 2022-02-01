@@ -209,33 +209,32 @@ Quellen: <br>
 
 ## Strengths
 
-* Bestehende Plattform mit Bekanntheitsgrad (Veedelsretter)
-* Motivierte Stakeholder*innen mit Know-How (Railslove, TH Köln, ...)
-* Mögliche Partner\*innen bereits vorhanden (Eko Fresh, ...)
-* Potenziell relativ geringe Kosten für den Betrieb der Plattform.
+
 
 ## Weaknesses
 
-* Zukunftvorstellungen und Verantwortlichkeiten teils unklar (z. B. in Bezug auf Profitabilität des Produkts)
-* Marketing, Content-Pflege und Networking ggf. sehr aufwendig und kostenintensiv
+
 
 ## Opportunities
 
-* Nachhaltigkeits-Trend
-    * Themen-Schwerpunkt kommt derzeit gut an und wird potenziell noch relevanter (Klima-Krise, ...)
-* Gutscheine bieten Stabilität
-    * Etabliertes Konzept --> Irgendjemand braucht immer einen Gutschein (für Notfallgeschenke, etc.)
-* Kooperationen mit Partner\*innen und Influencer\*innen
-* Nutzung von Förderungen denkbar.
 
 ## Threats
 
-* Green-Washing und Pseudo-Nachhaltigkeit
-    * Einzelhändler\*innen täuschen Nachhaltigkeit vor.
-    * Wir verlaufen uns in die Pseudo-Nachhaltigkeit (oder unser Bild von Nachhaltigkeit verschwimmt).
-* Kampf gegen Reizüberflutung im Nachhaltigkeitstrend ("Noch so eine nachhaltige Plattform...")
-* Abhängigkeit von Unterstützung/Begesiterung der Einzelhändler\*innen
-* Großkonzerne könnten zu wenig Platz auf dem Markt lassen (Amazon!, ...)
-* Konzept kopierbar
-
 # B2B
+Um Global Ritter als nachhaltige Plattform zu etablieren müssen auch teilnehmende Händler Nachhaltigkeit groß schreiben. 
+
+## Greenwashing
+Greenwashing beschreibt das vorgaukeln von nachhaltiger Produktion oder Umweltbewusster Herstellung. Allerdings entspricht dies nicht der Warheit und es wurde wesentlich weniger Geld in die Nachhaltigkeit investiert als in das Marketing die eigenen Produkte als nachhaltig zu verkaufen. <br>
+Die Agentur Bluedot Marketing hat Sieben "Sündes" des Greenwashings zusammengefasst. Darunter fallen einerseits blanke Lügen seitens der Unternehmen oder Irreführen des Kunden durch Vage Formulierungen oder das Vermeiden eines Herstellungsprozesses, der bereits gesetzlich verboten wurde [Quelle](https://bluedotmarketing.ca/the-7-sins-of-greenwashing/).
+
+## Screening der Händler
+Es gilt einen sorgfältigen Screening-Prozess zu erarbeiten, nachdem Händler für die Plattform ausgewählt werden. Nur so kann sichergfestellt werden, dass die oben beschriebenen Probleme des Greenwashings auf unserer Plattform vermieden werden. <br>
+Der Screening-Prozess könnte dabei aus 2 Schritten bestehen:
+1. Einer Recherche im Internet
+2. Einem persönlichem Gespräch
+Die Ergebnisse des Scrrening-Prozesses sollten von einem mehrköpfigen Gremium evaluiert werden.
+Des Weiteren gilt es geeignete Partner zu finden die bei Erfüllung der Achievments helfen, wie zum Beispiel dem Pflanzen von Bäumen. Auch hier ist der zuvor beschriebene Screening-Prozess anzuwenden.
+
+## Bildungsauftrag und B2C
+Um selbst etwas zur Gesellschaft beizutragen, wollen wir als Global Ritter naqchhaltiges Leben nicht nur zugänglicher machen, sondern auch darüber Informieren. Wir ermutigen die Handler Informationen zur ihrere Nachhaltigkeit öffentlich auf unserer Plattform zu teilen und haben In-House vielleicht eine Kleine Redaktion. <br>
+Privatpersonen die unsere Plattform nutzen können Inhalte beisteueren, die zunächst durch uns und später durch unsere Community Reviewed werden.
