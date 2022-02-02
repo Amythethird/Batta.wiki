@@ -28,6 +28,8 @@
 > Unverpackt und nach Maß sowie möglichst Transparent bei Produktionen für jeden.
 * Der Gutschein für Unabhängigkeit und Freude
 > Der Nachhaltige Gutschein vereint Liquidität für Händler und Freude schenken miteinander.
+* Bildung als höchstes Gut unserer Generation
+> Sicherung und legitimation von Informationen in allen Komponenten 
 
 # Überlegungen zu Green-Washing und Pseudo-Nachhaltigkeit
 Vor allem große Unternehmen und Onlineversandhändler suggerieren dem Kunden, durch Pseudo-Nachhaltige Werbekampagnen, Nachhaltige und Ressourcen schonende bezüge und herstellung von Produkten. Für Kunden sind diese Produktionsketten (Supply Chain Management) weder ersichtlich noch transparent genug falls eine Informationsquelle existiert. Viel lieber brüsten sich Firmen mit Signalstarken Kampagnen dritter und spenden Millionen für Klimaprojekte, als selber in Nachhaltigkeit zu investieren.  
@@ -70,3 +72,5 @@ Möglichkeiten die Regionalität und damit Green-Washing vorzubeugen und/oder ei
 # Definition Nachhaltigkeit
 Nachhaltigkeit bedeutet für jeden Menschen etwas anderes. Eine genaue Definition wo Nachhaltigkeit beginnt und endet gibt es nicht. Vielmehr ist es eine Mischung aus verschiedenen Handlungsprinzipien und benötigt ein gemeinsames Handeln. Zweckmäßiges aufwenden und verbrauchen von Wertvollen und knappen Ressourcen ist nur ein kleiner Teil der dazu führt Nachhaltiger zu werden. 
 
+## Nachhaltigkeit im Alltag und bei Global Ritter
+Die Händler die beim GlobalRitter Ihren Shop und Waren anbieten sind in ersterlinie selbst dafür verantwortlich die Produktionswege dieser zu prüfen. Mithilfe von Supply Chain Management, dem nachverfolgen von Produktionsketten, können Produzenten die Nachhaltigkeit offenlegen. Unternehmen die bereits auf Nachhaltigkeit setzen, haben auch weniger Probleme damit Produktionsketten transparent darzustellen.
