@@ -116,6 +116,28 @@ Die B-Card scheint keine spezielle Zielgruppe zu haben. Sie richtet sich zum ein
 ### Geschäftsmodell
 Die Regional Hero GmbH scheint mit der B-Card nicht Gewinnorientiert zu sein. Die B-Card ist zunächst kostenlos. Bie jeder Transaktion wird eine Bearbeitungsgebühr von 6% berechnet um System- und Transaktionskosten zu decken. Am Ende einer Wocher erhalten die teilnehmenden Geschäfte das über die B-Card eingenommene Geld per überweisung.
 
+## Pay now eat later
+Pay now eat later ist ein Anbieter für Restaurantgutscheine. Dabei bedienen Sie den B2C und B2B Markt. Das Unternehmen entstand aus der gemeinnützigen Initiative heraus während der Corona-Krise die kulinarische Vielfalt in Deutschland aufrecht zu erhalten.
+
+### Nachhaltigkeit
+Es werden Teile des Erlöses (1,10€) pro verkauften Gutschein nach Malawi zur Welthungerhilfe gespendet. Dort haben 1,10€ einen wirtschaftlichen Effekt von 25,80€ (Quelle: Weltbank). Die Welthungerhilfe und [lycka.com](https://lycka.com) sind Partnerorganisationen. 
+
+### Regionalität
+Die Restaurantgutscheine können zurzeit in vielen Städten Deutschlands mit über 100.000 Einwohner eingelöst werden. Jedoch sollen diese Gutscheine universell von Restaurants verwendet werden können und somit wird ganz Deutschland als Plattform einbezogen. Das Ziel des Unternehmens ist regionale Restaurants zu fördern, dabei ist jedoch die Nachhaltigkeit der Restaurants irrelevant.
+
+### Gutschein-Business und Preise
+Gutscheine können in freien oder Staffelbeträgen ausgewählt werden. Die Mengenanzahl ist variabel. Die Gutscheine sind mit Kauf 3 Jahre gültig und können als Druckversion oder als PDF per Email zugesendet werden. Der Versand kostet 4,95€. Bezahlt werden kann mit einem Geschenkgutschein, Kreditkarte oder über Giropay. Eine Anmeldung ist überhaupt nicht notwendig.
+
+### Produktplatzierung und Marketing-Strategien
+Pay now eat later betreibt Social Media Plattformen und ein eigenes Online Magazin. Im Online Magazin werden Informationen zum nachhaltigen Leben, über Partnerrestaurants, Personen des öffentlichen Lebens, usw. geteilt. Dabei werden auch aktuelle Ereignisse, wie z.B. der Valentinstag aufgegriffen und Restaurants promotet. Auf den Social Media Kanälen werden Unternehmenserfolge veröffentlicht, Restaurants und auch aktuelle Ereignisse (wie im Online Magazin) beworben. Dabei bedient sich das Unternehmen des Cross Media Storytellings.
+
+### Zielgruppe
+Die Zielgruppe sind Personen, die besonders gerne in Restaurants essen und auch Unternehmen, die an ihre Mitarbeitern Geschenke verteilen möchten. 
+Dabei zählen auch Personen, die gerne die lokale Wirtschaft unterstützen möchten und sich an einer fairen Welt (und gegen Welthunger) beteiligen möchten. Das könnte der Grund sein, dass die Spende von 1,10€ an die Welthungerhilfe groß beworben wird.
+
+### Geschäftsmodell
+Aus einer gemeinnützigen Initiative (Corona-Krise) wurde ein profit-orientiertes Unternehmen. Restaurantinhaber können sich Online anmelden und werden nach Eingabe ihrer Daten persönlich angerufen. Die Einrichtung der Plattform übernimmt Pay now eat later. Sobald ein Gutschein eingelöst wurde wird der Erlös direkt am nächsten Tag dem Restaurant überwiesen. Dabei werden 1,8% für die Online-Zahlungsabwicklung berechnet. Zudem unterstützt das Unternehmen die Restaurants durch ihre Marketing Reichweite. Es gibt keine Vertragsbindung, daher kann das Angebot risikolos und ohne Kosten verwendet werden. Sollten Gutscheine nur im Lokal angeboten werden sollen, dann wird eine geringe monatliche Servicegebühr erhoben. Dem Kunden wird das System als Extraleistung angeboten und fordert keine Konkurrenzentscheidungen, daher können die Restaurants auch andere Plattformen verwenden.
+
 # Business Model Canvas
 
 
