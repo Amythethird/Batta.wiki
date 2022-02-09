@@ -250,7 +250,6 @@ Quellen: <br>
 * Mögliche Partner\*innen bereits vorhanden (Eko Fresh, ...)
 * Potenziell relativ geringe Kosten für den Betrieb der Plattform.
 
-
 ### Weaknesses
 
 * Zukunftvorstellungen und Verantwortlichkeiten teils unklar (z. B. in Bezug auf Profitabilität des Produkts)
@@ -280,7 +279,7 @@ Quellen: <br>
 
 ### Ausbauen (Strengths-Opportunities)
 
-* 
+* Bereits vorhandene Partner\*innen nutzen und Kooperationen über die Zeit ausbauen.
 
 ### Absichern (Strengths-Threats)
 
