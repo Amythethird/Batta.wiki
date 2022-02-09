@@ -20,7 +20,7 @@ Die Plattform FairFox ([https://www.fairfox.shop/](https://www.fairfox.shop/)) v
 
 ### Nachhaltigkeit
 Die Plattform kommuniziert Nachhaltigkeit recht übersichtlich. Sie listet zwölf Kriterien (auch Gebote genannt), welche Produkte erfüllen können, um ein bestimmtes Nachhaltigkeitsziel zu erreichen (z. B. plastikfrei, regional, langlebig, klimaneutral, ...). Alle Produkte im Shop müssen mindestens zwei dieser Kriterien erfüllen. Die Kriterien sind im Shop in Form von Labels einsehbar. Eine genauere Erklärung der Labels ist jederzeit schnell einsehbar. Darüber hinaus gibt es ein eigenes Magazin, welches versucht einen nachhaltigen Lifestyle zu vermitteln sowie einen Newsletter.
-Neben der Vermittlung von Nachhaltigkeit an die Kund/*innen gibt FairFox an, auf faire Lieferketten zu achten und die eigene Klimabilanz zu erfassen, auszugleichen und darüber hinaus nachhaltige Projekte und Produkte zu fördern.
+Neben der Vermittlung von Nachhaltigkeit an die Kund\*innen gibt FairFox an, auf faire Lieferketten zu achten und die eigene Klimabilanz zu erfassen, auszugleichen und darüber hinaus nachhaltige Projekte und Produkte zu fördern.
 
 ### Regionalität
 Die Produkte scheinen bislang nur in vier deutschen Städten lieferbar zu sein. Regionalität scheint als Label insbesondere auf Deutschland bezogen zu sein. Die Herkunft der Artikel lässt sich zumindest insofern nachvollziehen, als dass Informationen über die ANbietenden über den Shop einsehbar sind.
