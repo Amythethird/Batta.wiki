@@ -1,21 +1,19 @@
-# SWOT-Analyse
+# Recherche
 
-## Recherche
-
-### Strengths
+## Strengths
 
 * Bestehende Plattform mit Bekanntheitsgrad (Veedelsretter)
 * Motivierte Stakeholder*innen mit Know-How (Railslove, TH Köln, ...)
 * Mögliche Partner\*innen bereits vorhanden (Eko Fresh, ...)
 * Potenziell relativ geringe Kosten für den Betrieb der Plattform.
 
-### Weaknesses
+## Weaknesses
 
 * Zukunftvorstellungen und Verantwortlichkeiten teils unklar (z. B. in Bezug auf Profitabilität des Produkts)
 * Marketing, Content-Pflege und Networking ggf. sehr aufwendig und kostenintensiv
 
 
-### Opportunities
+## Opportunities
 
 * Nachhaltigkeits-Trend
     * Themen-Schwerpunkt kommt derzeit gut an und wird potenziell noch relevanter (Klima-Krise, ...)
@@ -24,7 +22,7 @@
 * Kooperationen mit Partner\*innen und Influencer\*innen
 * Nutzung von Förderungen denkbar.
 
-### Threats
+## Threats
 
 * Green-Washing und Pseudo-Nachhaltigkeit
     * Einzelhändler\*innen täuschen Nachhaltigkeit vor.
@@ -34,22 +32,22 @@
 * Großkonzerne könnten zu wenig Platz auf dem Markt lassen (Amazon!, ...)
 * Konzept kopierbar
 
-## Auswertung
+# Auswertung
 
-### Ausbauen (Strengths-Opportunities)
+## Ausbauen (Strengths-Opportunities)
 
 * Bereits vorhandene Partner\*innen nutzen und Kooperationen über die Zeit ausbauen.
 
-### Absichern (Strengths-Threats)
+## Absichern (Strengths-Threats)
 
 * Motiviertes Team sorgt für klare Linie beim Thema Nachhaltigkeit -> Nachhaltigkeit im Auge behalten!
 * Partner\*innen können helfen, trotz Reizüberflutung Aufmerksamkeit auf die Plattform zu ziehen.
 * Bestehendes Netzwerk senkt Chance, dass eine Kopie des Konzepts erfolgreich wäre.
 
-### Aufholen (Weaknesses-Opportunities)
+## Aufholen (Weaknesses-Opportunities)
 
 * Wie wird die Plattform organisiert?
 
-### Vermeiden (Weaknesses-Threats)
+## Vermeiden (Weaknesses-Threats)
 
 * Das Networking unter den Einzelhändler\*innen darf trotz seines hohen Aufwandes nicht vernachlässigt werden, da die Unterstützung durch die Betreibenden essenziell ist!
