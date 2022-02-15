@@ -1,3 +1,6 @@
+## Vetting process
+* https://www.forbes.com/sites/forbestechcouncil/2021/04/02/four-tips-for-successfully-vetting-marketing-and-software-agencies/?sh=5fa65ef21e84
+
 ## Zielgruppenanalyse
 * https://www.appinio.com/de/zielgruppenanalyse
 * https://blog.hubspot.de/marketing/zielgruppenanalyse
