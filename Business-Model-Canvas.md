@@ -61,7 +61,7 @@ Kosten Monatlich Grob: 14€ mtl. (im Durchschnitt für Server) + Kosten 7 Mitar
 
 Einnahmequellen werden im nächsten Teil erläutert.
 
-## Revenue Streams
+# Revenue Streams
 Die kosten für die technische Infrastruktur sowie das Arbeitsentgeld für Mitarbeiter in Support und Marketing müssen durch Einnahmequellen abgesichert werden. Dabei wird zwischen Kostendeckenden und Gewinnbringenden Einnahmequellen unterschieden. 
 
 Kostendeckende Einnahmequellen
