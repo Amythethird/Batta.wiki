@@ -1,24 +1,19 @@
-
-# Business Model Canvas
-
-
-
-## Key partners
+# Key partners
 
 
 
-## Key activities
+# Key activities
 
 
 
-## Key resources
+# Key resources
 
 
 
-## Key propositions
+# Key propositions
 
 
-## Customer relationships
+# Customer relationships
 
 **Nutzende**
 
@@ -29,7 +24,7 @@ Die Nutzenden sollten über die Web-App reaktiviert werden können. So ist es si
 Obgleich die Plattform für Shop-Betreibende voraussichtlich großes Potenzial bei geringem Einsatz aufweist, ist davon auszugehen, dass die Begeisterung der Betreibenden hart erkämpft werden muss. Betreibende kleiner, lokaler Geschäfte mit nachhaltiger Thematik sind häufig auf ihr Geschäftsmodell fokussiert. Sie lieben und brennen für den Kundenkontakt und das Persönliche arbeiten vermutlich eher für die Sache und nicht für das Geld. Da Plattformen unterschiedlichster Art bereits existieren ist zudem davon auszugehen, dass bereits andere Kooperationsanfragen bestehen und möglicherweise bereits Kooperationen mit digitalen Partnerplattformen bestehen.
 Daher ist es besonders wichtig, dass die Shop-Betreibenden bei der Akquise persönlich und mit Feingefühl angesprochen und beraten werden. Es sollte persönlicher Kontakt aufgenommen werden (zumindest telefonisch, wenn nicht gar vor Ort), sodass die Shop-Betreibenden das Gefühl haben, dass hinter der Plattform reale Personen stecken, die ebenfalls für ihre Sache brennen und ihre Arbeit wertschätzen. Zudem sollte klar sein, dass auch zukünftig stets ein\*e Ansprechpartner\*in zur Hand ist, zu dem\*der die Shop-Betreibenden persönlichen Kontakt aufnehmen können.
 
-## Customer Segments
+# Customer Segments
 
 **Nutzende**
 
@@ -39,7 +34,7 @@ Grundsätzlich sorgt das Konzept Gutschein dafür, dass alle zu pozentiellen Nut
 
 Die Plattform dürfte vor allem kleine und lokale Einzelhändler\*innen ansprechen. Sie könnten die Plattform nutzen, um in der digitalen Welt Präsenz zu zeigen und neue Kund\*innen zu gewinnen. Gleichzeitig sollte sich dabei der Eigenaufwand in Grenzen halten. Da Betreibende kleiner, regionaler Shops häufig selbstbewusst hinter ihrem Konzept und dem damit verbundenen Thema stehen, kann und sollte die Plattform außerdem die Reichweite bieten, um inhaltlich beizutragen (z. B. Blog-Artikel). Der für die Betreibenden oftmals sehr wichtige persönliche Kontakt bleibt trotz digitalem Gutschein erhalten, da die Kund\*innen nach wie vor den Shop besuchen.
 
-## Channels
+# Channels
 Eine Übersicht möglicher Mechanismen, um Aufmerksamkeit für die Platform zu generieren. 
 
 | # | Anbieter                         | Details                                                                                                                                                                     |
@@ -51,7 +46,7 @@ Eine Übersicht möglicher Mechanismen, um Aufmerksamkeit für die Platform zu g
 | 5 | Empfehlung/<br>Geschenkgutschein | Typ: Online/Analog<br>Preis: -<br>Anmerkung: Wachsender Kundenstamm, durch zufriedene Kunden                                                                                |
 | 6 | Aktionen                         | Typ: Online/Analog<br>Preis: It depends<br>Anmerkung: Aktionen die für Kunden Boni bringen (zB Freunde Werben, Geschenk bei einlösen eines Gutscheins, etc.)                |
 
-## Cost Structure
+# Cost Structure
 Technische Infrastruktur:
 | # | Hosting  | Kriterien                                                                                                                                                                                                                                                                                                                                                                       |
 |---|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
