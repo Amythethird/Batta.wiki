@@ -11,7 +11,7 @@
   - [Business Konzept](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Business-Konzept)
     - [Marktanalyse](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Marktanalyse)
     - [Business Model Canvas](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Business-Model-Canvas)
-    - [SWOT-Analyse](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Marktanalyse)
+    - [SWOT-Analyse](https://github.com/Amythethird/WTW_Veedelsretter/wiki/SWOT-Analyse)
   - [Technisches Konzept](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Technisches-Konzept)
   - [User-Storys](https://github.com/Amythethird/WTW_Veedelsretter/issues?q=label%3AUser-Story)
   - [Persona](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Persona)
