@@ -1,3 +1,7 @@
+## Zielgruppenanalyse
+* https://www.appinio.com/de/zielgruppenanalyse
+* https://blog.hubspot.de/marketing/zielgruppenanalyse
+
 ## Nice to know
 * https://railslove.notion.site/Sustainable-B2B-B2C-Gifting-Plattform-formerly-known-as-Veedelsretter-7fbe96aebcbd401482979d66405dae6b
 
