@@ -271,7 +271,7 @@ Quellen: <br>
     * Einzelhändler\*innen täuschen Nachhaltigkeit vor.
     * Wir verlaufen uns in die Pseudo-Nachhaltigkeit (oder unser Bild von Nachhaltigkeit verschwimmt).
 * Kampf gegen Reizüberflutung im Nachhaltigkeitstrend ("Noch so eine nachhaltige Plattform...")
-* Abhängigkeit von Unterstützung/Begesiterung der Einzelhändler\*innen
+* Abhängigkeit von Unterstützung/Begeisterung der Einzelhändler\*innen
 * Großkonzerne könnten zu wenig Platz auf dem Markt lassen (Amazon!, ...)
 * Konzept kopierbar
 
@@ -283,15 +283,17 @@ Quellen: <br>
 
 ### Absichern (Strengths-Threats)
 
-* 
+* Motiviertes Team sorgt für klare Linie beim Thema Nachhaltigkeit -> Nachhaltigkeit im Auge behalten!
+* Partner\*innen können helfen, trotz Reizüberflutung Aufmerksamkeit auf die Plattform zu ziehen.
+* Bestehendes Netzwerk senkt Chance, dass eine Kopie des Konzepts erfolgreich wäre.
 
 ### Aufholen (Weaknesses-Opportunities)
 
-* 
+* Wie wird die Plattform organisiert?
 
 ### Vermeiden (Weaknesses-Threats)
 
-* 
+* Das Networking unter den Einzelhändler\*innen darf trotz seines hohen Aufwandes nicht vernachlässigt werden, da die Unterstützung durch die Betreibenden essenziell ist!
 
 # B2B
 Um Global Ritter als nachhaltige Plattform zu etablieren müssen auch teilnehmende Händler Nachhaltigkeit groß schreiben. 
