@@ -1,3 +1,7 @@
+_Business Model Canvas_
+
+![Business Model Canvas](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/Business Model Canvas.jpg)
+
 # Key partners
 
 
