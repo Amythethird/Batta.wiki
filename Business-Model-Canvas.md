@@ -1,6 +1,6 @@
 _Business Model Canvas_
 
-![Business Model Canvas](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/Business Model Canvas.jpg)
+![Business Model Canvas](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/Business%20Modell%20Canvas.jpg)
 
 # Key partners
 
