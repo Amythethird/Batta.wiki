@@ -31,7 +31,7 @@ Im Folgenden werden die einzelnen Interviews in ihren Kernaussagen wiedergegeben
 Nico ist Student im 5. oder 6. Mastersemester der Medieninformatik. Sein Schwerpunkt ist Visual Computing. Nebenbei arbeitet er als Entwickler hauptsächlich mit TypeScript. Nachhaltigkeit ist ihm sehr wichtig. Selbst versucht er soviel Verpackung zu vermeiden wie nur möglich und viel regional zu kaufen. Seinen Kindern will er eine möglichst intakte Erde hinterlassen.
 
 ### Feedback
-Insgesamt war Nicos Feedback zum Prototypen positiv. Vor allem heben ihm die Shop-Übersicht und die Ansicht zu Shops in seiner Nähe gefallen. Nico hätte gerne eine Ansicht der Errungenschaften direkt nach dem Kauf eines Gutscheins. Nico würde die Plattform weiterempfehlen, denn sie gibt eine gute Übersicht der nachhaltigen Shops in der Umgebung. Bei Weiterempfehlung der Plattform würde für Nico der Gedanke des Schenkens und des nachhaltigen Lebens im Vordergrund stehen. Nico sind zwar weitere Gutscheinplattformen bekannt, aber keine mit nachhaltigem Konzept.
+Insgesamt war Nicos Feedback zum Prototypen positiv. Vor allem haben ihm die Shop-Übersicht und die Ansicht zu Shops in seiner Nähe gefallen. Nico hätte gerne eine Ansicht der Errungenschaften direkt nach dem Kauf eines Gutscheins. Nico würde die Plattform weiterempfehlen, denn sie gibt eine gute Übersicht der nachhaltigen Shops in der Umgebung. Bei Weiterempfehlung der Plattform würde für Nico der Gedanke des Schenkens und des nachhaltigen Lebens im Vordergrund stehen. Nico sind zwar weitere Gutscheinplattformen bekannt, aber keine mit nachhaltigem Konzept.
 
 ## 11 - 11.15 Uhr:  Aileen Jurosek
 | **Moderator**   | **Protokollanten**                                                |
