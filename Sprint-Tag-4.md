@@ -42,7 +42,7 @@ Insgesamt war Nicos Feedback zum Prototypen positiv. Vor allem haben ihm die Sho
 Aileen studiert Medieninformatik im Bachelor. Selbst hat sie keine konkreten Berührungspunkte mit Nachhaltigkeit. Sie macht sich aber Gedanken über das Thema und findet es wichtig. Sie versucht durch Vermeidung von Plastiktüten und anderem Müll das Thema Nachhaltigkeit in ihr Leben zu integrieren. Für Aileen bedeutet Nachhaltigkeit, dass jeder selbst mehr auf die Umwelt achtet und auch mal selbstlos agiert.
 
 ### Feedback
-Aileen gefiel der Aufbau den Prototypen. Er hat sehr einladend gewirkt und fiel aus dem Standardmuster der Mainstream Handyapplikationen raus ohne langweilig zu werden. Die Farbgebung hat für sie gut zum Thema gepasst und das UI war intuitiv gestaltet. Aileen würde die App selber verwenden und sie weiterempfehlen, falls es nachhaltige Shops in der Umgebung der Person gibt. Aileen kennt in der Kombination Nachhaltigkeit und Gutscheine keine Alternativen. Sie erwähnte „Too Good To Go“ als eine nennenswerte Alternative, aber ohne Gutscheine.
+Aileen gefiel der Aufbau des Prototypen. Er hat sehr einladend gewirkt und fiel aus dem Standardmuster der Mainstream Handyapplikationen raus ohne langweilig zu werden. Die Farbgebung hat für sie gut zum Thema gepasst und das UI war intuitiv gestaltet. Aileen würde die App selber verwenden und sie weiterempfehlen, falls es nachhaltige Shops in der Umgebung der Person gibt. Aileen kennt in der Kombination Nachhaltigkeit und Gutscheine keine Alternativen. Sie erwähnte „Too Good To Go“ als eine nennenswerte Alternative, aber ohne Gutscheine.
 
 ## 13.16 - 13.28 Uhr:  Stephan Baatz
 | **Moderator**           | **Protokollanten**                                                |
