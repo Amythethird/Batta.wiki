@@ -37,17 +37,21 @@
 ## Ausbauen (Strengths-Opportunities)
 
 * Bereits vorhandene Partner\*innen nutzen und Kooperationen über die Zeit ausbauen.
+* Ggf. eigene Begeisterung in Content mit Nachhaltigkeitsthematik umwandeln.
 
 ## Absichern (Strengths-Threats)
 
 * Motiviertes Team sorgt für klare Linie beim Thema Nachhaltigkeit -> Nachhaltigkeit im Auge behalten!
-* Partner\*innen können helfen, trotz Reizüberflutung Aufmerksamkeit auf die Plattform zu ziehen.
+* Partner\*innen können helfen, trotz Reizüberflutung Aufmerksamkeit auf die Plattform zu ziehen. -> Partnerschaften absichern/festhalten
 * Bestehendes Netzwerk senkt Chance, dass eine Kopie des Konzepts erfolgreich wäre.
 
 ## Aufholen (Weaknesses-Opportunities)
 
 * Wie wird die Plattform organisiert?
+* Konkrete Förderungsmöglichkeiten heraussuchen und nutzen. -> Kostenintensive Bereiche besonders anfangs abdecken.
 
 ## Vermeiden (Weaknesses-Threats)
 
 * Das Networking unter den Einzelhändler\*innen darf trotz seines hohen Aufwandes nicht vernachlässigt werden, da die Unterstützung durch die Betreibenden essenziell ist!
+* Die gemeinsame klare Linie beim Thema Nachhaltigkeit darf nicht verloren gehen.
+* Kopierbarkeit entgegenwirken -> potenziellen Konkurrent\*innen/Nachahmenden bei Marketing, Network und Content immer einen Schritt voraus sein.
