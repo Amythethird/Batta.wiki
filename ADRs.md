@@ -1,1 +1,5 @@
-# ADRs
+# Frontend
+# Backend
+# Datenbanken
+# Pattern
+# Architekturart
