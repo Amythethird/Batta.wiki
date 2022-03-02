@@ -14,6 +14,7 @@
     - [SWOT-Analyse](https://github.com/Amythethird/WTW_Veedelsretter/wiki/SWOT-Analyse)
   - [Technisches Konzept](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Technisches-Konzept)
     - [ADRs](https://github.com/Amythethird/WTW_Veedelsretter/wiki/ADRs)
+     - [50-monolith-vs-microservices](https://github.com/Amythethird/WTW_Veedelsretter/wiki/50-monolith-vs-microservices)
   - [User-Storys](https://github.com/Amythethird/WTW_Veedelsretter/issues?q=label%3AUser-Story)
   - [Persona](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Persona)
 - [Backlog](https://github.com/Amythethird/WTW_Veedelsretter/projects/1)
