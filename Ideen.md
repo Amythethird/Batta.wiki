@@ -1,3 +1,8 @@
+## Ebics
+* https://en.wikipedia.org/wiki/Electronic_Banking_Internet_Communication_Standard
+* https://github.com/railslove/ebicsbox
+* http://www.ebicsbox.com
+
 ## Vetting process
 * https://www.forbes.com/sites/forbestechcouncil/2021/04/02/four-tips-for-successfully-vetting-marketing-and-software-agencies/?sh=5fa65ef21e84
 
