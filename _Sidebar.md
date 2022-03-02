@@ -13,7 +13,7 @@
     - [Business Model Canvas](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Business-Model-Canvas)
     - [SWOT-Analyse](https://github.com/Amythethird/WTW_Veedelsretter/wiki/SWOT-Analyse)
   - [Technisches Konzept](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Technisches-Konzept)
-    - [ADRs](https://github.com/Amythethird/WTW_Veedelsretter/projects/2)
+    - [ADRs](https://github.com/Amythethird/WTW_Veedelsretter/wiki/ADRs)
   - [User-Storys](https://github.com/Amythethird/WTW_Veedelsretter/issues?q=label%3AUser-Story)
   - [Persona](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Persona)
 - [Backlog](https://github.com/Amythethird/WTW_Veedelsretter/projects/1)
