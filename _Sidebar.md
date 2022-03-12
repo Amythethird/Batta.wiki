@@ -22,7 +22,7 @@
       - [3.0-Datenbank-MongoDB](https://github.com/Amythethird/WTW_Veedelsretter/wiki/3.0-Datenbank-MongoDB)
       - [3.1-Datenbank-ArangoDB](https://github.com/Amythethird/WTW_Veedelsretter/wiki/3.1-Datenbanken-ArangoDB)
       - [4.0-einsatz-von-rest](https://github.com/Amythethird/WTW_Veedelsretter/wiki/4.0-einsatz-von-rest)
-      - [4.1](https://github.com/Amythethird/WTW_Veedelsretter/wiki/4.1)
+      - [4.1-einsatz-von-event-driven-architektur](https://github.com/Amythethird/WTW_Veedelsretter/wiki/4.1-einsatz-von-event-driven-architektur)
       - [4.2](https://github.com/Amythethird/WTW_Veedelsretter/wiki/4.2)
       - [50-monolith-vs-microservices](https://github.com/Amythethird/WTW_Veedelsretter/wiki/50-monolith-vs-microservices)
       - [51-microservice-interne-kommunikation](https://github.com/Amythethird/WTW_Veedelsretter/wiki/51-Microservice-interne-Kommunikation)
