@@ -21,7 +21,7 @@
       - [22_backend-technology](https://github.com/Amythethird/WTW_Veedelsretter/wiki/22_backend-technology)
       - [3.0-Datenbank-MongoDB](https://github.com/Amythethird/WTW_Veedelsretter/wiki/3.0-Datenbank-MongoDB)
       - [3.1-Datenbank-ArangoDB](https://github.com/Amythethird/WTW_Veedelsretter/wiki/3.1-Datenbanken-ArangoDB)
-      - [4.0-rest](https://github.com/Amythethird/WTW_Veedelsretter/wiki/4.0)
+      - [4.0-einsatz-von-rest](https://github.com/Amythethird/WTW_Veedelsretter/wiki/4.0-einsatz-von-rest)
       - [4.1](https://github.com/Amythethird/WTW_Veedelsretter/wiki/4.1)
       - [4.2](https://github.com/Amythethird/WTW_Veedelsretter/wiki/4.2)
       - [50-monolith-vs-microservices](https://github.com/Amythethird/WTW_Veedelsretter/wiki/50-monolith-vs-microservices)
