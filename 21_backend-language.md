@@ -12,4 +12,4 @@ Es stehen verschiedene Möglichkeiten für gängige Backendframeworks zur Verfü
 - TypeScript
 
 ## Konsequenz der Entscheidung
-Folgt…
+Es wurde sich für TypeScript entscheiden, da dies eine weit verbreitete, moderne, objektorientierte Sprache ist. Es ist in vielen Backendlösungen möglich, TypeScript zu verwenden. Für Entwickler, die nicht direkt mit TypeScript vertraut sind, sollte die Hürde nicht allzu groß sein, da jedes JavaScript valide ist.
