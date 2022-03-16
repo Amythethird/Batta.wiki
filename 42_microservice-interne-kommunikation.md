@@ -44,7 +44,3 @@ Ausstehend
 * Gut, weil zentralisiert
 * Gut, weil hochskalierbar
 * Gut, weil etabliert
-
-## Links
-
-* []()
