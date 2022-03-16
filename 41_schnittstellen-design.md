@@ -1,7 +1,6 @@
 # 41 Schnittstellen Design
 
 * Status: Vorgeschlagen
-* Entscheidende: Jan Koll, Aljosha Cedric Merz, Melvin Weiershäuser, Daniel Heuser, Denise-Adriana Büning
 
 ## Kontext und Problemstellung
 
