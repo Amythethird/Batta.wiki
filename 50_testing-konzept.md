@@ -56,4 +56,4 @@ Ausstehend
 * Schlecht, weil anfällig für menschliche Fehler.
 * Schlecht, weil hoher Anpassungsaufwand bei Änderungen.
 * Schlecht, weil aufwendig in der Durchführung.
-* Schlecht, weil langfristig bei zunehmdem Umfang der Plattform nicht haltbar.
+* Schlecht, weil langfristig bei zunehmendem Umfang der Plattform nicht haltbar.
