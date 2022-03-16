@@ -12,7 +12,9 @@
 
 ## Erwägte Optionen
 
-* 
+* Jest
+* Jasmine (& Karma)
+* Mocha
 
 ## Entscheidungsergebnis
 
@@ -28,7 +30,19 @@ Ausstehend
 
 ## Vorteile und Nachteile der Optionen
 
-### Option
+### Jest
+
+* Gut, weil 
+* Schlecht, weil 
+
+
+### Jasmine (& Karma)
+
+* Gut, weil 
+* Schlecht, weil 
+
+
+### Mocha
 
 * Gut, weil 
 * Schlecht, weil 
