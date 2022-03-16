@@ -54,3 +54,4 @@ Ausstehend
 ## Links
 
 * [Fielding, Roy Thomas. Architectural Styles and the Design of Network-based Software Architectures. Doctoral dissertation, University of California, Irvine, 2000.](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)
+* [https://graphql.org/](https://graphql.org/)
