@@ -1,8 +1,7 @@
-# 41 Schnittstellen Design
+## Status
+Vorgeschlagen
 
-* Status: Vorgeschlagen
-
-## Kontext und Problemstellung
+## Kontext
 
 Damit der Client effizient Daten vom Server beziehen kann, wird eine solide und flexible Schnittstelle benötigt.
 
@@ -13,14 +12,14 @@ Damit der Client effizient Daten vom Server beziehen kann, wird eine solide und 
 * Skalierung
 * Interoperabilität
 
-## Erwägte Optionen
+## Optionen
 
 * REST
 * GraphQL
 
-## Entscheidungsergebnis
+## Entscheidung
 
-Ausstehend
+* Ausstehend
 
 ### Positive Auswirkungen
 
