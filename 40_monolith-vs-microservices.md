@@ -1,7 +1,6 @@
 # 40 Monolith vs. Microservices
 
 * Status: Angenommen
-* Entscheidende: Jan Koll, Aljosha Cedric Merz, Melvin Weiershäuser, Daniel Heuser, Denise-Adriana Büning
 
 ## Kontext und Problemstellung
 
