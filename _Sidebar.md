@@ -34,4 +34,3 @@
   - [Persona](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Persona)
 - [Backlog](https://github.com/Amythethird/WTW_Veedelsretter/projects/1)
 - [Ideen](https://github.com/Amythethird/WTW_Veedelsretter/wiki/ideen)
-- [Termine (für die Doofies)](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Termine-(für-die-Doofies))
