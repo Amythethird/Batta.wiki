@@ -28,6 +28,7 @@ Ausstehend
 
 * Ausstehend
 
+<!--
 ## Vorteile und Nachteile der Optionen
 
 ### Jest
@@ -46,3 +47,4 @@ Ausstehend
 
 * Gut, weil 
 * Schlecht, weil 
+-->
