@@ -1,7 +1,6 @@
 # 50 Testing Konzept
 
 * Status: Vorgeschlagen
-* Entscheidende: Jan Koll, Aljosha Cedric Merz, Melvin Weiershäuser, Daniel Heuser, Denise-Adriana Büning
 
 ## Kontext und Problemstellung
 
