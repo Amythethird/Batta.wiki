@@ -16,7 +16,8 @@ Damit der Client effizient Daten vom Server beziehen kann, wird eine solide und 
 
 ## Erwägte Optionen
 
-* 
+* REST
+* GraphQL
 
 ## Entscheidungsergebnis
 
@@ -32,10 +33,21 @@ Ausstehend
 
 ## Vorteile und Nachteile der Optionen
 
-### Option
+### REST
 
-* Gut, weil 
+* Gut, weil REST ein in der Praxis erprobter, bekannter und weit verbreiteter Standard ist.
+* Gut, weil REST klassische HTTP-Kommunikation nutzt und sich gut im Web einfügt.
 * Schlecht, weil 
+
+### GraphQL
+
+* Gut, weil Abfragen effizienter werden.
+* Gut, weil die Schnittstelle eine klare Struktur mit starker Typisierung erhält.
+* Gut, weil die Schnittstelle flexibel erweiterbar ist.
+* Gut, weil die Notwendigkeit der Anpassung von Schnittstellen bei Änderungen verringert wird.
+* Gut, weil GraphQL mit REST koexistieren kann.
+* Schlecht, weil GraphQL Einarbeitung ein -gewöhnung benötigt.
+* Schlecht, weil GraphQL noch nicht so etabliert/weit verbreitet ist wie REST.
 
 ## Links
 
