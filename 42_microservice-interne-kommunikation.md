@@ -5,15 +5,18 @@
 
 ## Kontext und Problemstellung
 
-
+Da sich für eine Microservice Architektur entschieden wurde, ist eine Kommunikationsstruktur zwischen den einzelnen Services nötig.
 
 ## Entscheidungstreiber
 
-* 
+* Standardisierung
+* Skalierbarkeit
+* Datenagnostik
 
 ## Erwägte Optionen
 
-* 
+* (Req./Resp.) REST
+* (Zentral/Event) EDA
 
 ## Entscheidungsergebnis
 
@@ -29,10 +32,20 @@ Ausstehend
 
 ## Vorteile und Nachteile der Optionen
 
-### Option
+### (Req./Resp.) REST
 
-* Gut, weil 
-* Schlecht, weil 
+* Gut, weil etabliert
+* Gut, weil datenagnostisch
+* Gut, weil einfach wartbar
+* Gut, weil klare Aufteilung zwischen Server und Client
+* Schlecht, weil Skalierung schwieriger
+* Schlecht, weil Performanceprobleme durch unlimitierte Datengröße
+
+### (Zentral/Event) EDA
+
+* Gut, weil zentralisiert
+* Gut, weil hochskalierbar
+* Gut, weil etabliert
 
 ## Links
 
