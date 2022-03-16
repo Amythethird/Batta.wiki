@@ -57,3 +57,7 @@ Ausstehend
 * Schlecht, weil hoher Anpassungsaufwand bei Änderungen.
 * Schlecht, weil aufwendig in der Durchführung.
 * Schlecht, weil langfristig bei zunehmendem Umfang der Plattform nicht haltbar.
+
+## Links
+
+* [Vocke, Ham. The Practical Test Pyramid. 2018](https://martinfowler.com/articles/practical-test-pyramid.html)
