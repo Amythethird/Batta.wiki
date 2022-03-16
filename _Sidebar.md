@@ -23,6 +23,7 @@
       - [40_monolith-vs-microservices](https://github.com/Amythethird/WTW_Veedelsretter/wiki/40_monolith-vs-microservices)
       - [41_schnittstellen-design](https://github.com/Amythethird/WTW_Veedelsretter/wiki/41_schnittstellen-design)
       - [42_microservice-interne-kommunikation](https://github.com/Amythethird/WTW_Veedelsretter/wiki/42_microservice-interne-kommunikation)
+      - [4.0-einsatz-von-rest](https://github.com/Amythethird/WTW_Veedelsretter/wiki/4.0-einsatz-von-rest)
       - [4.1-einsatz-von-event-driven-architektur](https://github.com/Amythethird/WTW_Veedelsretter/wiki/4.1-einsatz-von-event-driven-architektur)
       - [4.2-einsatz-von-graphql](https://github.com/Amythethird/WTW_Veedelsretter/wiki/4.2-einsatz-von-graphql)
       - [50-monolith-vs-microservices](https://github.com/Amythethird/WTW_Veedelsretter/wiki/50-monolith-vs-microservices)
