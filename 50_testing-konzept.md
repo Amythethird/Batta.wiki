@@ -3,7 +3,7 @@ Vorgeschlagen
 
 ## Kontext
 
-Um die Qualität der zu etnwickelnden Plattform zu sichern, muss ein Konzept für das Vorgehen beim Testing etabliert werden.
+Um die Qualität der zu etnwickelnden Plattform zu sichern, muss ein Konzept für das Vorgehen beim Testing etabliert werden. Dabei gilt es zwischen verschiedenen (automatisierten) Testmöglichkeiten abzuwägen.
 
 ## Entscheidungstreiber
 
@@ -14,6 +14,7 @@ Um die Qualität der zu etnwickelnden Plattform zu sichern, muss ein Konzept fü
 * Unit Tests
 * Integration Tests
 * End-to-End-Tests
+* Manuelle Tests
 
 ## Entscheidungsergebnis
 
@@ -48,3 +49,11 @@ Ausstehend
 * Gut, weil das System als ganzes gesichert wird.
 * Schlecht, weil sehr aufwendig.
 * Schlecht, weil der Anpassungsaufwand bei Änderungen enorm ist.
+
+### Manuelle Tests
+
+* Gut, weil einfach in der Umsetzung.
+* Schlecht, weil anfällig für menschliche Fehler.
+* Schlecht, weil hoher Anpassungsaufwand bei Änderungen.
+* Schlecht, weil aufwendig in der Durchführung.
+* Schlecht, weil langfristig bei zunehmdem Umfang der Plattform nicht haltbar.
