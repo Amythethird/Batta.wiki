@@ -1,8 +1,7 @@
-# 40 Monolith vs. Microservices
+## Status
+Angenommen
 
-* Status: Angenommen
-
-## Kontext und Problemstellung
+## Kontext
 
 Die Anwendung soll flexibel für zukünftige Anforderungen anpassbar sein.
 Es wird zuerst die Funktionalität des Systems als B2C Anwendung umgesetzt und später folgt die Implementierung von B2B Funktionen.
