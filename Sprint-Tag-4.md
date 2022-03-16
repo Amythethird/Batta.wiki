@@ -91,4 +91,4 @@ Jan gefiel das Design des Prototypen. Ihm gefiel auch der Artikel auf der Starts
 
 # Materialien
 
-Die gesammten Mitschriften und Videos zu den einzelnen Interviews können [hier](BITTE LINK ZU NUR DEN NUTZERINTERVIEWS BEREITSTELLEN) eingesehen werden.
+Die gesammten Mitschriften und Videos zu den einzelnen Interviews können [hier](https://th-koeln.sciebo.de/s/CDvvWsDDMNs7pBo) eingesehen werden.
