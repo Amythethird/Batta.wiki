@@ -1,9 +1,7 @@
-# 42 Microservice interne Kommunikation
+## Status
+Vorgeschlagen
 
-* Status: Vorgeschlagen
-* Entscheidende: Jan Koll, Aljosha Cedric Merz, Melvin Weiershäuser, Daniel Heuser, Denise-Adriana Büning
-
-## Kontext und Problemstellung
+## Kontext
 
 Da sich für eine Microservice Architektur entschieden wurde, ist eine Kommunikationsstruktur zwischen den einzelnen Services nötig.
 
