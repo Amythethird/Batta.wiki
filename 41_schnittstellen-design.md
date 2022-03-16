@@ -37,7 +37,9 @@ Ausstehend
 
 * Gut, weil REST ein in der Praxis erprobter, bekannter und weit verbreiteter Standard ist.
 * Gut, weil REST klassische HTTP-Kommunikation nutzt und sich gut im Web einfügt.
-* Schlecht, weil 
+* Gut, weil der Bekanntheitsgrad von REST dafür sorgt, dass bereits intuitiv darauf hinentwickelt wird.
+* Schlecht, weil die umfangreichen Anforderungen von REST die Flexibilität und Effizienz von API-Abfragen einschränken.
+* Schlecht, weil die Umsetzung umfangreicher Anforderungen auch umfangreichen Aufwand bedeutet.
 
 ### GraphQL
 
