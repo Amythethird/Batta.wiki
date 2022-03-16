@@ -1,5 +1,3 @@
-# Datenbank Technologie
-
 ## Status
 
 Vorgeschlagen
