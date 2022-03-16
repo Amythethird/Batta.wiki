@@ -37,9 +37,11 @@ Ausstehend
 * Gut, weil etabliert
 * Gut, weil datenagnostisch
 * Gut, weil einfach wartbar
+* Gut, weil REST klassische HTTP-Kommunikation nutzt und sich gut im Web einfügt.
 * Gut, weil klare Aufteilung zwischen Server und Client
 * Schlecht, weil Skalierung schwieriger
 * Schlecht, weil Performanceprobleme durch unlimitierte Datengröße
+* Schlecht, weil REST einen Mehraufwand an Kommunikation bei Microservice-internem Austausch bedeuten.
 
 ### (Zentral/Event) EDA
 
@@ -49,3 +51,7 @@ Ausstehend
 * Gut, weil es die modulare Entwicklung fördert.
 * Schlecht, weil externe Dienste gewählte Protokolle/Technologien nicht zwingend unterstützen.
 * Schlecht, weil eine stärkere Abhängigkeit von Anbietenden der Technologien besteht.
+
+## Links
+
+* [Fielding, Roy Thomas. Architectural Styles and the Design of Network-based Software Architectures. Doctoral dissertation, University of California, Irvine, 2000.](https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm)
