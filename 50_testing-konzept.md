@@ -1,8 +1,7 @@
-# 50 Testing Konzept
+## Status
+Vorgeschlagen
 
-* Status: Vorgeschlagen
-
-## Kontext und Problemstellung
+## Kontext
 
 
 
