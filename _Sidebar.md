@@ -26,8 +26,6 @@
       - [42_microservice-interne-kommunikation](https://github.com/Amythethird/WTW_Veedelsretter/wiki/42_microservice-interne-kommunikation)
       - [50_testing-konzept](https://github.com/Amythethird/WTW_Veedelsretter/wiki/50_testing-konzept)
       - [51_unit-testing-framework](https://github.com/Amythethird/WTW_Veedelsretter/wiki/51_unit-testing-framework)
-      - [50-monolith-vs-microservices](https://github.com/Amythethird/WTW_Veedelsretter/wiki/50-monolith-vs-microservices)
-      - [51-microservice-interne-kommunikation](https://github.com/Amythethird/WTW_Veedelsretter/wiki/51-Microservice-interne-Kommunikation)
   - [User-Storys](https://github.com/Amythethird/WTW_Veedelsretter/issues?q=label%3AUser-Story)
   - [Persona](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Persona)
 - [Backlog](https://github.com/Amythethird/WTW_Veedelsretter/projects/1)
