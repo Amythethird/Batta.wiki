@@ -8,5 +8,8 @@ Für die Realisierung des Projekts wird ein Backend benötigt, das die im backen
 - node.js
 - deno.land
 
+## Entscheidung
+deno.land
+
 ## Konsequenz der Entscheidung
 Deno.land ist leichtgewichtig und schnell aufzusetzen. Es basiert auf der Chrome V8-Engine und ist damit vielseitig erweiterbar und agil an neue Anforderungen anpassbar.
