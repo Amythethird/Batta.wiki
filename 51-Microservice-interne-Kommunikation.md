@@ -1,6 +1,5 @@
-# Microservice interne Kommunikation
-
-* Status: angenommen
+## Status
+Angenommen
 
 ## Kontext und Problemstellung
 
