@@ -1,5 +1,3 @@
-# Datenbank
-
 ## Status
 
 Vorgeschlagen
