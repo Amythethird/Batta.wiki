@@ -1,7 +1,8 @@
-## Status
-Vorgeschlagen
+# 42 Microservice interne Kommunikation
 
-## Kontext
+* Status: Vorgeschlagen
+
+## Kontext und Problemstellung
 
 Da sich für eine Microservice Architektur entschieden wurde, ist eine Kommunikationsstruktur zwischen den einzelnen Services nötig.
 
@@ -10,6 +11,8 @@ Da sich für eine Microservice Architektur entschieden wurde, ist eine Kommunika
 * Standardisierung
 * Skalierbarkeit
 * Datenagnostik
+* Kommunikation
+* Interoperabilität
 
 ## Erwägte Optionen
 
@@ -43,4 +46,11 @@ Ausstehend
 
 * Gut, weil zentralisiert
 * Gut, weil hochskalierbar
-* Gut, weil etabliert
+* Gut, weil eine Auswahl von etablierten Lösungen bereits zur Verfügung steht (AMQB, Kafka, ...).
+* Gut, weil es die modulare Entwicklung fördert.
+* Schlecht, weil externe Dienste gewählte Protokolle/Technologien nicht zwingend unterstützen.
+* Schlecht, weil eine stärkere Abhängigkeit von Anbietenden der Technologien besteht.
+
+## Links
+
+* []()
