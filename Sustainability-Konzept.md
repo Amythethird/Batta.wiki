@@ -56,10 +56,6 @@ Dies bedeutet im Umkehrschluss das 47,1% der Befragten nicht zu nachhaltigen Pro
 <li>Bekommen die Anbauer wirklich mehr Geld?</li>
  </ol></li>
   <li>Nachhaltiges Leben bringt der Umwelt nichts wenn nur ich das mache!
-    <ol>
-      <li>Indented item</li>
-      <li>Indented item</li>
-    </ol>
   </li>
 
 </ol> 
