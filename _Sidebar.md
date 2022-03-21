@@ -14,7 +14,7 @@
     - [SWOT-Analyse](https://github.com/Amythethird/WTW_Veedelsretter/wiki/SWOT-Analyse)
   - [Technisches Konzept](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Technisches-Konzept)
     - [ADRs](https://github.com/Amythethird/WTW_Veedelsretter/wiki/ADRs)
-      - [10_frontentd-js-framework](https://github.com/Amythethird/WTW_Veedelsretter/wiki/10_frontend-js-framework)
+      - [10_frontend-js-framework](https://github.com/Amythethird/WTW_Veedelsretter/wiki/10_frontend-js-framework)
       - [11_frontentd-css-framework](https://github.com/Amythethird/WTW_Veedelsretter/wiki/11_frontend-css-framework)
       - [20_backend](https://github.com/Amythethird/WTW_Veedelsretter/wiki/20_backend)
       - [21_backend-language](https://github.com/Amythethird/WTW_Veedelsretter/wiki/21_backend-language)
