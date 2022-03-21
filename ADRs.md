@@ -1,4 +1,4 @@
-- [10_frontentd-js-framework](https://github.com/Amythethird/WTW_Veedelsretter/wiki/10_frontend-js-framework)
+- [10_frontend-js-framework](https://github.com/Amythethird/WTW_Veedelsretter/wiki/10_frontend-js-framework)
 - [20_backend](https://github.com/Amythethird/WTW_Veedelsretter/wiki/20_backend)
 - [30_database](https://github.com/Amythethird/WTW_Veedelsretter/wiki/30_database)
 - [31_database-technology](https://github.com/Amythethird/WTW_Veedelsretter/wiki/31_database-technology)
