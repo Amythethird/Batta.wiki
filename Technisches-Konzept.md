@@ -6,6 +6,7 @@ _Abbildung 1_
 ![Abbildung 1](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/TechnischesKonzept/tech-stack-voting.jpg)
 
 # Architectural Decision Record (ADR)
+"An Architectural Decision (AD) is a software design choice that addresses a functional or non-functional requirement that is architecturally significant." ([https://adr.github.io](https://adr.github.io))
 - [10_frontend-js-framework](https://github.com/Amythethird/WTW_Veedelsretter/wiki/10_frontend-js-framework)
 - [11_frontend-css-framework](https://github.com/Amythethird/WTW_Veedelsretter/wiki/11_frontend-css-framework)
 - [20_backend](https://github.com/Amythethird/WTW_Veedelsretter/wiki/20_backend)
