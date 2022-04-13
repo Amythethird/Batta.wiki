@@ -18,7 +18,7 @@ Damit Händler und Shop Daten sowie Nutzerdaten verwaltet werden können, muss e
 ## Entscheidung
 
 Wegen der Flexibilität des JSON Formates Attribute zu löschne und hinzuzufügen ohne die Datenbank Struktur anzupassen fällt die Entscheidung auf eine NO-SQL Datenbank.
-Wegen der optionalen Schmalosigkeit von ArangoDB wird vorallem während dem Entwickloungsstart das ändern der Datenbank einfacher und kann gegen Ende durch das Anlegen eines Schmas gehärtet werden.
+Wegen der optionalen Schemalosigkeit von ArangoDB wird vorallem während dem Entwickloungsstart das ändern der Datenbank einfacher und kann gegen Ende durch das Anlegen eines Schmas gehärtet werden.
 Zusätzlich bietet ArangoDB eine Graph Datenbank an, die das berechnen von Shops in der Nähe eines Users vereinfacht und durch weit verbreitete und gut getestete Wegfindungsalgorithmen effizient den kürzesten Weg errechnen kann
 
 ## Konsequenzen aus der Entscheidung
