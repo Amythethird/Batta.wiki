@@ -23,4 +23,4 @@ Zusätzlich bietet ArangoDB eine Graph Datenbank an, die das berechnen von Shops
 
 ## Konsequenzen aus der Entscheidung
 
-Es werden keine ER Modelle benötigt, und zunächst kein Schema benötigt, was das Aufsetzen der Datenbank beschleunigt. Schemas können zunächst formlos festgehalten werden während die Datenbank noch aufgebaut wir und nach Festlegung auf ein Schema fest in der ArangoDBInstanz verankert werden.
+Es werden keine ER Modelle benötigt, und zunächst kein Schema benötigt, was das Aufsetzen der Datenbank beschleunigt. Schemas können zunächst formlos festgehalten werden während die Datenbank noch aufgebaut wird und nach Festlegung auf ein Schema fest in der ArangoDB Instanz verankert werden.
