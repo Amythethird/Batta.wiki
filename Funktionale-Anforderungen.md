@@ -2,4 +2,7 @@ Ein < System > < wird/solte/muss > < Nutzer möglichkeit bieten/ fähig sein > <
 
 | User Story      | Funktionale Anforderung |
 | ----------- | ----------- |
-| Header      | Title       |
+| Login      | Title       |
+| Passwort zurücksetzen      | Title       |
+| Registrierung      | Title       |
+| Login      | Title       |
