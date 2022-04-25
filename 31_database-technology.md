@@ -1,6 +1,6 @@
 ## Status
 
-Vorgeschlagen
+Angenommen
 
 ## Kontext
 
