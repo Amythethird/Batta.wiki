@@ -3,7 +3,7 @@ Ein < System > < wird/solte/muss > < Nutzer möglichkeit bieten/ fähig sein > <
 | User Story      | Funktionale Anforderung |
 | ----------- | ----------- |
 | Artikel veröffentlichen| Die App sollte Geschäftsinhabern die möglichkeit bieten einen Artikel zu veröffentlichen|
-| Geschäft verwalten      | Die App sollte Geschäftsinhabern die möglichkeit bieten sein Geschäft zu verwalten|
+| Geschäft verwalten      | Die App muss Geschäftsinhabern die möglichkeit bieten sein Geschäft zu verwalten|
 | Geschäft entfernen| Die App muss Geschäftsinhabern die möglichkeit bieten sein Geschäft dauerhaft zu entfernen |
 | Geschäft zeitweise entfernen| Die App sollte Geschäftsinhabern die möglichkeit bieten sein Geschäft eine Zeitlang zu entfernen |
 | Geschäft einstellen| Die App muss Geschäftsinhabern die möglichkeit bieten ein Geschäft einzustellen |
