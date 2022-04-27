@@ -6,6 +6,7 @@ Ein < System > < wird/solte/muss > < Nutzer möglichkeit bieten/ fähig sein > <
 | ----------- | ----------- |
 | Login Geschäftsinhaber | Die App muss Geschäftsinhabern die möglichkeit bieten sich anzumelden|
 | Registrierung Geschäftsinhaber | Die App muss Geschäftsinhabern die möglichkeit bieten sich zu registrieren|
+| Passwort zurücksetzen Geschäftsinhaber | Die App muss Geschäftsinhabern die möglichkeit bieten ihr Passwort zurücksetzen|
 | Blogeintrag veröffentlichen| Die App sollte Geschäftsinhabern die möglichkeit bieten einen Blogeintrag zu veröffentlichen|
 | Blogeintrag bearbeiten| Die App sollte Geschäftsinhabern die möglichkeit bieten einen Blogeintrag zu bearbeiten|
 | Blogeintrag entfernen| Die App sollte Geschäftsinhabern die möglichkeit bieten einen Blogeintrag zu entfernen|
@@ -20,6 +21,7 @@ Ein < System > < wird/solte/muss > < Nutzer möglichkeit bieten/ fähig sein > <
 | ----------- | ----------- |
 | Login Nutzer      | Die App muss einem Nutzer die möglichkeit bieten sich anzumelden|
 | Registrierung Nutzer      | Die App muss einem Nutzer die möglichkeit bieten sich zu registrieren|
+| Passwort zurücksetzen Nutzer | Die App muss Nutzern die möglichkeit bieten ihr Passwort zurücksetzen|
 | Geschäft entfolgen | Die App sollte Nutzern die möglichkeit bieten einem Geschäft zu entfolgen|
 | Geschäft finden | Die App muss Nutzern die möglichkeit bieten ein Geschäft in der nähe zu finden|
 | Geschäft suchen| Die App muss Nutzern die möglichkeit bieten ein Geschäft in der nähe zu suchen|
