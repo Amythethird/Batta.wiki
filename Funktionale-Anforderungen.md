@@ -36,5 +36,5 @@ Ein < System > < wird/solte/muss > < Nutzer möglichkeit bieten/ fähig sein > <
 | Gutschein einlösen| Die App muss Nutzern die möglichkeit bieten einen Gutschein einzulösen|
 | Gutschein verschenken| Die App muss Nutzern die möglichkeit bieten einen Gutschein zu verschenken|
 | Gutschein kaufen| Die App muss Nutzern die möglichkeit bieten einen Gutschein zu kaufen|
-| Errungenschaft einsehen| Die App muss Nutzern die möglichkeit bieten seine erreichten Errungenschaften einzusehen |
-| Errungenschaft erhalten| Die App muss Nutzern die möglichkeit bieten Errungenschaften bei käufen zu erhalten |
+| Errungenschaft einsehen| Die App sollte Nutzern die möglichkeit bieten seine erreichten Errungenschaften einzusehen |
+| Errungenschaft erhalten| Die App sollte Nutzern die möglichkeit bieten Errungenschaften bei käufen zu erhalten |
