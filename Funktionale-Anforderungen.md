@@ -1,5 +1,10 @@
 Ein < System > < wird/solte/muss > < Nutzer möglichkeit bieten/ fähig sein > < Objekt > < Prozesswort >
 
+Funktionen (muss) auslagern
+Funktionen für MVP auslagern
+
+
+
 ## Geschäftsinhaber
 
 | User Story      | Funktionale Anforderung |
