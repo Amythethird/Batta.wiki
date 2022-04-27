@@ -1,18 +1,25 @@
 Ein < System > < wird/solte/muss > < Nutzer möglichkeit bieten/ fähig sein > < Objekt > < Prozesswort >
 
+## Geschäftsinhaber
+
 | User Story      | Funktionale Anforderung |
 | ----------- | ----------- |
-| Artikel veröffentlichen| Die App sollte Geschäftsinhabern die möglichkeit bieten einen Artikel zu veröffentlichen|
+| Login Geschäftsinhaber | Die App muss Geschäftsinhabern die möglichkeit bieten sich anzumelden|
+| Registrierung Geschäftsinhaber | Die App muss Geschäftsinhabern die möglichkeit bieten sich zu registrieren|
+| Blogeintrag veröffentlichen| Die App sollte Geschäftsinhabern die möglichkeit bieten einen Blogeintrag zu veröffentlichen|
+| Blogeintrag bearbeiten| Die App sollte Geschäftsinhabern die möglichkeit bieten einen Blogeintrag zu bearbeiten|
+| Blogeintrag entfernen| Die App sollte Geschäftsinhabern die möglichkeit bieten einen Blogeintrag zu entfernen|
 | Geschäft verwalten      | Die App muss Geschäftsinhabern die möglichkeit bieten sein Geschäft zu verwalten|
 | Geschäft entfernen| Die App muss Geschäftsinhabern die möglichkeit bieten sein Geschäft dauerhaft zu entfernen |
 | Geschäft zeitweise entfernen| Die App sollte Geschäftsinhabern die möglichkeit bieten sein Geschäft eine Zeitlang zu entfernen |
 | Geschäft einstellen| Die App muss Geschäftsinhabern die möglichkeit bieten ein Geschäft einzustellen |
-| Errungenschaft einsehen| Die App muss Nutzern die möglichkeit bieten seine erreichten Errungenschaften einzusehen |
-| Errungenschaft erhalten| Die App muss Nutzern die möglichkeit bieten Errungenschaften bei käufen zu erhalten |
+
+## User
+
+| User Story      | Funktionale Anforderung |
+| ----------- | ----------- |
 | Login Nutzer      | Die App muss einem Nutzer die möglichkeit bieten sich anzumelden|
-| Login Geschäftsinhaber | Die App muss Geschäftsinhabern die möglichkeit bieten sich anzumelden|
 | Registrierung Nutzer      | Die App muss einem Nutzer die möglichkeit bieten sich zu registrieren|
-| Registrierung Geschäftsinhaber | Die App muss Geschäftsinhabern die möglichkeit bieten sich zu registrieren|
 | Geschäft entfolgen | Die App sollte Nutzern die möglichkeit bieten einem Geschäft zu entfolgen|
 | Geschäft finden | Die App muss Nutzern die möglichkeit bieten ein Geschäft in der nähe zu finden|
 | Geschäft suchen| Die App muss Nutzern die möglichkeit bieten ein Geschäft in der nähe zu suchen|
@@ -27,3 +34,5 @@ Ein < System > < wird/solte/muss > < Nutzer möglichkeit bieten/ fähig sein > <
 | Gutschein einlösen| Die App muss Nutzern die möglichkeit bieten einen Gutschein einzulösen|
 | Gutschein verschenken| Die App muss Nutzern die möglichkeit bieten einen Gutschein zu verschenken|
 | Gutschein kaufen| Die App muss Nutzern die möglichkeit bieten einen Gutschein zu kaufen|
+| Errungenschaft einsehen| Die App muss Nutzern die möglichkeit bieten seine erreichten Errungenschaften einzusehen |
+| Errungenschaft erhalten| Die App muss Nutzern die möglichkeit bieten Errungenschaften bei käufen zu erhalten |
