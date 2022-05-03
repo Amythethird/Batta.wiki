@@ -1,6 +1,6 @@
 ## Status
 
-Vorgeschlagen
+Accepted
 
 ## Kontext
 
@@ -20,7 +20,8 @@ Zur Auswahl stehen zahlreiche Rahmenwerke, Paradigmen und Methoden. Die betracht
 - Foundation
 
 ## Entscheidung
-Folgt...
+* Als Frontend-CSS Framework kommt Tailwind CSS zum Einsatz in Kombination mit SASS als Präprozessor.
 
 ## Konsequenzen aus der Entscheidung
-Folgt...
+* Tailwind muss mit seinen Komponenten innerhalb des Projektes an SASS angepasst werden. 
+* Tailwind nutzt keinen Präprozessor, unterstützt diese aber teilweise.
