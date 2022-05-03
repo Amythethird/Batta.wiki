@@ -1,6 +1,5 @@
 ## Status
-Vorgeschlagen
-
+Proved 
 ## Kontext
 Damit in Sachen Standardisierung und Browserkompatibilität zusätzlicher Entwicklungsaufwand vermeiden kann, ist es von Vorteil auf ein Framework zurückzugreifen, das weit verbreitet ist.
 
@@ -22,11 +21,9 @@ Damit in Sachen Standardisierung und Browserkompatibilität zusätzlicher Entwic
 
 
 ## Entscheidung
-* CSS-Framework folgt
-* VueJs ist bereits in mehreren Projekten in unserer Studienzeit eingesetzt worden, und erfordert keinerlei Einarbeitung mehr.
-* Beide Frontend-Frameworks zeichnen sich vor allem durch  schnelle Reaktionszeit und Wartbarkeit aus, was bei häufigen Änderungen von Content Arbeit abnimmt.
+* Das Projekt wird in React (-Native) umgesetzt
 
 ## Konsequenzen aus der Entscheidung
 * VueJs kann aufgrund des MVVM Pattern unperformant, bei Verwendung von API´s und Businesslogic, sein.
-* Für React sollte JSX gelernt und implementiert werdeb.
+* Für React sollte JSX gelernt und implementiert werden.
 * React wurde noch nicht aktiv in Projekten von uns genutzt.
