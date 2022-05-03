@@ -1,6 +1,6 @@
 ## Status
 
-Angenommen
+SUPERSEEDED by ADR-xxx
 
 ## Kontext
 
