@@ -1,5 +1,5 @@
 ## Status
-Proved 
+Accepted  
 ## Kontext
 Damit in Sachen Standardisierung und Browserkompatibilität zusätzlicher Entwicklungsaufwand vermeiden kann, ist es von Vorteil auf ein Framework zurückzugreifen, das weit verbreitet ist.
 
