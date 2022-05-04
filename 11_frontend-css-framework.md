@@ -25,3 +25,4 @@ Zur Auswahl stehen zahlreiche Rahmenwerke, Paradigmen und Methoden. Die betracht
 ## Konsequenzen aus der Entscheidung
 * Bulma muss mit seinen Komponenten innerhalb des Projektes an SASS angepasst werden. 
 * Bulma nutzt keinen Präprozessor, unterstützt diese aber teilweise.
+* In Bulma können die einzelnen Komponenten via NPM nachinstalliert werden.
