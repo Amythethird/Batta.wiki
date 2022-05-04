@@ -20,8 +20,8 @@ Zur Auswahl stehen zahlreiche Rahmenwerke, Paradigmen und Methoden. Die betracht
 - Foundation
 
 ## Entscheidung
-* Als Frontend-CSS Framework kommt Tailwind CSS zum Einsatz in Kombination mit SASS als Präprozessor.
+* Als Frontend-CSS Framework kommt Bulma zum Einsatz in Kombination mit SASS als Präprozessor.
 
 ## Konsequenzen aus der Entscheidung
-* Tailwind muss mit seinen Komponenten innerhalb des Projektes an SASS angepasst werden. 
-* Tailwind nutzt keinen Präprozessor, unterstützt diese aber teilweise.
+* Bulma muss mit seinen Komponenten innerhalb des Projektes an SASS angepasst werden. 
+* Bulma nutzt keinen Präprozessor, unterstützt diese aber teilweise.
