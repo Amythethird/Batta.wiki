@@ -1,13 +1,9 @@
+# Anforderungen
 Ein < System > < wird/solte/muss > < Nutzer möglichkeit bieten/ fähig sein > < Objekt > < Prozesswort >
-
-Funktionen (muss) auslagern
-Funktionen für MVP auslagern
-
-
 
 ## Geschäftsinhaber
 
-| User Story      | Funktionale Anforderung |
+| Funktion      | Funktionale Anforderung |
 | ----------- | ----------- |
 | Login Geschäftsinhaber | Die App muss Geschäftsinhabern die möglichkeit bieten sich anzumelden|
 | Registrierung Geschäftsinhaber | Die App muss Geschäftsinhabern die möglichkeit bieten sich zu registrieren|
@@ -22,7 +18,7 @@ Funktionen für MVP auslagern
 
 ## User
 
-| User Story      | Funktionale Anforderung |
+| Funktion            | Funktionale Anforderung |
 | ----------- | ----------- |
 | Login Nutzer      | Die App muss einem Nutzer die möglichkeit bieten sich anzumelden|
 | Registrierung Nutzer      | Die App muss einem Nutzer die möglichkeit bieten sich zu registrieren|
@@ -45,3 +41,26 @@ Funktionen für MVP auslagern
 | Errungenschaft erhalten| Die App sollte Nutzern die möglichkeit bieten Errungenschaften bei käufen zu erhalten |
 
 ## (Redaktion)
+
+# Funktionen MVP
+
+## Geschäft
+* Login Geschäftsinhaber 
+* Registrierung Geschäftsinhaber
+* Passwort zurücksetzen Geschäftsinhaber
+* Geschäft verwalten  
+* Geschäft entfernen
+* Geschäft einstellen
+
+## User
+* Login Nutzer 
+* Registrierung 
+* Passwort zurücksetzen
+* Geschäft finden
+* Geschäft suchen
+* Geschäft besuchen
+* Gutschein erhalten
+* Gutschein einlösen
+* Gutschein verschenken
+* Gutschein kaufen
+
