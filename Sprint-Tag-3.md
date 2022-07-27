@@ -74,18 +74,18 @@ Die Shop-Suche wurde einerseits über eine Liste dargestellt. Weiterhin wurde ei
 
 Um den Prototypen möglichst realistisch wirken zu lassen sollte er den Anschein erwecken, als gäbe es bereits eine Auswahl verschiedener Geschäfte, die auf der Seite vertreten sind. Daher wurden fiktive Shops konzipiert, sodass eine möglichst überzeugende Illusion einer tatsächlichen Shop-Suche, -Information und -Selektion stattfinden konnte. Der Kauf von Gutscheinen wurde mit einem Formular dargestellt, welches übliche Informationen abfragt, die im Bereich Online-Shopping für einen Produktkauf benötigt werden (z. B. Personen- und Adressdaten, Zahlungsarten, etc.), sowie über nachhaltige Nebenaspekte (wie das Pflanzen eines Baumes) beim Gutscheinkauf informiert. Da die Eingabe im Figma-Prototypen nur begrenzt umsetzbar war, wurde das Formular ausgelöst durch den Klick der Nutzenden automatisch ausgefüllt.
 
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Stores_Mustershop.jpg" width="24%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Gutscheinkauf.jpg" width="24%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_LisasKlamotten.png" width="24%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Gutscheinkauf.png" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Storyboard/Stores_Mustershop.jpg" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Storyboard/Gutscheinkauf.jpg" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Stores_LisasKlamotten.png" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Gutscheinkauf.png" width="24%" height="auto" />
 
 **Weitere Shops**
 
-* [Cuisine végane](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_CuisineVegane.png)
-* [Verpacknix](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_Verpacknix.png)
-* [Möbel Müller](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_MoebelMueller.png)
-* [Live Twice](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_LiveTwice.png)
-* [Happy Fashion](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores_HappyFashion.png)
+* [Cuisine végane](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Stores_CuisineVegane.png)
+* [Verpacknix](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Stores_Verpacknix.png)
+* [Möbel Müller](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Stores_MoebelMueller.png)
+* [Live Twice](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Stores_LiveTwice.png)
+* [Happy Fashion](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Stores_HappyFashion.png)
 
 # Konzeption User Interviews
 
@@ -109,7 +109,7 @@ Zur Durchführung der Interviews wurde ein Leitfaden erstellt, an dem sich die I
 
 Dabei orientierte sich das Team am Interview in fünf Akten aus dem Sprint-Buch. Nach einer Begrüßung sollte zunächst auf den\*die Gesprächspartner\*in eingegangen werden, wobei das Thema Nachhaltigkeit besonders aufgegriffen wird. Daraufhin folgt eine Vorstellung des Prototypen und seiner Hintergründe sowie die Möglichkeit, sich diesen zunächst frei anzuschauen. Im Anschluss sollen dann konkrete Aufgaben bewältigt werden, woraufhin die gesammelten Eindrücke in einem Nachgespräch erfasst werden können.
 
-![User Interviews Leitfaden](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/UserInterviews_Leitfaden.jpg)
+![User Interviews Leitfaden](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/UserInterviews_Leitfaden.jpg)
 
 ## Tools
 
