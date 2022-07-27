@@ -1,4 +1,4 @@
-![Business Model Canvas](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/Business%20Modell%20Canvas.jpg)
+![Business Model Canvas](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/BusinessKonzept/Business%20Modell%20Canvas.jpg)
 
 # Customer relationships
 
