@@ -48,27 +48,27 @@ Die Startseite soll als Einstiegspunkt in die Anwendung zum einen zu den Kernfun
 
 Um das Gefühl zu erwecken, dass auf der Startseite tatsächliche Informationsangebote präsentiert werden wurde ein bestehender Magazin-Artikel eines Team-Mitglieds in den Prototypen integriert, um einen Anwendungs-eigenenen Blog zu simulieren. Das Original des Artikels ist [hier](https://reflekt-magazin.eu/2019/08/18/wann-keine-neuware-der-beste-neuanfang-waere/) abrufbar.
 
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Startseite.jpg" width="32%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Startseite.png" width="32%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Blog.png" width="32%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Storyboard/Startseite.jpg" width="32%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Startseite.png" width="32%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Blog.png" width="32%" height="auto" />
 
 ## User-Bereich
 
 Im User-Bereich wurden die Profil-Informationen sowie die Errungenschaften recht äquivalent zu den Vorstellungen des Storyboards umgesetzt. Zur Einsicht der Gutscheine wurden diese unter den Shops, bei denen sie erworben wurden, eingegliedert. Auf einer gesonderten Seite können die Gutscheine dann als Karten durch Swipen gesichtet werden und bei Bedarf verschenkt oder durch Anzeige des zum Gutschein gehörenden QR-Codes im Shop eingelöst werden. Da während der User Interviews an [Sprint Tag 4](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Sprint-Tag-4#feedback-3) auffiel, dass die Ansicht über Karten bei vielen Gutscheinen recht unübersichtlich werden kann, wurde der Prototyp um eine Listenform der Gutscheinansicht ergänzt.
 
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Profil.jpg" width="24%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Gutscheine.jpg" width="24%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Profil.png" width="24%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Gutscheine.png" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Storyboard/Profil.jpg" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Storyboard/Gutscheine.jpg" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Profil.png" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Gutscheine.png" width="24%" height="auto" />
 
 ## Shop-Suche/-Karte
 
 Die Shop-Suche wurde einerseits über eine Liste dargestellt. Weiterhin wurde eine statische Karte mit festen Markern erstellt, um die Standort-Suche zu simulieren. Aspekte wie die Einsicht von Bewertungen, Text-basierte Suche oder Filter und Kategorien wurden bei der Darstellung berücksichtigt, auch wenn diese teils noch ohne interaktive Funktion blieben, wenn sie im Prototypen nicht oder nur schwer umsetzbar waren.
 
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Map.jpg" width="24%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Storyboard/Stores.jpg" width="24%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Map.png" width="24%" height="auto" />
-<img src="https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/SprintTag03/Prototyp/Stores.png" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Storyboard/Map.jpg" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Storyboard/Stores.jpg" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Map.png" width="24%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag03/Prototyp/Stores.png" width="24%" height="auto" />
 
 ## Shop-Ansicht und Gutscheinkauf
 
