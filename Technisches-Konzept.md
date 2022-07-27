@@ -3,7 +3,7 @@ Für die Technologieauswahl haben wir ein Voting über bekannte Technologien und
 
 _Abbildung 1_
 
-![Abbildung 1](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/TechnischesKonzept/tech-stack-voting.jpg)
+![Abbildung 1](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/TechnischesKonzept/tech-stack-voting.jpg)
 
 # Architectural Decision Record (ADR)
 "An Architectural Decision (AD) is a software design choice that addresses a functional or non-functional requirement that is architecturally significant." ([https://adr.github.io](https://adr.github.io))
