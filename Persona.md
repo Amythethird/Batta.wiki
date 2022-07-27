@@ -19,4 +19,4 @@
 <img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/mueller-laura.png" width="49%" height="auto" />
 <img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/seibel-bracht-ann-kathrin.png" width="49%" height="auto" />
 
-<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/lalante-sophie.png" width="98%" height="auto" />
+<img src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/lalante-sophie.png" width="99%" height="auto" />
