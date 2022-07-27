@@ -8,8 +8,10 @@
 <img align="left" src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/karlsson-jonte.png" width="50%">
 <img align="center" src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/lepp-christopher.png" width="50%">
 
+
 <img align="right" src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/meyer-markus.png" width="50%">
 <img align="left" src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/meyer-elke.png" width="50%">
+
 
 <img align="center" src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/leander-kayser.png" width="50%">
 <img align="right" src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/wermuth-jason.png" width="50%">
