@@ -7,12 +7,12 @@ Um den Sprint 2.0 durchzuführen unterscheidet sich der erste Schritt geringfüg
 Für die Interviews wurden insgesamt neun Anfragen versendet, von denen zwei Kandidaten zu einem Interview bereit waren (siehe Abbildung 1). 
 
 _Abbildung 1_
-![Abbildung 1](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-1.jpg)
+![Abbildung 1](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag01/abbildung-1.jpg)
 
 Damit die Interviews strukturiert ablaufen, wurde vorab ein Leitfaden entwickelt, in dem wichtige Fragen fett markiert wurden (siehe Abbildung 2).
 
 _Abbildung 2_
-![Abbildung 2](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-2.jpg)
+![Abbildung 2](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag01/abbildung-2.jpg)
 
 Das Protokoll dieser Interviews finden Sie [hier](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Interviews).
 
@@ -25,7 +25,7 @@ Anhand der vorangegangenen Interviews und dem groben Rahmen in dem Sich der Veed
 
 _Abbildung 3_
 
-![Abbildung 3](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-3.jpg)
+![Abbildung 3](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag01/abbildung-3.jpg)
 
 ## Sprint-Questions
 
@@ -33,7 +33,7 @@ Nachdem das Longterm-Goal fest steht, sollten die Teammitglieder überlegen, was
 
 _Abbildung 4_
 
-![Abbildung 4](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-4.jpg)
+![Abbildung 4](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag01/abbildung-4.jpg)
 
 ## Challenges
 
@@ -41,7 +41,7 @@ Schließlich sollten noch mögliche Herausforderungen erfasst und Zettel geschri
 
 _Abbildung 5_ 
 
-![Abbildung 5](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-5.jpg)
+![Abbildung 5](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag01/abbildung-5.jpg)
 
 
 
@@ -51,7 +51,7 @@ Im nächsten Schritt sollte anhand der getroffenen Entscheidungen und dem erlang
 
 _Abbildung 6_
 
-![Abbildung 6](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-6.jpg)
+![Abbildung 6](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag01/abbildung-6.jpg)
 
 
 
@@ -65,7 +65,7 @@ Damit die Teilnehmer des Sprints nochmal einen Tagesüberblick erhalten, werden 
 
 _Abbildung 7_
 
-![Abbildung 7](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-7.jpg)
+![Abbildung 7](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag01/abbildung-7.jpg)
 
 ## Ideas
 
@@ -73,7 +73,7 @@ In diesem Schritt sollen Sprint Teilnehmer*innen anfangen Probleme zu lösen. Da
 
 _Abbildung 8_
 
-![Abbildung 8](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-8.jpg)
+![Abbildung 8](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag01/abbildung-8.jpg)
 
 ## Crazy 8
 
@@ -81,7 +81,7 @@ Bei den Crazy 8 geht es darum innerhalb von acht Minuten acht Skizzen für das g
 
 _Abbildung 9_
 
-![Abbildung 9](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-9.jpg)
+![Abbildung 9](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag01/abbildung-9.jpg)
 
 ## Skizzen
 
@@ -89,4 +89,4 @@ Im letzten Schritt werden anhand der vorangegangenen Ergebnisse detailliertere S
 
 _Abbildung 10_
 
-![Abbildung 10](https://github.com/Amythethird/WTW_Veedelsretter/blob/wiki-img/wiki_images/abbildung-10.jpg)
+![Abbildung 10](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/SprintTag01/abbildung-10.jpg)
