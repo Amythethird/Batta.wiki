@@ -5,8 +5,8 @@
 - Die/Der Betreiber (Gastronomie) (Aljosha)
 - Der/Die Betreiber (Einzelhandel) (Denise)
 
-<img align="left" src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/karlsson-jonte.png" width="50%">
-<img align="center" src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/lepp-christopher.png" width="50%">
+<img align="left" src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/karlsson-jonte.png" width="49%">
+<img align="center" src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/lepp-christopher.png" width="49%">
 
 
 <img align="right" src="https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project01/Persona/meyer-markus.png" width="50%">
