@@ -1,4 +1,4 @@
-- [Home](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
+[Home](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
 
 <details>
   <summary><a href="https://github.com/Amythethird/WTW_Veedelsretter/wiki/Projekt-I:-Vision-und-Konzept">Projekt I: Vision und Konzept</a></summary>
@@ -7,5 +7,5 @@
 
 </details>
 
-- [Projekt II: Entwicklung](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Projekt-II:-Entwicklung)
-- [Ideen](https://github.com/Amythethird/WTW_Veedelsretter/wiki/ideen)
+[Projekt II: Entwicklung](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Projekt-II:-Entwicklung)
+[Ideen](https://github.com/Amythethird/WTW_Veedelsretter/wiki/ideen)
