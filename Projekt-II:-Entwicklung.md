@@ -1,4 +1,6 @@
 - [Projektorganisation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
+  - [Sprints](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
+  - [Retros](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
 - [Technische Dokumentation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
   - [ADRs](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
   - [Funktionale Anforderungen](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
