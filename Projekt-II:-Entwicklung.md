@@ -10,6 +10,7 @@
   - [Designentwürfe](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
 - [Backend](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
   - [Strapi](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
+  - [Deployment](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
 - [Cut Features](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
 - [Fazit](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
   - [Qualitätssicherung](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
