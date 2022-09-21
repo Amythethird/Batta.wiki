@@ -1,1 +1,2 @@
 - [Funktionale Anforderungen](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
+- [Projektorganisation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
