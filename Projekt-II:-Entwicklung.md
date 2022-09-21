@@ -9,5 +9,4 @@
 - [Backend](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
   - [Strapi](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
 - [Cut Features](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
-  - [Datenmodellierung](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
 - [Fazit](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
