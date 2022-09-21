@@ -1,2 +1,2 @@
 Medieninformatik Master, Technische Hochschule Köln, Projekt Veedelsretter
-erstellt von: Denise-Adriana Büning([Amythethird](https://github.com/Amythethird)), Aljosha Cedric Merz([Aljosha Merz](https://github.com/acvm007)), Jan Koll([Jan Koll](https://github.com/JanKoll)), Daniel Heuser([dheuser](https://github.com/Darkkap)), Melvin Weiershäuser([Melvin Weiershäuser](https://github.com/mweiershaeuser))
+erstellt von: Denise-Adriana Büning([Amythethird] (https://github.com/Amythethird)), Aljosha Cedric Merz([Aljosha Merz] (https://github.com/acvm007)), Jan Koll ([Jan Koll](https://github.com/JanKoll)), Daniel Heuser([dheuser] (https://github.com/Darkkap)), Melvin Weiershäuser([Melvin Weiershäuser] (https://github.com/mweiershaeuser))
