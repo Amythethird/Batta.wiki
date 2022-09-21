@@ -1,5 +1,5 @@
 - [Funktionale Anforderungen](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
-- [Projektorganisation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
+- [Prozessdokumentation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
 - [Frontend](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
 - [Backend](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
 - [Fazit](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
