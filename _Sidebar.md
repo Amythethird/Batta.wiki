@@ -48,6 +48,7 @@
     - [Datenmodellierung](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
   - [Frontend](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
     - [Designentwürfe](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
+    - [Entwicklung](https://github.com/Amythethird/Batta/wiki/Entwicklung)
   - [Backend](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
     - [Strapi](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
       - [GraphQL](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
