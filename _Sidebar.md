@@ -40,7 +40,7 @@
 
   - [Projektorganisation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
     - [Sprints](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
-    - [Retros](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
+    - [Retros](https://github.com/Amythethird/Batta/wiki/Retros)
   - [Technische Dokumentation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
     - [ADRs](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
     - [Funktionale Anforderungen](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
@@ -51,12 +51,12 @@
   - [Backend](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
     - [Strapi](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
       - [GraphQL](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
-    - [Deployment](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
+    - [Deployment](https://github.com/Amythethird/Batta/wiki/Deployment)
   - [Cut Features](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
   - [Fazit](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
-    - [Qualitätssicherung](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
+    - [Qualitätssicherung](https://github.com/Amythethird/Batta/wiki/Qualit%C3%A4tssicherung)
     - [Probleme](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
-    - [Ausblick auf Projekt III](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
+    - [Ausblick auf Projekt III](https://github.com/Amythethird/Batta/wiki/Ausblick-auf-Projekt-III)
 
 </details>
 
