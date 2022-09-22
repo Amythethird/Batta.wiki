@@ -1,4 +1,4 @@
-## Frontend entwicklung
+## Frontend Entwicklung
 
 ## Einleitung
 Das Frontend wurde mit der JavaScript Bibliothek [React](https://reactjs.org/) entwickelt. Dies ermöglichte es, die Webapplikation modular zu entwickeln und bei Bedarf zu erweitern. Unter zuhilfe nahme verschiedener Frontend Frameworks und Bibliotheken wie [Bulma](https://bulma.io/) und [Font Awesome](https://fontawesome.com/) konnten diese wiederverwendbaren Komponenten mit weiteren Funktionalitäten angereichert werden.
