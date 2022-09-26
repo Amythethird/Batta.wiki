@@ -1,7 +1,7 @@
 Für den Prototyp aus Projekt 1 wurde während der Testphase Feedback vonseiten der Probanden aufgezeichnet und im Nachgang kritisch reflektiert.
 Daraus ergaben sich unter anderem [Anforderungen](https://github.com/Amythethird/Batta/wiki/Funktionale-Anforderungen), welche es bei der Entwicklung des MVPs zu berücksichtigen gab. Für diese Anforderungen war das ursprüngliche Design nicht ausgelegt. Also wurde die Entscheidung getroffen, für den MVP neue Screens, vor allem für den Desktop, zu gestalten.
 
-> Alles ausklappbaren Bereiche beinhalten Bilder zu den jeweils behandelten Screens.
+> Alle ausklappbaren Bereiche beinhalten Bilder zu den jeweils behandelten Screens.
 
 
 # Farbe & Schrift
