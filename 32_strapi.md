@@ -1,6 +1,6 @@
 ## Status
 
-Approved
+Accepted
 
 ## Kontext
 
