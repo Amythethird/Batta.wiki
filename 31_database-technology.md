@@ -1,6 +1,6 @@
 ## Status
 
-SUPERSEEDED by ADR 32-Strapi
+SUPERSEEDED by ADR [32_strapi](https://github.com/Amythethird/Batta/wiki/32_strapi)
 
 ## Kontext
 
