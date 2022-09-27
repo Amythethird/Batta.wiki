@@ -19,6 +19,7 @@
     - [22_backend-technology](https://github.com/Amythethird/WTW_Veedelsretter/wiki/22_backend-technology)
     - [30_database](https://github.com/Amythethird/WTW_Veedelsretter/wiki/30_database)
     - [31_database-technology](https://github.com/Amythethird/WTW_Veedelsretter/wiki/31_database-technology)
+    - [32_strapi](https://github.com/Amythethird/WTW_Veedelsretter/wiki/32_strapi)
     - [40_monolith-vs-microservices](https://github.com/Amythethird/WTW_Veedelsretter/wiki/40_monolith-vs-microservices)
     - [41_schnittstellen-design](https://github.com/Amythethird/WTW_Veedelsretter/wiki/41_schnittstellen-design)
     - [42_microservice-interne-kommunikation](https://github.com/Amythethird/WTW_Veedelsretter/wiki/42_microservice-interne-kommunikation)
