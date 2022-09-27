@@ -17,8 +17,32 @@ mit Hilfe von JSX zurückzugeben.
 
 Batte wurde mit der zweiten Variante, den Functional Components entwickelt.
 Damit die Entwicklung bereits von beginn an, performant und ....läuft wurden die React Pattern für Funktionale Komponenten verwendet.
-* Conditional Rendering Design: Ermöglicht es Komponenten an eine Bedingung zu knüpfen. Erst wenn diese Bedingung erfüllt ist, werden Komponenten innerhalb des Codes gerendert.
+* Conditional Rendering Design: Ermöglicht es Komponenten an eine Bedingung zu knüpfen. Erst wenn diese Bedingung erfüllt ist, werden Komponenten innerhalb des Codes gerendert. 
+```HTML 
+let mailInput;
+  if (isGift) {
+    mailInput = (
+      <div className="field">
+        <p className="control has-icons-left has-icons-right">
+          <input className="input" type="email" placeholder="Email" />
+          <span className="icon is-small is-left">
+            <i className="fas fa-envelope"></i>
+          </span>
+          <span className="icon is-small is-right">
+            <i className="fas fa-check"></i>
+          </span>
+        </p>
+      </div>
+    );
+  } 
+```
+Das Beispiel zeigt die Implementierung eines E-Mail input und soll nur bei Bedarf gerendert werden. 
+
 * Hooks: Hooks ermöglichen es Funktionalen Komponenten einen Zustand zu besitzen und an andere Komponenten weiterzuleiten. Dies war bis 2016 nur Klassen Komponenten möglich.
+
+``` TypeScript
+  const [filter, setFilter] = React.useState(false);
+```
 
 ## Modularisierung
 Komponenten basierte Bibliotheken/Frameworks ermöglichen eine Kapselung und Modularisierung aller Funktionen und bestandteile der Applikation.
@@ -68,7 +92,7 @@ Nachdem alle [Funktionale Anforderungen](https://github.com/Amythethird/Batta/wi
 </li>
 </ol> 
 </details>
-Dabei erfüllt jede Komponente nur einen Zweck und entspricht den SOLID Prinzipen.
+Dabei erfüllt jede Komponente nur einen Zweck und entspricht den SOLID Prinzipen. Viele der Komponenten konnten aufgrund dessen das, dass Datenmodell immer wieder überarbeitet werden musste, erst sehr spät vollständig Integriert werden. 
 
 ## Zukunft
 Viele der in den Anforderungen aufgelisteten Funktionen wurden für den MVP nicht implementiert. Auch wurden einzelne Bereiche noch statisch hinzugefügt. Diese und viele weitere inhalte werden mit den nächsten Updates aber implementiert werden.
