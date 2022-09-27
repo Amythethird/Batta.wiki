@@ -1,23 +1,33 @@
-## Frontend Entwicklung
+## Einleitend
 
-## Einleitung
-Das Frontend wurde mit der JavaScript Bibliothek [React](https://reactjs.org/) entwickelt. Dies ermöglichte es, die Webapplikation modular zu entwickeln und bei Bedarf zu erweitern. Unter zuhilfe nahme verschiedener Frontend Frameworks und Bibliotheken wie [Bulma](https://bulma.io/) und [Font Awesome](https://fontawesome.com/) konnten diese wiederverwendbaren Komponenten mit weiteren Funktionalitäten angereichert werden.
+Die Web-Applikation ist eine indirekte Weiterentwicklung des [Veedelsretter](www.veedelsretter.de). Aus den Anforderungen unseres Stakeholder entstand eine Plattform die zum einen, einen Bildungsauftrag erfüllen , und die Nachhaltigkeitsziele stationärer Händler stärken soll. 
+Durch den erwerb "Nachhaltiger" Gutscheine sollen dem Nutzer durch Artefakte der **Gamification** Ressourcen Schohnung sowie dessen erhaltung näher gebracht werden.
+Durch den erwerb dieser Gutscheine, die zum einen verschenkt aber auch selbst behalten werden können, unterstützen Käufer zudem den Händler und dessen einsatz für den Verkauf Nachhaltiger Waren.
 
-## Abwägungen
-Alternativen zu React wurden bereits vor der Entwicklung mithilfe von ADR´s [ADR- Frontend JS Framework](https://github.com/Amythethird/Batta/wiki/10_frontend-js-framework) diskutiert. Neben den Vorteilen der in diesem ADR genannten Bibliotheken/Frameworks wurden auch die Nachteile dessen abgewägt. Die entscheidung das VueJs aufgrund des MVVM Pattern unperformant, bei Verwendung von API´s und Businesslogic sein kann, traf auf React während der Entwicklung auch zu. Was zu beginn nicht ganz klar aus der Dokumentation von React hervorging war, das es unterschiede in der Entwicklung von React Components gibt. React selbst verweißt zwar auf die verwendung Funktionaler Komponenten statt Klassen basierter Komponenten, nennt aber zu beginn nicht den genauen Unterschied zwischen diesen. <br> 
-<div align="center">
-  "The above two components are equivalent from React’s point of view"
-</div>
-<br>
-Nachdem beide Implementierungen getestet wurden, wurde weiter mit den Funktionalen Komponenten entwickelt, da diese deutlich effizienter und kürzer einzubinden waren als Klassen.
+## Frameworks, Bibliotheken und NodeModules
+Bereits in den ADR´s wurde viel über den Einsatz moderner Frontend Frameworks wie VueJS und Angular diskutiert. Letztlich wurde die gesamte Batta App mit der JavaScript Bibliothek ReactJS in Kombination mit Bulma.io als Frontend-CSS/SCSS Framework umgesetzt. Als Script Sprache wurde im ganzen Projekt Typescript verwendet. Um Zustandsinformationen während der Laufzeit, übergreifen aus jeder Komponente abrufen zu können wurde zudem die JavaScript Bibliothek Redux verwendet. 
 
-### Kapselung/Modularisierung
+## Komponenten und Pattern
+ReactJs nutzt zur darstellung anders an VueJS und Angular eine JavaScript Syntaxerweiterung (JSX). Dies ermöglicht das lose koppeln von UI und Logik.
+Die Bibliothek ermöglich das erzeugen von Komponenten auf zwei verschiedene Arten:
+* Class-Components: Bestehen aus JavaScript Klassen und k ̈onnen Lifecycle Methoden verwenden um Zustände zwischen Komponenten während
+der Laufzeit zu verändern.
+* Functional-Components: Functional Components sind JavaScript Funktionen die Properties entgegennehmen können und React-Komponenten
+mit Hilfe von JSX zurückzugeben.
+
+Batte wurde mit der zweiten Variante, den Functional Components entwickelt.
+Damit die Entwicklung bereits von beginn an, performant und ....läuft wurden die React Pattern für Funktionale Komponenten verwendet.
+* Conditional Rendering Design: Ermöglicht es Komponenten an eine Bedingung zu knüpfen. Erst wenn diese Bedingung erfüllt ist, werden Komponenten innerhalb des Codes gerendert.
+* Hooks: Hooks ermöglichen es Funktionalen Komponenten einen Zustand zu besitzen und an andere Komponenten weiterzuleiten. Dies war bis 2016 nur Klassen Komponenten möglich.
+
+## Modularisierung
 Komponenten basierte Bibliotheken/Frameworks ermöglichen eine Kapselung und Modularisierung aller Funktionen und bestandteile der Applikation.
 Nachdem alle [Funktionale Anforderungen](https://github.com/Amythethird/Batta/wiki/Funktionale-Anforderungen) erfasst wurden, konnten die React Komponenten Funktional und Repräsentativ erstellt werden.
+<details>
 <ol>
   <li>Layout Komponenten
  <ol>
-      <li>nav</li>
+      <li>header</li>
       <li>footer</li>
       <li>main</li>
  </ol>
@@ -57,6 +67,9 @@ Nachdem alle [Funktionale Anforderungen](https://github.com/Amythethird/Batta/wi
     </ol>
 </li>
 </ol> 
+</details>
+Dabei erfüllt jede Komponente nur einen Zweck und entspricht den SOLID Prinzipen.
 
-
+## Zukunft
+Viele der in den Anforderungen aufgelisteten Funktionen wurden für den MVP nicht implementiert. Auch wurden einzelne Bereiche noch statisch hinzugefügt. Diese und viele weitere inhalte werden mit den nächsten Updates aber implementiert werden.
 
