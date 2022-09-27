@@ -1,5 +1,5 @@
 ## Status
-Accepted
+Deprecated
 
 ## Kontext
 Für die Realisierung des Projekts wird ein Backend benötigt, das die im backend.md ADR definierten Anforderungen erfüllt und den Mitwirkenden nicht fremd ist. Aus der vorangegangenen Entscheidung für die Programmiersprache TypeScript ergeben sich folgende Optionen.
