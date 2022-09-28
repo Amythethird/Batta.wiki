@@ -7,7 +7,7 @@ Durch den erwerb dieser Gutscheine, die zum einen verschenkt aber auch selbst be
 ## Frameworks, Bibliotheken und NodeModules
 Bereits in den ADR´s wurde viel über den Einsatz moderner Frontend Frameworks wie VueJS und Angular diskutiert. Letztlich wurde die gesamte Batta App mit der JavaScript Bibliothek ReactJS in Kombination mit Bulma.io als Frontend-CSS/SCSS Framework umgesetzt. Als Script Sprache wurde im ganzen Projekt Typescript verwendet. Um Zustandsinformationen während der Laufzeit, übergreifen aus jeder Komponente abrufen zu können wurde zudem die JavaScript Bibliothek Redux verwendet. 
 
-###
+### Bulma
 Die Wahl eines modernen CSS Frameworks ist komplex. Die meisten Frameworks haben ein großes Feature Set und häufig auch bereits implementierte JS Scripte für weiter Funktionalitäten oder etwas Icon Fonts. Die Entscheidung fiel vor allem auf Bulma, da es keine erweiterte Funktionalität neben dem Styling hat, dadurch ist es deutlich leichtgewichtiger. Es bietet außerdem die Möglichkeit, im späteren Verlauf des Projekts nur notwendige Komponenten zu importieren und so noch leichtgewichtiger zu werden. Die meisten relevanten Style Faktoren lassen sich zudem global mittels Variablen anpassen. 
 
 ## Komponenten und Pattern
