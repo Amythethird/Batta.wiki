@@ -19,7 +19,8 @@ Damit der Client effizient Daten vom Server beziehen kann, wird eine solide und 
 
 ## Entscheidung
 
-* Ausstehend
+* Entschieden wurde sich für GraphQL in der Kommunikation im Frontend zwischen Strapi und ReactJS, um Abfragen an Strapi zu vereinfachen.
+* REST wird für die zukünftige Kommunikation im Backend verwendet.
 
 ### Positive Auswirkungen
 
