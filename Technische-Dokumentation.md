@@ -5,7 +5,7 @@ Zur Übersicht gibt es hier eine tabellarische Übersicht über die Status der A
 
 ADR | Status
 -------- | --------
-Inhalt   | Inhalt
+[10_frontend-js-framework](https://github.com/Amythethird/WTW_Veedelsretter/wiki/10_frontend-js-framework) | Accepted
 Inhalt   | Inhalt
 
 
