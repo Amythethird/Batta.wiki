@@ -45,7 +45,7 @@ Im Wiki findet sich die gesamte Dokumentation, welche im Rahmen der Projektmodul
 <details>
   <summary><h2><a href="https://github.com/Amythethird/WTW_Veedelsretter/wiki/Projekt-II:-Entwicklung">Projekt II: Entwicklung</a></h2></summary>
 
-  - [Projektorganisation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
+  - [Projektorganisation](https://github.com/Amythethird/Batta/wiki/Projektorganisation)
     - [Sprints](https://github.com/Amythethird/Batta/wiki/Sprints)
     - [Retros](https://github.com/Amythethird/Batta/wiki/Retros)
   - [Technische Dokumentation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
