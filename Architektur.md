@@ -6,8 +6,8 @@ Die Anwendung wurde ursprünglich zu Beginn des Projekt II mit 5 Technologien, w
 
 Zu den Technologien zählen:
 1. Mapbox: Für eine Kartenansicht aller Shops im Suchkreis des Nutzers.
-2. ReactJS: Für die Entwicklung des Frontends der Anwendung.
-3. Strapi: Für die Datenhaltung und Pflege der redaktionellen Inhalte.
+2. ReactJS: Für die Entwicklung des Frontends der Anwendung. Weitere verwendete Technologien sind Redux, Bulma und Jest.
+3. Strapi: Für die Datenhaltung und Pflege der redaktionellen Inhalte. Die Kommunikation läuft über eine GraphQL Schnittstelle.
 4. Deno: Für das Backend, um beispielsweise Gamification-Konzepte oder die Achievement-Verteilung zu verwalten.
 5. Ebicsbox: Für das Payment, welches über das Backend mit der Anwendung interagieren soll.
 
