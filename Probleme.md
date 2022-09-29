@@ -4,7 +4,7 @@ Bereits während der Entwicklung fiel zunehmend auf, das die Lokale Strapi Insta
 ## Deployment und Docker
 
 ## Datenmodell
-Das Datenmodell musste mehrmals integriert werden. Dies war vonnöten durch immer neue Erkenntnisse, die sich aus der Weiterentwicklung des MVPs ergaben.
+Das Datenmodell musste mehrmals iteriert werden. Dies war vonnöten durch immer neue Erkenntnisse, die sich aus der Weiterentwicklung des MVPs ergaben.
 
 ## Redux und Session-Storage
 Da Redux an eine Laufzeit-Instanz gebunden ist, musste für den User-Login eine andere Methode zum zwischen Speichern der Nutzerdaten entwickelt werden.
