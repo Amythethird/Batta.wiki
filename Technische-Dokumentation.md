@@ -17,3 +17,9 @@ ADR | Status
 [42_microservice-interne-kommunikation](https://github.com/Amythethird/WTW_Veedelsretter/wiki/42_microservice-interne-kommunikation) | Deprecated
 [50_testing-konzept](https://github.com/Amythethird/WTW_Veedelsretter/wiki/50_testing-konzept) | Accepted
 [51_unit-testing-framework](https://github.com/Amythethird/WTW_Veedelsretter/wiki/51_unit-testing-framework) | Accepted
+
+Die folgenden Unterpunkte behandeln die funktionalen Anforderungen, die Systemarchitektur und die Datenmodellierung.
+
+- [Funktionale Anforderungen](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
+- [Architektur](https://github.com/Amythethird/Batta/wiki/Architektur)
+- [Datenmodellierung](https://github.com/Amythethird/Batta/wiki/Datenmodellierung)
