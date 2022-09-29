@@ -5,8 +5,6 @@ Wie in ADR [32_strapi](https://github.com/Amythethird/WTW_Veedelsretter/wiki/32_
 ## Strapi GraphQL
 Als Schnittstelle entschieden wir uns für GraphQL, da uns dies eine flexiblere Abfrage der Daten ermöglichte. Zur Implementierung der GraphQL Schnittstelle in Strapi war das [GraphQL](https://docs.strapi.io/developer-docs/latest/plugins/graphql.html) Plugin nötig.
 
-
-
 Der folgende Unterpunkt behandelt das Deployment der Anwendung.
 
 - [Deployment](https://github.com/Amythethird/Batta/wiki/Deployment)
