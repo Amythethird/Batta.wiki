@@ -5,7 +5,7 @@
 - [Technische Dokumentation](https://github.com/Amythethird/Batta/wiki/Technische-Dokumentation)
   - [Funktionale Anforderungen](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
   - [Architektur](https://github.com/Amythethird/Batta/wiki/Architektur)
-  - [Datenmodellierung](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
+  - [Datenmodellierung](https://github.com/Amythethird/Batta/wiki/Datenmodellierung)
 - [Frontend](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
   - [Designentwürfe](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
 - [Backend](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
