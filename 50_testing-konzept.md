@@ -18,7 +18,7 @@ Um die Qualität der zu etnwickelnden Plattform zu sichern, muss ein Konzept fü
 
 ## Entscheidungsergebnis
 
-Ausstehend
+Unit Tests mit Jest
 
 ### Positive Auswirkungen
 
