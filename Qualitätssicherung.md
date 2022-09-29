@@ -8,4 +8,4 @@ Formatter sowie Linter wurden zudem über eine Git Commit Hook mittels husky ein
 
 Mit dem Aufsetzen des Projektes wurde im Frontend Jest als Unit Testing Framework eingerichtet.
 
-Aufgrund der knappen zeitlichen Begrenzung des Moduls Projekt II wurden jedoch nur vereinzelt Unit Tests geschrieben. Das Testing wurde daher als mögliche Thematik für Projekt III indetifiziert (siehe [Ausblick auf Projekt III](https://github.com/Amythethird/Batta/wiki/Ausblick-auf-Projekt-III)).
+Aufgrund der knappen zeitlichen Begrenzung des Moduls Projekt II wurden jedoch nur vereinzelt Unit Tests geschrieben. Das Testing wurde daher als mögliche Thematik für Projekt III identifiziert (siehe [Ausblick auf Projekt III](https://github.com/Amythethird/Batta/wiki/Ausblick-auf-Projekt-III)).
