@@ -1,5 +1,5 @@
 ## Status
-Vorgeschlagen
+Accepted
 
 ## Kontext
 
