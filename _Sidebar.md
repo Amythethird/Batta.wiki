@@ -40,7 +40,7 @@
   <summary><a href="https://github.com/Amythethird/WTW_Veedelsretter/wiki/Projekt-II:-Entwicklung">Projekt II: Entwicklung</a></summary>
 
   - [Projektorganisation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
-    - [Sprints](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
+    - [Sprints](https://github.com/Amythethird/Batta/wiki/Sprints)
     - [Retros](https://github.com/Amythethird/Batta/wiki/Retros)
   - [Technische Dokumentation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
     - [ADRs](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
