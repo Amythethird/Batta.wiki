@@ -1,6 +1,6 @@
 > Die in Projekt II verwendeten Technologien, leiten sich weiterhin aus den in Projekt eins festgelegten ADRs ab. Die ADRs wurden dort unter dem Punkt [Technisches Konzept](https://github.com/Amythethird/Batta/wiki/Technisches-Konzept) weiter gepflegt.
 
-- [Projektorganisation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
+- [Projektorganisation](https://github.com/Amythethird/Batta/wiki/Projektorganisation)
   - [Sprints](https://github.com/Amythethird/Batta/wiki/Sprints)
   - [Retros](https://github.com/Amythethird/Batta/wiki/Retros)
 - [Technische Dokumentation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
