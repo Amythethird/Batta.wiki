@@ -1,5 +1,5 @@
 ## Status
-Vorgeschlagen
+Accepted
 
 ## Kontext
 
@@ -18,15 +18,7 @@ Um die Qualität der zu etnwickelnden Plattform zu sichern, muss ein Konzept fü
 
 ## Entscheidungsergebnis
 
-Unit Tests mit Jest
-
-### Positive Auswirkungen
-
-* Ausstehend
-
-### Negative Auswirkungen
-
-* Ausstehend
+Unit Tests
 
 ## Vorteile und Nachteile der Optionen
 
