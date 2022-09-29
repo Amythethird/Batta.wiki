@@ -50,7 +50,7 @@ Im Wiki findet sich die gesamte Dokumentation, welche im Rahmen der Projektmodul
   - [Technische Dokumentation](https://github.com/Amythethird/Batta/wiki/Technische-Dokumentation)
     - [Funktionale Anforderungen](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
     - [Architektur](https://github.com/Amythethird/Batta/wiki/Architektur)
-    - [Datenmodellierung](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
+    - [Datenmodellierung](https://github.com/Amythethird/Batta/wiki/Datenmodellierung)
   - [Frontend](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Frontend)
     - [Designentwürfe](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Designentwürfe)
     - [Entwicklung](https://github.com/Amythethird/Batta/wiki/Entwicklung)
