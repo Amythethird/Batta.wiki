@@ -6,8 +6,8 @@ Das Projekt baut auf dem [Veedelsretter](https://www.veedelsretter.koeln/) auf u
 
 Im Wiki findet sich die gesamte Dokumentation, welche im Rahmen der Projektmodule angefertigt wurde. Zur Navigation lässt sich die Leiste auf der rechten Seite verwenden. Viel Spaß beim Stöbern!
 
-<details>
-  <summary><a href="https://github.com/Amythethird/WTW_Veedelsretter/wiki/Projekt-I:-Vision-und-Konzept"><h2>Projekt I: Vision und Konzept</h2></a</summary>
+<details open="false">
+  <summary><a href="https://github.com/Amythethird/WTW_Veedelsretter/wiki/Projekt-I:-Vision-und-Konzept"><h2>Projekt I: Vision und Konzept</h2></a></summary>
 
   - [Prozessdokumentation](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Prozessdokumentation)
     - [Experteninterviews](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Interviews)
