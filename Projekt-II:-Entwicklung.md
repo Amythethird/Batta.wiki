@@ -2,7 +2,7 @@
 
 - [Projektorganisation](https://github.com/Amythethird/Batta/wiki/Projektorganisation)
   - [Retros](https://github.com/Amythethird/Batta/wiki/Retros)
-- [Technische Dokumentation](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
+- [Technische Dokumentation](https://github.com/Amythethird/Batta/wiki/Technische-Dokumentation)
   - [Funktionale Anforderungen](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
   - [Architektur](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
   - [Datenmodellierung](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
