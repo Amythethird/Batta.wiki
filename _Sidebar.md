@@ -50,7 +50,7 @@
     - [Entwicklung](https://github.com/Amythethird/Batta/wiki/Entwicklung)
   - [Backend](https://github.com/Amythethird/Batta/wiki/Backend)
     - [Deployment](https://github.com/Amythethird/Batta/wiki/Deployment)
-  - [Cut Features](https://github.com/Amythethird/Batta/wiki/Cut-Features)
+  - [Nicht implementierte Features](https://github.com/Amythethird/Batta/wiki/Nicht-implementierte-Features)
   - [Fazit](https://github.com/Amythethird/Batta/wiki/Fazit)
     - [Qualitätssicherung](https://github.com/Amythethird/Batta/wiki/Qualit%C3%A4tssicherung)
     - [Probleme](https://github.com/Amythethird/Batta/wiki/Probleme)
