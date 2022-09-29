@@ -51,7 +51,7 @@
   - [Backend](https://github.com/Amythethird/Batta/wiki/Backend)
     - [Deployment](https://github.com/Amythethird/Batta/wiki/Deployment)
   - [Cut Features](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
-  - [Fazit](https://github.com/Amythethird/WTW_Veedelsretter/wiki)
+  - [Fazit](https://github.com/Amythethird/Batta/wiki/Fazit)
     - [Qualitätssicherung](https://github.com/Amythethird/Batta/wiki/Qualit%C3%A4tssicherung)
     - [Probleme](https://github.com/Amythethird/Batta/wiki/Probleme)
     - [Ausblick auf Projekt III](https://github.com/Amythethird/Batta/wiki/Ausblick-auf-Projekt-III)
