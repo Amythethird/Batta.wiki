@@ -1,4 +1,4 @@
-Die funktionale Anforderungen haben wir zu Beginn des Projekts II aus den [User-Story](https://github.com/Amythethird/Batta/issues?q=label%3AUser-Story) abgeleitet.
+Die funktionale Anforderungen wurden aus den [User-Story](https://github.com/Amythethird/Batta/issues?q=label%3AUser-Story) abgeleitet, um die umzusetzenden Features aus technischer Sicht weiter zu betrachten. Anhand der funktionalen Anforderungen konnten später neue [Designentwürfe](https://github.com/Amythethird/Batta/wiki/Designentwürfe) getroffen werden, die aus Projekt I übernommen wurde, aber nicht mehr tauglich waren.
 
 # Anforderungen-Template
 Ein < System > < wird/solte/muss > < Nutzer möglichkeit bieten/ fähig sein > < Objekt > < Prozesswort >
