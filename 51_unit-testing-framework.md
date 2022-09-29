@@ -1,10 +1,10 @@
 ## Status
 
-Vorgeschlagen
+Accepted
 
 ## Kontext und Problemstellung
 
-
+Die Anwendung soll wartbar und stets fehlerfrei skalierbar sein, umso mehr Shops sich Batta anschließen. Dadurch sind Tests obligatorisch, um eine robuste Anwendung bereit zu stellen.
 
 ## Entscheidungstreiber
 
@@ -18,15 +18,7 @@ Vorgeschlagen
 
 ## Entscheidungsergebnis
 
-Ausstehend
-
-### Positive Auswirkungen
-
-* Ausstehend
-
-### Negative Auswirkungen
-
-* Ausstehend
+Jest
 
 <!--
 ## Vorteile und Nachteile der Optionen
