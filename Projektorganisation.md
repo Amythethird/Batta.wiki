@@ -2,4 +2,4 @@ Im Projekt II haben wir geplant nach dem SCRUM-Vorgehensmodell zu arbeiten. Dazu
 # Zeitplanung
 ![Zeitplanung](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project02/Projektorganisation/Zeitplanung.png)
 ## Unterbrechungen & Pausen
-Während der Durchführung des Projekts hatten wir immer wieder teilweise Ausfälle von Teamkollegen aufgrund von Erkrankungen und Urlauben. Davon war besonders stark der Monat Juli und Ende August betroffen, wie man den Code Insights entnehmen kann.
+Während der Durchführung des Projekts hatten wir immer wieder teilweise Ausfälle von Teamkollegen aufgrund von Erkrankungen und Urlauben. Davon war besonders stark der Monat Juli und Ende August betroffen, wie man der Code Frequency entnehmen kann. Besonders hervorzuheben ist auch, dass wir in dieser Zeit im Juli, auch keine weiteren Retrospektiven mehr durchgeführt haben, was sich unter Anderem auf ein starkes Commitment der Gruppe zurückführen lässt.
