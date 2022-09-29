@@ -49,7 +49,7 @@ Im Wiki findet sich die gesamte Dokumentation, welche im Rahmen der Projektmodul
     - [Retros](https://github.com/Amythethird/Batta/wiki/Retros)
   - [Technische Dokumentation](https://github.com/Amythethird/Batta/wiki/Technische-Dokumentation)
     - [Funktionale Anforderungen](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
-    - [Architektur](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
+    - [Architektur](https://github.com/Amythethird/Batta/wiki/Architektur)
     - [Datenmodellierung](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Funktionale-Anforderungen)
   - [Frontend](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Frontend)
     - [Designentwürfe](https://github.com/Amythethird/WTW_Veedelsretter/wiki/Designentwürfe)
