@@ -12,3 +12,6 @@ Zu den Technologien zählen:
 5. Ebicsbox: Für das Payment, welches über das Backend mit der Anwendung interagieren soll.
 
 In der Grafik kann man erkennen, dass Technologien, die vorerst nicht implementiert wurden leicht ausgeblichen sind. Diese Technologien werden in [Projekt III](https://github.com/Amythethird/Batta/wiki/Ausblick-auf-Projekt-III) noch relevant werden.
+
+# Warum (vorerst) kein Backend
+Das Backend war bisher noch nicht relevant, weil wir uns in diesem Semester rein auf das Online bringen einer minimalisierten Webanwendung fokussiert haben. Da das Backend weder mit der Datenhaltung noch mit anderen Teilsystemen kommunizieren musste, haben wir uns dazu entschieden das Backend vorerst aus dem System zu entfernen. Das Anwendungsszenario wäre in diesem Projekt für Features wie der Gamification, der Achievement und das Payment gewesen und da diese Features nicht Teil des MVPs sind wurde das Backend auf das Projekt III verlegt.
