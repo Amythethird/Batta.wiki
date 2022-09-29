@@ -2,7 +2,7 @@
 ![Architektur](https://github.com/Amythethird/Batta/blob/wiki-img/wiki_images/Project02/TechnischesKonzept/Architektur.png)
 
 # Erläuterung
-Die Anwendung wurde ursprünglich zu Beginn des Projekt II mit 5 Technologien, wie in den ADRs beschrieben, geplant. Jedoch stellte sich während der Entwicklung heraus, dass ein Feature Cut durchgeführt werden musste, damit der MVP fertiggestellt werden kann.
+Die Anwendung wurde ursprünglich zu Beginn des Projekt II mit 5 Technologien, wie in den [ADRs](https://github.com/Amythethird/Batta/wiki/Technisches-Konzept) beschrieben, geplant. Jedoch stellte sich während der Entwicklung heraus, dass ein Feature Cut durchgeführt werden musste, damit der MVP fertiggestellt werden kann.
 
 Zu den Technologien zählen:
 1. Mapbox: Für eine Kartenansicht aller Shops im Suchkreis des Nutzers.
