@@ -1,4 +1,6 @@
-# Anforderungen
+Die funktionale Anforderungen haben wir zu Beginn des Projekts II aus den [User-Story](https://github.com/Amythethird/Batta/issues?q=label%3AUser-Story) abgeleitet.
+
+# Anforderungen-Template
 Ein < System > < wird/solte/muss > < Nutzer möglichkeit bieten/ fähig sein > < Objekt > < Prozesswort >
 
 ## Geschäftsinhaber
