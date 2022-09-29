@@ -56,7 +56,6 @@ Im Wiki findet sich die gesamte Dokumentation, welche im Rahmen der Projektmodul
     - [Entwicklung](https://github.com/Amythethird/Batta/wiki/Entwicklung)
   - [Backend](https://github.com/Amythethird/Batta/wiki/Backend)
     - [Deployment](https://github.com/Amythethird/Batta/wiki/Deployment)
-  - [Cut Features](https://github.com/Amythethird/Batta/wiki/Cut-Features)
   - [Fazit](https://github.com/Amythethird/Batta/wiki/Fazit)
     - [Qualitätssicherung](https://github.com/Amythethird/Batta/wiki/Qualit%C3%A4tssicherung)
     - [Fehlende Funktionen und Inhalte](https://github.com/Amythethird/Batta/wiki/Fehlende-Funktionen-und-Inhalte)
