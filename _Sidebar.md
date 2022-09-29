@@ -60,4 +60,4 @@
 
 </details>
 
-[Sammelsurium](https://github.com/Amythethird/WTW_Veedelsretter/wiki/ideen)
+[Sammelsurium](https://github.com/Amythethird/WTW_Veedelsretter/wiki/sammelsurium)
