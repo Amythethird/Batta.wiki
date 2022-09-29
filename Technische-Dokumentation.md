@@ -3,9 +3,9 @@
 
 Zur Übersicht gibt es hier eine tabellarische Übersicht über die Status der ADRs.
 
-Spalte 1 | Spalte 2 | Spalte 3
--------- | -------- | --------
-Inhalt   | Inhalt   | Inhalt
-Inhalt   | Inhalt   | Inhalt
+ADR | Status
+-------- | --------
+Inhalt   | Inhalt
+Inhalt   | Inhalt
 
 
