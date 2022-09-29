@@ -1,4 +1,4 @@
-Im Zuge der Entwicklungsarbeit stieß das Projektteam von Zeit zu Zeit auch auf Themen und Aufgaben, welche inhaltlich eher zum Modul Projekt III passen. Diese sollen im folgenden als Ausblick auf mögliche aufzugreifende Punkte im nächsten Semester aufgelistet werden:
+Im Zuge der Entwicklungsarbeit stieß das Projektteam von Zeit zu Zeit auch auf Themen und Aufgaben, welche inhaltlich eher zum Modul Projekt III passen. Diese sollen im folgenden als Ausblick auf möglich aufzugreifende Punkte im nächsten Semester aufgelistet werden:
 
 - Umfassende Qualitätssicherung
 - Umsetzung einer Continuous Integration/Continuous Delivery Pipeline
