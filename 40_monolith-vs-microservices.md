@@ -1,5 +1,5 @@
 ## Status
-Angenommen
+Deprecated
 
 ## Kontext
 
