@@ -2,7 +2,7 @@
 
 Batta ist ein Projekt im Kontext des Studienschwerpunkts Weaving the Web des Medieninformatik Masters an der Technischen Hochschule Köln.
 
-Das Projekt baut auf dem [Veedelsretter](https://www.veedelsretter.koeln/) auf und soll die Idee der Plattform unter der Thematik der Nachhaltigkeit neu aufgreifen. Weitere Informationen zur Ausgangssituation sind [hier](https://github.com/Amythethird/Batta/wiki/Projekt-I:-Vision-und-Konzept) sowie auf der [Webseite des Studienschwerpunkts](https://th-koeln.github.io/mi-master-wtw/projektthemen/2021-ws-project-1/index) zu finden.
+Das Projekt baut auf dem [Veedelsretter](https://www.veedelsretter.koeln/) auf und soll die Idee der Plattform unter der Thematik der Nachhaltigkeit neu aufgreifen. Weitere Informationen zur Ausgangssituation sind [hier](https://github.com/Amythethird/Batta/wiki/Projekt-I-Vision-und-Konzept) sowie auf der [Webseite des Studienschwerpunkts](https://th-koeln.github.io/mi-master-wtw/projektthemen/2021-ws-project-1/index) zu finden.
 
 Im Wiki findet sich die gesamte Dokumentation, welche im Rahmen der Projektmodule angefertigt wurde. Zur Navigation lässt sich die Leiste auf der rechten Seite verwenden. Viel Spaß beim Stöbern!
 
