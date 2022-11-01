@@ -63,6 +63,7 @@
   <summary><a href="https://github.com/Amythethird/Batta/wiki/Projekt-III-Verwertung">Projekt III Verwertung</a></summary>
 
   - [Business Plan](https://github.com/Amythethird/Batta/wiki/Business-Plan)
+  - [Zahlungssystem](https://github.com/Amythethird/Batta/wiki/Zahlungssystem)
 </details>
 
 [Sammelsurium](https://github.com/Amythethird/WTW_Veedelsretter/wiki/sammelsurium)
