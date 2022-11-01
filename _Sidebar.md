@@ -61,6 +61,7 @@
 
 <details open="true">
   <summary><a href="https://github.com/Amythethird/Batta/wiki/Projekt-III-Verwertung">Projekt III Verwertung</a></summary>
+
   - [Business Plan](https://github.com/Amythethird/Batta/wiki/Business-Plan)
 </details>
 
