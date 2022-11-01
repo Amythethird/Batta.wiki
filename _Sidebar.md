@@ -36,7 +36,7 @@
 
 </details>
 
-<details">
+<details>
   <summary><a href="https://github.com/Amythethird/Batta/wiki/Projekt-II-Entwicklung">Projekt II Entwicklung</a></summary>
 
   - [Projektorganisation](https://github.com/Amythethird/Batta/wiki/Projektorganisation)
@@ -61,7 +61,6 @@
 
 <details open="true">
   <summary><a href="https://github.com/Amythethird/Batta/wiki/Projekt-III-Verwertung">Projekt III Verwertung</a></summary>
-
   - [Business Plan](https://github.com/Amythethird/Batta/wiki/Business-Plan)
 </details>
 
