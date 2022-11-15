@@ -1,1 +1,1 @@
-#(Erwerbs-) Genossenschaft
+# (Erwerbs-) Genossenschaft
