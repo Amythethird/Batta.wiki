@@ -19,6 +19,7 @@
 - Wie müssen Veträge bei einer Genossenschaft aussehen?
 - Was passiert, wenn wir als Genossenschaft pleite gehen? 
   - Was passiert mit offenen Gutscheinen?
+- Darf die Anzahl der investierenden Mitglieder die der normalen Mitglieder übersteigen?
   
 # Finanzrechtliche Fragen (Fragen an Bank)
 - Wann soll gespendet werden? Nach jeder Zahlung oder nach einem Monat?
