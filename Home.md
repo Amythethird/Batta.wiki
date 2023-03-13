@@ -69,5 +69,5 @@ Im Wiki findet sich die gesamte Dokumentation, welche im Rahmen der Projektmodul
 
   - [Business Plan](https://github.com/Amythethird/Batta/wiki/Business-Plan)
   - [Zahlungssystem](https://github.com/Amythethird/Batta/wiki/Zahlungssystem)
-  - [Genossenschaft](https://github.com/Amythethird/Batta/wiki/(Erwerbs)-Genossenschaft)
+  - [Genossenschaft](https://github.com/Amythethird/Batta/wiki/Genossenschaft)
 </details>
