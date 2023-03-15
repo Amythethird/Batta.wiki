@@ -12,13 +12,13 @@ Im folgenden wird dargelegt, welche Regelungen, die sich aus dem ZAG ergeben mö
 
 Im Rahmen der Auseinandersetzung mit dem ZAG ist zu prüfen, ob Batta Zahlungsdienstleister gemäß § 1 Absatz 1 Satz 1 Nummer 1 oder 2 ZAG ist. Dies ist dann der Fall, wenn Batta als Unternehmen oder E-Geld-Institut (siehe unten) Zahlungsdienste erbringt. Dazu ist zu prüfen, ob das Gutscheingeschäft der Batta eG ein Zahlungsdienst gemäß § 1 Absatz 1 Satz 2 ZAG ist. Hier könnte es insbesondere sein, dass ein Batta-Gutschein je nach Auslegung von § 1 Absatz 20 ZAG als Zahlungsinstrument gilt, sodass dessen Ausgabe gemäß § 1 Absatz 1 Satz 2 Nummer 5 ZAG als Zahlugsdienst gilt.
 
-Sollte die Batta eG Zahlungsdienstleister im Sinne des § 1 Absatz 1 Satz 1 Nummer 1 ZAG sein, so hätte dies zur Folge, dass für das Gutscheingeschäft eine BaFin-Lizenz gemäß $ 10 Absatz 1 Satz 1 eingeholt werden muss.
+Sollte die Batta eG Zahlungsdienstleister im Sinne des § 1 Absatz 1 Satz 1 Nummer 1 ZAG sein, so hätte dies zur Folge, dass für das Gutscheingeschäft eine BaFin-Lizenz gemäß $ 10 Absatz 1 Satz 1 ZAG eingeholt werden muss.
 
 **E-Geld-Emittenten und E-Geld-Geschäft**
 
 Unabhängig davon, ob Batta als Zahlungsdienstleister gilt, ist darüber hinaus zu prüfen, ob die Batta eG als E-Geld-Emittent gemäß § 1 Absatz 2 Satz 1 Nummer 1 ZAG gilt. Dies ist dann der Fall, wenn der Gutschein gemäß § 1 Absatz 2 Satz 3 ZAG als E-Geld angegesehen wird, sodass dessen Ausgabe gemäß § 1 Absatz 2 Satz 2 ZAG Batta zum Emittenten macht.
 
-Sollte das Gutscheingeschäft als E-Geld-Geschäft gelten, so hat dies zur Folge, dass für das Gutscheingeschäft eine BaFin-Lizenz gemäß § 11 Absatz 1 Satz 1 eingeholt werden muss.
+Sollte das Gutscheingeschäft als E-Geld-Geschäft gelten, so hat dies zur Folge, dass für das Gutscheingeschäft eine BaFin-Lizenz gemäß § 11 Absatz 1 Satz 1 ZAG eingeholt werden muss.
 
 **Weitere Auswirkungen bei Zutreffen der Regelungen**
 
