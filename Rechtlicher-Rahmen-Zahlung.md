@@ -1,12 +1,10 @@
-# Rechtlicher Rahmen Zahlung
-
 Da im Geschäftsmodell der Batta eG Finanztransaktionen vorgesehen sind, bei denen digitale Zahlungen und (digitale) Gutscheine mit äquivalentem Geldwert im Spiel sind, gilt es, diverse gesetzliche Regelungen zu beachten, um das Geschäftsmodell der Batta eG im rechtlichen Sinne abzusichern. Dazu ist insbesondere zu klären, welche Aspekte des Gutscheingeschäfts in welcher Form einem Zahlungsdienst entsprechen und inwiefern dafür eine Lizenz durch die Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) nötig ist.
 
-## Zahlungsdiensteaufsichtsgesetz (ZAG)
+# Zahlungsdiensteaufsichtsgesetz (ZAG)
 
 Im ZAG wird festgehalten, welchen Auflagen Zahlungen in Deutschland unterliegen. Das Ziel ist es in den Gesetzestexten Regelungen und Ausnahmefälle zu identifizieren, um festzustellen, welche dieser Regelungen auf Batta anzuwenden sind, je nachdem wie das Geschäftsmodell im Detail ausgestaltet wird. Dadurch wird sich entscheiden, ob eine BaFin-Lizenz vonnöten ist.
 
-### Relevante gesetzliche Regelungen und deren Auswirkungen
+## Relevante gesetzliche Regelungen und deren Auswirkungen
 
 Im folgenden wird dargelegt, welche Regelungen, die sich aus dem ZAG ergeben möglicherweise auf das Gutscheingeschäft von Batta anzuwenden sind. Inwiefern dies tatsächlich der Fall ist, wird durch Prüfung der Ausnahmeregelungen in den Abschnitten [Ist Batta Zahlungsdienstleister?](#ist-batta-zahlungsdienstleister) und [Ist Batta E-Geld-Emittent?](#ist-batta-e-geld-emittent) überprüft.
 
@@ -29,7 +27,7 @@ Sollte das Gutscheingeschäft als E-Geld-Geschäft gelten, so hat dies zur Folge
 - §§ 19 bis 21: Die BaFin erhält umfangreiche Möglichkeiten, das Geschäft der Batta eG zu prüfen und in dieses bei Bedarf einzugreifen und kann z. B. alle möglichen AUskünfte verlangen, in personelle Themen eingreifen, Entnahmen und Gewinnausschüttungen begrenzen und untersagen, Maßnahmen anordnen, ...
 - §§ 27 und 28: Die Batta eG müsste Vorgaben, die die Organisation betreffen, einhalten, wie z. B. Notfallkonzepte für IT-Systeme, und unterliegt in diversen Fällen einer Meldepflicht, z. B. Bestellung oder Ausscheiden eines Teils der Geschäftsführung, Verlusten in bestimmter Höhe, ...
 
-### Ist Batta Zahlungsdienstleister?
+## Ist Batta Zahlungsdienstleister?
 
 **Ausnahmeregelung 1**
 
@@ -43,7 +41,7 @@ Kein Zahlungdienstleister ist nach § 2 Absatz 1 Nummer 10a und 10b ZAG "Dienste
 
 Batta fällt unter die _Ausnahmeregelung 2_, wenn wir davon ausgehen, dass Gutscheine für einzelne Geschäfte gleich Bedeutetnd ist mit einem "[...] begrenzten Netztes von Dienstleistern [...]", bzw. "[...] eines sehr begrenzten Waren- oder Dienstleistungsspektrums [...]". Evtl. würde Batta nicht in diese Regelung fallen, wenn z.B. Gutscheine für eine ganze Stadt gelten.
 
-### Ist Batta E-Geld-Emittent?
+## Ist Batta E-Geld-Emittent?
 
 **Ausnahmeregelung 1**
 
@@ -51,7 +49,7 @@ Kein E-Geld ist nach § 2 Absatz 2 Satz 4 Nummer 1 ZAG "Kein E-Geld ist ein mone
 
 In diesem Fall wäre Batta weder Zahlungsdienstleister noch E-Geld-Emittent, wenn es unter die _Ausnahmeregelung 2_ aus _Ist Batta Zahlungsdienstleister?_ Fällt. Ansonsten wäre mindestens eine BaFin Lizenz für E-Geld-Geschäft vonnöten.
 
-## Anfrage an die Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin)
+# Anfrage an die Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin)
 
 Sehr geehrte Damen und Herren,
 
