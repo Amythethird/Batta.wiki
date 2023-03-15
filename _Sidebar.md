@@ -64,6 +64,7 @@
 
   - [Business Plan](https://github.com/Amythethird/Batta/wiki/Business-Plan)
   - [Zahlungssystem](https://github.com/Amythethird/Batta/wiki/Zahlungssystem)
+  - [Rechtlicher Rahmen Zahlung](https://github.com/Amythethird/Batta/wiki/Rechtlicher-Rahmen-Zahlung)
   - [Genossenschaft](https://github.com/Amythethird/Batta/wiki/Genossenschaft)
 </details>
 
