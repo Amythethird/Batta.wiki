@@ -24,7 +24,10 @@ Sollte das Gutscheingeschäft als E-Geld-Geschäft gelten, so hat dies zur Folge
 
 **Weitere Auswirkungen bei Zutreffen der Regelungen**
 
-...
+- §§ 15 und 16: Die Batta eG müsste über Eigenmittel in einem bestimmten Umfang verfügen und wäre verpflichtet sich durch Versicherungen und entsprechende Maßnahmen für den Fall einer Haftung abzusichern.
+- §§ 17 & 18: Die Batta eG müsste bestimmte Sicherheitsanforderungen für die Verwahrung und Entgegennahme von Geldbeträgen einhalten, so zum Beispiel maximale Verwahrzeiten nach Zahlungseingang und anschließende verpflichtende Übermittlung auf ein Treuhandkonto.
+- §§ 19 bis 21: Die BaFin erhält umfangreiche Möglichkeiten, das Geschäft der Batta eG zu prüfen und in dieses bei Bedarf einzugreifen und kann z. B. alle möglichen AUskünfte verlangen, in personelle Themen eingreifen, Entnahmen und Gewinnausschüttungen begrenzen und untersagen, Maßnahmen anordnen, ...
+- §§ 27 und 28: Die Batta eG müsste Vorgaben, die die Organisation betreffen, einhalten, wie z. B. Notfallkonzepte für IT-Systeme, und unterliegt in diversen Fällen einer Meldepflicht, z. B. Bestellung oder Ausscheiden eines Teils der Geschäftsführung, Verlusten in bestimmter Höhe, ...
 
 ### Ist Batta Zahlungsdienstleister?
 
@@ -66,5 +69,3 @@ Wir hoffen, dass wir Ihnen hiermit unsere Position bezüglich der BaFin-Lizenzpf
 
 Mit freundlichen Grüßen,
 Max Mustermann
-
-Das ging schneller als gedacht hoffe, der Absatz passt so 🙃
