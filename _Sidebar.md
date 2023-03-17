@@ -64,8 +64,8 @@
 
   - [Business Plan](https://github.com/Amythethird/Batta/wiki/Business-Plan)
   - [Zahlungssystem](https://github.com/Amythethird/Batta/wiki/Zahlungssystem)
-  - [Rechtlicher Rahmen Zahlung](https://github.com/Amythethird/Batta/wiki/Rechtlicher-Rahmen-Zahlung)
-  - [Rechtsform](https://github.com/Amythethird/Batta/wiki/Genossenschaft)
+  - [Rechtlicher Rahmen Zahlung](https://github.com/Amythethird/Batta/wiki/Rechtlicher-Rahmen---Zahlung)
+  - [Rechtsform](https://github.com/Amythethird/Batta/wiki/Rechtsform)
 </details>
 
 [Sammelsurium](https://github.com/Amythethird/WTW_Veedelsretter/wiki/sammelsurium)
