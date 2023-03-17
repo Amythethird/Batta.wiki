@@ -1,4 +1,3 @@
-# Zahlungssystem
 Da das Geschäftsmodell der Batta eG finanzielle Transaktionen vorsieht, stellte sich früh die Frage, ob wir diese selbst leisten oder einen externen Zahlungsdienstleister nutzen. Da das Auftreten als Zahlungsdienstleister mit viel [rechtlichen Schritten und Lizenzkosten](https://github.com/Amythethird/Batta/wiki/Rechtlicher-Rahmen---Zahlung#zahlungsdiensteaufsichtsgesetz-zag) verbunden ist und wir was diese Thematik angeht, auf bewährte Lösungen setzen wollen, entschieden wir uns dazu deinen externen Zahlungsdienstleister zu nutzen.
 
 # Die Voraussetzungen
