@@ -4,7 +4,7 @@ Da das Geschäftsmodell der Batta eG finanzielle Transaktionen vorsieht, stellte
 Das Geschäftsmodell der Batta eG schränkte die Auswahl der Zahlungsdienstleister ein. Wir wollen einen Zahlungsdienstleister, der möglichst *White Label* ist. Dadurch nutzen wir zwar einen Zahlungsdienstleister, die Händler, die sie bei uns registrieren, bekommen davon jedoch nichts mit. Auch auf etwaigen Rechnungen, welche der Händler von uns bekommt, ist der Zahlungsdienstleister nicht ersichtlich.
  Die zweite Schwierigkeit war es, einen Zahlungsdienstleister zu finden, der lizenziert ist, Geld treuhänderisch zu verwalten. Die treuhänderische Verwaltung ist notwendig, da unser Geschäftsmodell auf Servicegebühren basiert, die wir von jedem Verkauf bekommen. Aus diesem Grund muss das Geld an einer Stelle durch unser System laufen bzw. unser System muss über den Geldfluss informiert werden und muss diesen beeinflussen können.
 Basierend auf diesen Anforderungen erstellten wir einen Transaktionsfluss.
-![Rudimentärer Payment Flow](https://github.com/Amythethird/Batta/blob/acvm007-Zahlungsbilder/Images/Payment%20Flow.png "Payment Flow")
+![Rudimentärer Payment Flow](https://github.com/Amythethird/Batta/blob/develop/Images/Payment%20Flow.png "Payment Flow")
 Basierend auf diesem Transaktionsfluss begann unsere Suche nach einem geeigneten Zahlungsdienstleister.
 
 # Die Kandidaten
@@ -19,4 +19,4 @@ Als E-Wallet Lösung übernimmt MangoPay die treuhänderische Verwaltung der Gel
 Auch die erwähnten Schwierigkeiten im vorherigen Abschnitt zum [ZAG](https://github.com/Amythethird/Batta/wiki/Rechtlicher-Rahmen---Zahlung#zahlungsdiensteaufsichtsgesetz-zag) sind durch die Banklizenz von MangoPay nichtig.
 ![MangoPay Zahlungsverkehr](https://docs.mangopay.com/uploads/medias/marketplace-workflow-4.png)
 Mit MangoPay können wir als Platform die Händler anlegen. Wallets werden automatisch für diese erstellt, sobald der Händler eine Zahlung erhält. Batta kann diesen Zahlungsfluss überwachen und direkt Gebühren einstreichen.
-![MangoPay Workflow](https://github.com/Amythethird/Batta/blob/acvm007-Zahlungsbilder/Images/MangoPay.gif)
+![MangoPay Workflow](https://github.com/Amythethird/Batta/blob/develop/Images/MangoPay.gif)
