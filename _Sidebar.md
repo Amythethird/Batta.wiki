@@ -63,7 +63,7 @@
   <summary><a href="https://github.com/Amythethird/Batta/wiki/Projekt-III-Verwertung">Projekt III Verwertung</a></summary>
 
   - [Business Plan](https://github.com/Amythethird/Batta/wiki/Business-Plan)
-  - [Zahlungssystem](https://github.com/Amythethird/Batta/wiki/Zahlungssystem)
+  - [Zahlungsdienstleister](https://github.com/Amythethird/Batta/wiki/Zahlungsdienstleister)
   - [Rechtlicher Rahmen Zahlung](https://github.com/Amythethird/Batta/wiki/Rechtlicher-Rahmen---Zahlung)
   - [Rechtsform](https://github.com/Amythethird/Batta/wiki/Rechtsform)
 </details>
