@@ -68,7 +68,7 @@ Im Wiki findet sich die gesamte Dokumentation, welche im Rahmen der Projektmodul
   <summary><h2><a href="https://github.com/Amythethird/Batta/wiki/Projekt-III-Verwertung">Projekt III Verwertung</a></h2></summary>
 
   - [Business Plan](https://github.com/Amythethird/Batta/wiki/Business-Plan)
-  - [Zahlungssystem](https://github.com/Amythethird/Batta/wiki/Zahlungssystem)
+  - [Zahlungssystem](https://github.com/Amythethird/Batta/wiki/Zahlungsdienstleister)
   - [Rechtlicher Rahmen Zahlung](https://github.com/Amythethird/Batta/wiki/Rechtlicher-Rahmen-(Zahlung))
   - [Rechtsform](https://github.com/Amythethird/Batta/wiki/Rechtsform)
 </details>
