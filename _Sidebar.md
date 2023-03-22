@@ -64,7 +64,7 @@
 
   - [Business Plan](https://github.com/Amythethird/Batta/wiki/Business-Plan)
   - [Zahlungsdienstleister](https://github.com/Amythethird/Batta/wiki/Zahlungsdienstleister)
-  - [Rechtlicher Rahmen Zahlung](https://github.com/Amythethird/Batta/wiki/Rechtlicher-Rahmen---Zahlung)
+  - [Rechtlicher Rahmen Zahlung](https://github.com/Amythethird/Batta/wiki/Rechtlicher-Rahmen-(Zahlung))
   - [Rechtsform](https://github.com/Amythethird/Batta/wiki/Rechtsform)
 </details>
 
