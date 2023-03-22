@@ -67,3 +67,8 @@ Wir hoffen, dass wir Ihnen hiermit unsere Position bezüglich der BaFin-Lizenzpf
 
 Mit freundlichen Grüßen,
 Max Mustermann
+
+# Ressourcen
+
+- [https://www.gesetze-im-internet.de/zag_2018/index.html](https://www.gesetze-im-internet.de/zag_2018/index.html)
+- [https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Merkblatt/mb_111222_zag.html](https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Merkblatt/mb_111222_zag.html)
