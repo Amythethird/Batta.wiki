@@ -19,4 +19,4 @@ Als E-Wallet Lösung übernimmt MangoPay die treuhänderische Verwaltung der Gel
 Auch die erwähnten Schwierigkeiten im vorherigen Abschnitt zum [ZAG](https://github.com/Amythethird/Batta/wiki/Rechtlicher-Rahmen---Zahlung#zahlungsdiensteaufsichtsgesetz-zag) sind durch die Banklizenz von MangoPay nichtig.<br>
 ![MangoPay Zahlungsverkehr](https://docs.mangopay.com/uploads/medias/marketplace-workflow-4.png)<br>
 Mit MangoPay können wir als Platform die Händler anlegen. Wallets werden automatisch für diese erstellt, sobald der Händler eine Zahlung erhält. Batta kann diesen Zahlungsfluss überwachen und direkt Gebühren einstreichen.<br>
-![MangoPay Workflow](https://github.com/Amythethird/Batta/blob/develop/Images/MangoPay.gif)
+<img width="200%" alt="MangoPay Workflow" src="https://github.com/Amythethird/Batta/blob/develop/Images/MangoPay.gif" />
