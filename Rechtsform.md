@@ -21,7 +21,7 @@ Bei der Unternehmensform hat sich das Gründerteam für eine eingetragene Genoss
 * UG: Für die Gründung einer Mehr-Personen-UG wird ein Startkapitel von bis ca. 7.000€ benötigt, aufgrund der notariellen Kosten. Zudem fallen weitere Kosten bei der Gründung und Anmeldung im Handelsregister an. Das Stammkapital kann 1€ - 25.000€ sein.
 * eG: Die Kosten für die Gründung einer eG betragen ca. 850€- 2.500€ und fallen bei der gesetzlichen Prüfung an, jedoch ist kein Mindestkapitel vorgeschrieben.
 
-### Fazit
+### Fazit & Entscheidung
 Die eG hat überwiegend allen Bereichen Vorteile gegenüber den anderen Unternehmensformen. Die Unternehmensstruktur ist der entscheidende Rolle bei der Wahl der eG, da die Gemeinschaft bei Batta sowohl beim Gründerteam, als auch bei den Einzelhänder:innen im Vordergrund steht. Durch die Genossenschaft haben beide Parteien Vorteile, die im unteren Abschnitt erläutert werden.
 
 ## Begründung
